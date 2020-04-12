@@ -19,8 +19,15 @@ This wiki is meant to consolidate high-level details as well as architecture and
 # Design
 
 ## Software Design
-Placeholder for definition of the software blocks
+
+[Details to-be-added on definition of the software blocks]
 
 ## Design Reviews
+
+[Details to-be-added]
+
+# QA
+
+[Details to-be-added]
 links to the design reviews
  
