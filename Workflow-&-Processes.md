@@ -1,3 +1,7 @@
+# GitHub Workflow
+
+We follow gitflow as a guideline. We don't have to have separate master and development branches at this point, but we should have relatively short-lived feature branches. A) branch out from master; B) implement one thing; C) make pull request; D) once your code is reviewed, merge.... rinse and repeat.
+
 # Code Review
 
 Each PR must be reviewed by at least one other person. We determine code review responsibilities by code owners per file. (For example, reviews for controller stuff must be reviewed by someone who is a designated owner of those files.)
