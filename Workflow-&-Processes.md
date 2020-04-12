@@ -6,6 +6,10 @@ We follow gitflow as a guideline. We don't have to have separate master and deve
 
 Each PR must be reviewed by at least one other person. We determine code review responsibilities by code owners per file. (For example, reviews for controller stuff must be reviewed by someone who is a designated owner of those files.)
 
+# Using the GitHub Project Board
+
+[Details to-be-added]
+
 # Using GitHub Issues
 
 * **[Project board](https://github.com/orgs/RespiraWorks/projects/1):** We use GitHub projects to manage status of Issues.
