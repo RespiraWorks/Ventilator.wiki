@@ -1,6 +1,6 @@
 # Introduction
 
-This wiki is meant to consolidate high-level details as well as architecture and design decisions for the ventilator software.
+This wiki is meant to consolidate high-level project details for the ventilator software.
 
 # Quick Links
 
@@ -15,9 +15,4 @@ This wiki is meant to consolidate high-level details as well as architecture and
   * #software-gui
   * #software-controller
   * #devops
-
-# QA
-
-[Details to-be-added]
-
  
