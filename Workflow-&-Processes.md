@@ -8,7 +8,7 @@ Each PR must be reviewed by at least one other person. We determine code review 
 
 # Using GitHub Issues
 
-* **Project board:** We use GitHub projects to manage status of Issues.
-* **Milestones:** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar).
-* **Labels:** We’re using labels to categorize priority, role the task is related to, or other useful tags. 
+* **[Project board](https://github.com/orgs/RespiraWorks/projects/1):** We use GitHub projects to manage status of Issues.
+* **[Milestones](https://github.com/RespiraWorks/VentilatorSoftware/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar).
+* **[Labels](https://github.com/RespiraWorks/VentilatorSoftware/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. 
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
