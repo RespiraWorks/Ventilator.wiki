@@ -1,0 +1,10 @@
+# Code Review
+
+Each PR must be reviewed by at least one other person. We determine code review responsibilities by code owners per file. (For example, reviews for controller stuff must be reviewed by someone who is a designated owner of those files.)
+
+# Using GitHub Issues
+
+* **Project board:** We use GitHub projects to manage status of Issues.
+* **Milestones:** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar).
+* **Labels:** We’re using labels to categorize priority, role the task is related to, or other useful tags. 
+* **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
