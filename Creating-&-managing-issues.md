@@ -1,5 +1,5 @@
 When you open an issue, please try to do the following (if you have enough information)
-* add it to our project
+* add it to our [project](https://github.com/orgs/RespiraWorks/projects/1)
 * give it a label categorizing it as either **GUI**, **controller**, **common** or **devops/CI**
 * add it to appropriate milestone
 
