@@ -1,10 +1,10 @@
-# GitHub Workflow
+# Workflow
 
 We follow trunk workflow. You cannot commit to master. Focus on one feature and keep your branch short.
-A) branch out from master
-B) implement one thing
-C) make pull request
-D) once your code is reviewed, merge.
+1. branch out from master
+2. implement one thing
+3. make pull request
+4. once your code is reviewed, merge.
 ...rinse and repeat.
 
 # Code Review
