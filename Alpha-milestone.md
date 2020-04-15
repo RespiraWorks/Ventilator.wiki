@@ -4,9 +4,9 @@
 
 # Requirements
 - Must have a minimal GUI that can display the following
--- pressure trace
--- flow trace
--- volume trace
+* pressure trace
+* flow trace
+* volume trace
 - Must accept PSV parameters from laptop/FTDI cable.
 - Must not crash irrecoverably.
 
