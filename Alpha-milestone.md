@@ -7,7 +7,7 @@
 - Must accept PSV parameters from laptop/FTDI cable. BONUS: via Rpi/UART
 - Must not crash irrecoverably.
 
-# Exclusives
+# Excluded
 - Does not need to accept input via GUI.
 - Does not need to be O2 compliant.
 - Flow/volume traces do not need to be right, just look right.
