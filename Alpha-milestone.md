@@ -4,7 +4,7 @@
 
 # Requirements
 - Must have a minimal GUI that can display pressure trace, flow trace, volume trace.
-- Must accept PSV parameters from laptop/FTDI cable. BONUS: via Rpi/UART
+- Must communicate pressure trace parameters from UI to Arduino.
 - Must not crash irrecoverably or self-destruct.
 
 # Excluded
