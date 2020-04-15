@@ -15,3 +15,4 @@
 # Sub-milestones (for more specific requirements)
 - Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
 - GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
+- Common (e.g. UART): https://github.com/RespiraWorks/VentilatorSoftware/milestone/6
