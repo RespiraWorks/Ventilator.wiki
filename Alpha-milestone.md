@@ -16,3 +16,5 @@
 - Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
 - GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
 - Common (e.g. UART): https://github.com/RespiraWorks/VentilatorSoftware/milestone/6
+
+# N.B. Still some ambiguity over how to minimally initiate user input. Could be a secret button of some kind.
