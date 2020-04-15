@@ -17,4 +17,7 @@
 - GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
 - Common (e.g. UART): https://github.com/RespiraWorks/VentilatorSoftware/milestone/6
 
-# N.B. Still some ambiguity over how to minimally initiate user input. Could be a secret button of some kind.
+# N.B. Still some ambiguity over how to minimally initiate user input. Random ideas:
+- Reflash Arduino with different parameters, over the USB connection.
+- Have a secret button or switch to toggle between different modes.
+- Actually implement user input on the GUI.
