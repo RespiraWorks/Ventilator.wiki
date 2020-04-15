@@ -14,3 +14,8 @@
 - Does not need to accept input via GUI.
 - Does not need to be O2 compliant.
 - 
+
+# Relevant software milestones
+- Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
+- GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
+- Common: https://github.com/RespiraWorks/VentilatorSoftware/milestone/6
