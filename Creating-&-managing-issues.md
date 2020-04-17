@@ -1,4 +1,5 @@
 When you open an issue, please try to do the following:
+* Provide a description of what the problem/task entails. Try to think of your colleague that may want to help with solving it and the information they need to start work on it.
 * add it to our [project](https://github.com/orgs/RespiraWorks/projects/1)
 * give it a label categorizing it as either **GUI**, **Controller**, **Common** or **Devops/CI**
 * add it to appropriate milestone
