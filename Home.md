@@ -12,6 +12,7 @@ This is software for the RespiraWorks open source ventilator. Read more here:
   * #software-gui
   * #software-controller
   * #devops
+  * #software-notifications
 * Make sure you have been added to our [organization](https://github.com/RespiraWorks). If you have not been added, ask one of the team leads.
 * Check out what tickets need work on in the **Up next** column on our [GitHub project board](https://github.com/orgs/RespiraWorks/projects/1).
 * Please familiarize yourself with the [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
