@@ -32,3 +32,8 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 # Setting up your development environment
 
 Currently discussed in the [README](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/README.md). _TODO: Move the contents of that document here_
+
+# Recommended reading
+
+* [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
+* Real Engineering - [A Guide To Designing Low-Cost Ventilators for COVID-19](https://www.youtube.com/watch?v=7vLPefHYWpY) (video)
