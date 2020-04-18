@@ -3,12 +3,11 @@
 We follow trunk workflow. You cannot commit to master. Focus on one feature and keep your branch short.
 1. branch out from master
 2. implement one thing
-3. make pull request
-4. once your code is reviewed, merge.
+3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history).
+4. make pull request
+5. once your code is approved, merge (using the Github Merge button with creation of a merge commit). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
 
 ...rinse and repeat.
-
-In order to sync your branch with master, periodically **rebase** onto master (**do not merge** - this produces very tangled Git history). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
 
 # Code Review
 
