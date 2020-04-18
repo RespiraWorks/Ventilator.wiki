@@ -26,7 +26,7 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 | Algorithm development | (tentative) Daniel Burnham<br>Maybe talk to Martin and Ethan as well | #software-controller | [Current rough sketch](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit?usp=sharing) |
 
 * Look at what issues are urgent and/or selected for development on our [project board](https://github.com/orgs/RespiraWorks/projects/1). If you are unable to access it, make sure you’ve been added to our organization as described above.
-* If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan. _If you go directly to Ethan, do not pass go, do not collect $200 :)_
+* If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan.
 * If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
 * Try to have fun! 🍻
  
