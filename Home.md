@@ -1,3 +1,7 @@
+# Build status
+
+[![Build Status](https://travis-ci.com/RespiraWorks/VentilatorSoftware.svg?branch=master)](https://travis-ci.com/RespiraWorks/VentilatorSoftware)
+
 # What is this?
 
 This is software for the RespiraWorks open source ventilator. Read more here:
@@ -10,6 +14,7 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 * Review the [overall project onboarding doc](https://docs.google.com/document/d/1ogreJxslmQn8mNLZvWhAjyFr38pU_6D-kAIiKAJoTZM/edit)
 * Join our slack by contacting us through the main [website](https://respira.works/).
+* Join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
 * Review [notes](https://drive.google.com/drive/folders/14e9RMxeEx8YFvoj0tjlXQuwQz6LpCtYE) on software architecture
 * Choose an area of work
 
@@ -20,18 +25,68 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 | Graphical interface  | Riley Wilbur `@rwilbur` | #software-gui  | [Alpha/GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/1)  |
 | Algorithm development | (tentative) Daniel Burnham<br>Maybe talk to Martin and Ethan as well | #software-controller | [Current rough sketch](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit?usp=sharing) |
 
-* Please join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
-* We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines
-* Subscribe to #software-notifications on Slack
-* Check out the upcoming milestone that’s most relevant to you (chart above).
 * Look at what issues are urgent and/or selected for development on our [project board](https://github.com/orgs/RespiraWorks/projects/1). If you are unable to access it, make sure you’ve been added to our organization as described above.
 * If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan. _If you go directly to Ethan, do not pass go, do not collect $200 :)_
 * If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
 * Try to have fun! 🍻
  
+# Code structure
+
+* `common` - code shared across controller and GUI
+* `controller` - arduino/atmega code for hardware controller
+* `gui` - graphical interface
+
 # Setting up your development environment
 
-Currently discussed in the [README](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/README.md). _TODO: Move the contents of that document here_
+## Precommit hooks
+
+Please install [pre-commit](http://pre-commit.com) and activate it for this
+repository.  We use pre-commit to autoformat code and for other things. 
+
+```
+# Install pre-commit
+$ brew install pre-commit
+# OR
+$ apt-get install pre-commit
+
+# Then activate pre-commit in this repository.
+$ pre-commit install
+```
+
+## PlatformIO
+
+We use [platformio](https://platformio.org/) for building the controller code.  platformio has a CLI and an IDE.  You'll need the platformio CLI in order to build from the command-line, even if you also install the IDE.
+
+ * Install CLI: https://docs.platformio.org/en/latest/core/installation.html#super-quick-mac-linux
+ * Install IDE: https://docs.platformio.org/en/latest/integration/ide/vscode.html#installation
+
+Here's a [video introduction](https://www.youtube.com/watch?v=EIkGTwLOD7o) to platformio.
+
+## Building and testing
+
+After installing platformio, you should be able to build and test as follows.
+
+```
+# Build for Arduino.
+$ platformio run
+
+# Test on local machine (i.e. your laptop/desktop).
+$ platformio test -e native
+
+# If you do this, you'll get an error because it tries to test on all platforms,
+and we don't currently support testing on the device.
+$ platformio test  # BAD
+Error: Please specify `upload_port` for environment or use global `--upload-port` option
+```
+
+This has been tested with an RF-nano Arduino board, which has similar parts and
+pinout to an Arduino Nano.
+
+# Development workflow
+
+We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
+
+We have Github events (PRs open/close, issues) connected to `#software-notifications` on Slack.
 
 # Recommended reading
 
