@@ -8,6 +8,8 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 ...rinse and repeat.
 
+In order to sync your branch with master, periodically **rebase** onto master (**do not merge** - this produces very tangled Git history). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
+
 # Code Review
 
 Each PR must be reviewed by at least one other person. We determine code review responsibilities by code owners per file. (For example, reviews for controller stuff must be reviewed by someone who is a designated owner of those files.)
