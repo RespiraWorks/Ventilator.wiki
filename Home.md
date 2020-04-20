@@ -62,6 +62,8 @@ We use [platformio](https://platformio.org/) for building the controller code.  
 
 Here's a [video introduction](https://www.youtube.com/watch?v=EIkGTwLOD7o) to platformio.
 
+PlatformIO works on Windows as well. You'll need to install [Atom](https://atom.io/), [Clang+LLVM](https://releases.llvm.org/download.html), and [Python](https://www.python.org/downloads/windows/). (Note: you may be asked to install Python 2.7, but PlatformIO works with Python 3.5+ as well, ostensibly.)
+
 ## Building and testing
 
 After installing platformio, you should be able to build and test as follows.
