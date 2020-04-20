@@ -68,8 +68,12 @@ After installing platformio, you should be able to build and test as follows.
 
 ```
 $ ./test.sh
-# This will run a few commands, such as "platformio run" and "platformio test -e native".
+# This will run a few commands, such as "platformio run" and
+# "platformio test -e native".
 ```
+
+This is the same script that runs on our continuous integration server (Travis CI).
+Run it frequently during development to catch errors/style violations early.
 
 This has been tested with an RF-nano Arduino board, which has similar parts and
 pinout to an Arduino Nano.
