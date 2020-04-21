@@ -36,6 +36,8 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 * `controller` - arduino/atmega code for hardware controller
 * `gui` - graphical interface
 
+[This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
+
 # Setting up your development environment
 
 ## Precommit hooks
