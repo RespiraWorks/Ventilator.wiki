@@ -77,6 +77,12 @@ $ ./test.sh
 This is the same script that runs on our continuous integration server (Travis CI).
 Run it frequently during development to catch errors/style violations early.
 
+Sometimes PlatformIO can get into a bad state - e.g. if things don't build for you at `master`, try:
+
+```
+$ rm -rf .pio/
+```
+
 This has been tested with an RF-nano Arduino board, which has similar parts and
 pinout to an Arduino Nano.
 
