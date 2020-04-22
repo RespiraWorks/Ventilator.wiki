@@ -29,7 +29,11 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 * If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan.
 * If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
 * Try to have fun! 🍻
- 
+
+# Requirements
+
+Currently system requirements are in [this doc](https://drive.google.com/open?id=1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX). They will be moved here.
+
 # Code structure
 
 * `common` - code shared across controller and GUI
