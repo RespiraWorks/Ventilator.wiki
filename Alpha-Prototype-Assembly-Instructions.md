@@ -5,10 +5,10 @@
 3. Complete wiring connections between pressure sensor board, arduino, rPi, and blower driver
 4. Bolt the power port to [Front Panel - Outer], with the jack facing out and set aside.
 5. Slot [Gusset] into [Front Panel - Inner] - hold it in final position indicated in CAD model
-6. Slot [Shelf Panel] into place, by doing the following:
-    a. slot [Shelf Panel] over the bottom tabs of [Gusset] until tabs have fully passed through
-    b. shift [Shelf Panel] forward towards [Front Panel - Inner] until the tabs on [Shelf Panel] have fully slotted through the slots on [Front Panel - Inner]
-    c. shift [Shelf Panel] left - relative to [Front Panel - Inner] and [Gusset] - to lock tabs into place in both [Gusset] and [Front Panel - Inner]
+6. Slot [Shelf Panel] into place, by doing the following:  
+    * slot [Shelf Panel] over the bottom tabs of [Gusset] until tabs have fully passed through
+    * shift [Shelf Panel] forward towards [Front Panel - Inner] until the tabs on [Shelf Panel] have fully slotted through the slots on [Front Panel - Inner]
+    * shift [Shelf Panel] left - relative to [Front Panel - Inner] and [Gusset] - to lock tabs into place in both [Gusset] and [Front Panel - Inner]
 7. Slot [Front Panel - Outer] onto the front of [Front Panel - Inner], locking the position of all tabs.
 8. Add bolts, washers, and lock nuts through 4x 1/4-20 mounting holes in the front of [Front Panel - Outer] - _note: for final assembly, this bolt stack should include the enclosure lid. For prototyping, the lid may be omitted, however, adding the 1/4-20 bolts is important for the purpose of keeping all tabbed connections tight._
 9. Create a subassembly of the following parts, including short hose sections and hose clamps where needed (see model):
