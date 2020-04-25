@@ -22,7 +22,11 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 * If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
 * Try to have fun! 🍻
 
-# Team organization
+# Team organization and process
+
+## Requirements
+
+Currently system requirements are in [this doc](https://drive.google.com/open?id=1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX). They will be moved to this wiki.
 
 ## Sub-teams
 
@@ -37,9 +41,11 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 The software team has weekly meetings on Wed 1pm PST on Zoom, contact Curtis to be added to the invite, or follow the `#software` channel. Meetings notes from that and other software-related meetings are kept [here](https://docs.google.com/document/d/14lrTVcYuuUii7QTvuJJneex-_uKSHQ33Hg9CR5pOARo/edit?pli=1).
 
-# Requirements
+## Development workflow
 
-Currently system requirements are in [this doc](https://drive.google.com/open?id=1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX). They will be moved here.
+We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
+
+We have Github events (PRs open/close, issues) connected to `#software-notifications` on Slack.
 
 # Code structure
 
@@ -98,12 +104,6 @@ $ rm -rf .pio/
 
 This has been tested with an RF-nano Arduino board, which has similar parts and
 pinout to an Arduino Nano.
-
-# Development workflow
-
-We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
-
-We have Github events (PRs open/close, issues) connected to `#software-notifications` on Slack.
 
 # Recommended reading
 
