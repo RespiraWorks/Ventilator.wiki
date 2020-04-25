@@ -18,3 +18,5 @@ Now you can build and upload to the device with
 # Replace /dev/cu.usbserial-14220 with output from `pio device list` above.
 $ pio  run -t upload --upload-port=/dev/cu.usbserial-14220
 ```
+
+Decode messages off the serial bus using e.g. Albertas's Python script: https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2  You'll need to compile the proto file for Python.
