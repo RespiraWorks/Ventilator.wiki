@@ -16,7 +16,15 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 * Join our slack by contacting us through the main [website](https://respira.works/).
 * Join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
 * Review [notes](https://drive.google.com/drive/folders/14e9RMxeEx8YFvoj0tjlXQuwQz6LpCtYE) on software architecture
-* Choose an area of work
+* Choose an area of work below
+* Look at what issues are urgent and/or selected for development on our [project board](https://github.com/orgs/RespiraWorks/projects/1). If you are unable to access it, make sure you’ve been added to our organization as described above.
+* If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan.
+* If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
+* Try to have fun! 🍻
+
+# Team organization
+
+## Sub-teams
 
 | Area  | Lead  | Channel  | Upcoming milestones  |
 |---|---|---|---|
@@ -25,10 +33,9 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 | Graphical interface  | Riley Wilbur `@rwilbur` | #software-gui  | [Alpha/GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/1)  |
 | Algorithm development | (tentative) Daniel Burnham<br>Maybe talk to Martin and Ethan as well | #software-controller | [Current rough sketch](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit?usp=sharing) |
 
-* Look at what issues are urgent and/or selected for development on our [project board](https://github.com/orgs/RespiraWorks/projects/1). If you are unable to access it, make sure you’ve been added to our organization as described above.
-* If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan.
-* If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
-* Try to have fun! 🍻
+## Regular meetings
+
+The software team has weekly meetings on Wed 1pm PST on Zoom, contact Curtis to be added to the invite, or follow the `#software` channel. Meetings notes from that and other software-related meetings are kept [here](https://docs.google.com/document/d/14lrTVcYuuUii7QTvuJJneex-_uKSHQ33Hg9CR5pOARo/edit?pli=1).
 
 # Requirements
 
