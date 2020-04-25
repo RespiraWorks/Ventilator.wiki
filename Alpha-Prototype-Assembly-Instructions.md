@@ -1,7 +1,7 @@
 1. Mount the rPi to the back of the rPi display. Connect display cables.
 2. Identify [Front Panel - Inner] and determine the inside and outside of the panel. Mount the following components to the panel: 
-    a. Outer side: rPi display + rPi, inhale and exhale ports, filter housing, O2 barb
-    b. Inner side: Blower, Arduino, Pressure sensor board, blower driver
+  a. Outer side: rPi display + rPi, inhale and exhale ports, filter housing, O2 barb
+  b. Inner side: Blower, Arduino, Pressure sensor board, blower driver
 3. Complete wiring connections between pressure sensor board, arduino, rPi, and blower driver
 4. Bolt the power port to [Front Panel - Outer], with the jack facing out and set aside.
 5. Slot [Gusset] into [Front Panel - Inner] - hold it in final position indicated in CAD model
