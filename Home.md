@@ -26,7 +26,7 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 ## Requirements
 
-Currently system requirements are in [this doc](https://drive.google.com/open?id=1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX). They will be moved to this wiki.
+Please see [here](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements).
 
 ## Sub-teams
 
