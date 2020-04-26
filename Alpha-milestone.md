@@ -1,6 +1,6 @@
 # Objectives
 * Provide a physical POC for demonstration and review with medical experts
-  * TODO(Eugene): Ask Ethan what his demo script will look like, so we can gauge it against the requirements below
+  * TODO(Eugene): Get demo script from Edwin, so we can gauge it against the requirements below
 
 * Provide a platform for continuous engineering experimentation
   * E.g. Edwin will want to play with the thing with a test lung. Ideally the software should be conductive to that, e.g. have the parameters adjustable via UI rather than baked in.
