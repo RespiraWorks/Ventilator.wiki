@@ -8,7 +8,9 @@
 # Requirements
 
 * Must have a minimal GUI that can display pressure trace, flow trace, volume trace
-* GUI must obtain pressure, flow, volume data from the controller using the communication protocol
+  * GUI is ideally our specialized QT GUI, but if that's not ready by demo time, we can use [this approach](https://github.com/RespiraWorks/PhysicalDesign/wiki/Plotting-and-recording-live-data-from-an-MCU)
+
+* GUI must obtain pressure, flow, volume data from the controller
   * [Per Ethan](https://respiraworks.slack.com/archives/C012H3G1GQ5/p1587857837002500): Flow/volume do not need to be right, just look right:
   * Ideally, use sensor readings with calibration at device startup and smoothing
   * But for alpha, OK to do calibration once on the demo device and hard-code calibration parameters; omit smoothing
