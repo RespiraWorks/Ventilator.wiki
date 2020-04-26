@@ -1,3 +1,5 @@
+The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements).
+
 # Objectives
 * Provide a physical POC for demonstration and review with medical experts
   * TODO(Eugene): Get demo script from Edwin, so we can gauge it against the requirements below
