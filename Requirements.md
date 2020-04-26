@@ -10,6 +10,7 @@ The first milestone we're aiming for right now is Alpha - see requirements [here
 
 For milestones after Alpha, there are additional internal requirements. An incomplete list, produced by Eugene, Justin, Martin on Apr 25:
 
+* Support Alarms (controller computes the alarms and communicates them to the GUI, GUI displays them etc)
 * Some level of unit testing for the [PID module](https://github.com/RespiraWorks/VentilatorSoftware/blob/cf2285691d1d8c5ca9e68444230e01d5110fd29f/controller/src/pid.cpp) (the heart of the system - the module that implements pressure control logic, see also [this issue](https://github.com/RespiraWorks/VentilatorSoftware/issues/17))
 * Simulated integration testing of physical scenarios such as "patient is hooked up" etc
   * We have a sub-team of folks from Modelon who hang out on [#modelica](https://app.slack.com/client/T0102KRCH5M/C011HUP75EJ) and build a model of the system (ventilator + patient + controller) in Modelica, a language for simulating physical systems. We want to integrate our Controller with that model so we can simulate what would happen if the real ventilator was being controlled by it. See [these meeting notes](https://docs.google.com/document/d/14lrTVcYuuUii7QTvuJJneex-_uKSHQ33Hg9CR5pOARo/edit#heading=h.cpwphjtw2hj8) for more.
