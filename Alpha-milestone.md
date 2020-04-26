@@ -21,6 +21,8 @@
 - Does not need to be O2 compliant.
 - Does not have to support alarms.
 
+If you have further questions, ask on [#alpha-reqs](https://app.slack.com/client/T0102KRCH5M/C012H3G1GQ5/thread/C0100SF3N5T-1587858521.093800).
+
 # Sub-milestones (for more specific requirements)
 - Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
 - GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
