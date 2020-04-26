@@ -1,5 +1,5 @@
 # Objectives
-* Provide a physical POC for demonstration and review with medical experts
+* Provide a physical proof-of-concept for demonstration and review with medical experts
   * TODO(Eugene): Get demo script from Edwin, so we can gauge it against the requirements below
 
 * Provide a platform for continuous engineering experimentation
