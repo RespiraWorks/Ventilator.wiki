@@ -106,6 +106,27 @@ $ rm -rf .pio/
 This has been tested with an RF-nano Arduino board, which has similar parts and
 pinout to an Arduino Nano.
 
+## Running on an Arduino
+
+Plug in the Arduino to your laptop, then ask platformio to list all devices connected.  You should see a USB serial port corresponding to your device.
+
+```
+$ pio device list
+/dev/cu.usbserial-14220
+-----------------------
+Hardware ID: USB VID:PID=1A86:7523 LOCATION=20-2.2
+Description: USB2.0-Serial
+```
+
+Now you can build and upload to the device with
+
+```
+# Replace /dev/cu.usbserial-14220 with output from `pio device list` above.
+$ pio  run -t upload --upload-port=/dev/cu.usbserial-14220
+```
+
+OK, but how do you know that this is *doing* anything?  You'd need to decode messages off the serial bus.  As of 2020-04-25 this is a work in progress; see e.g. https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2.  Ask Miceuz@ if you want to help build this.
+
 # Recommended reading
 
 * [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
