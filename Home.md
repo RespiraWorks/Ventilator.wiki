@@ -12,7 +12,7 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 # Do you want to contribute?
 
-* READ ALL OF THIS before you begin working on something!
+* Read all of this before you begin working on something!
 * Join our slack by contacting us through the main [website](https://respira.works/).
 * Review the [overall project onboarding doc](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753)
 * Join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
