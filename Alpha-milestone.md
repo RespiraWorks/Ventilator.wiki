@@ -7,7 +7,7 @@
 
 # Requirements
 
-* Must have a minimal GUI that can display pressure trace, flow trace, volume trace
+* Must have a minimal GUI (graphical user interface) that can display pressure trace, flow trace, volume trace
   * GUI is ideally our specialized QT GUI, but if that's not ready by demo time, we can use [this approach](https://github.com/RespiraWorks/PhysicalDesign/wiki/Plotting-and-recording-live-data-from-an-MCU)
 
 * GUI must obtain pressure, flow, volume data from the controller
