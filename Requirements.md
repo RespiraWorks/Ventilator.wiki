@@ -1,6 +1,12 @@
-User-facing requirements for the final product are currently tracked [here](https://drive.google.com/file/d/1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX/view).
+# User-facing requirements
+
+User-facing requirements for the final product are currently tracked [here](https://drive.google.com/file/d/1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX/view) but will be moved into the current wiki
+
+# Alpha milestone
 
 The first milestone we're aiming for right now is Alpha - see requirements [here](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Alpha-milestone).
+
+# Post-alpha requirements
 
 For milestones after Alpha, there are additional internal requirements. An incomplete list, produced by Eugene, Justin, Martin on Apr 25:
 
