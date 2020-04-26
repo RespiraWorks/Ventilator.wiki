@@ -12,8 +12,8 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 # Do you want to contribute?
 
-* Review the [overall project onboarding doc](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753)
 * Join our slack by contacting us through the main [website](https://respira.works/).
+* Review the [overall project onboarding doc](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753)
 * Join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
 * Review [notes](https://drive.google.com/drive/folders/14e9RMxeEx8YFvoj0tjlXQuwQz6LpCtYE) on software architecture
 * Choose an area of work below
@@ -49,8 +49,8 @@ We have Github events (PRs open/close, issues) connected to `#software-notificat
 
 # Code structure
 
-* `common` - code shared across controller and GUI
-* `controller` - arduino/atmega code for hardware controller
+* `common` - code shared across controller and GUI (mostly UART communications)
+* `controller` - arduino/stm32 code for hardware controller
 * `gui` - graphical interface
 
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
