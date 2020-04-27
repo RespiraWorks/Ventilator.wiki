@@ -1,3 +1,11 @@
+# How to use this page
+
+This is an up-to-date snapshot of requirements for the Alpha milestone. Ideally, it should also allow you to get up-to-date state of its implementation.
+
+* If you learn of a requirement that's not mentioned here, edit the page. Make sure to reference the source of the requirement (eg. a Slack thread, personal communication etc).
+* If you learn that something is not a requirement, edit the page.
+* If you find yourself wondering about a requirement, find out the answer (eg. ask on Slack) and edit the page.
+
 # Objectives
 * Provide a physical proof-of-concept for demonstration and review with medical experts
   * TODO(Eugene): Get demo script from Edwin, so we can gauge it against the requirements below
@@ -30,7 +38,7 @@ The alpha milestone is part of the project's overall [requirements](https://gith
 
 If you have further questions, ask on [#alpha-reqs](https://app.slack.com/client/T0102KRCH5M/C012H3G1GQ5/thread/C0100SF3N5T-1587858521.093800).
 
-# Sub-milestones (for more specific requirements)
+# Issue hotlists
 
 Proceed with caution: these need cleanup.
 
