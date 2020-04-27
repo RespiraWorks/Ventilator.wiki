@@ -129,6 +129,7 @@ OK, but how do you know that this is *doing* anything?  You'd need to decode mes
 
 # Recommended reading
 
+* [https://github.com/RespiraWorks/VentilatorSoftware/wiki/Ventilator-Glossary](Ventilator Glossary) - a page on this wiki with a few of the most relevant terms for our project.
 * [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
 * Real Engineering - [A Guide To Designing Low-Cost Ventilators for COVID-19](https://www.youtube.com/watch?v=7vLPefHYWpY) (video)
 * [Medical Ventilator System Basics](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) - a detailed textbook about ventilators in general.
