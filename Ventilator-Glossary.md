@@ -10,6 +10,12 @@ Below is a subset of some particularly common terms used in our project.
 
 **Pressure Control** mode - same as **Command Pressure**.
 
+**Pressure Assist (Pressure Trig)** mode - TODO fill this in.
+
+**Pressure Support Ventilation (PSV)** mode - TODO fill this in.
+
+**Pressure-Regulated Volume Control (PRVC)** mode - TODO fill this in.
+
 # Sensors
 
 **Patient pressure** sensor - reads the absolute pressure value at the patient.
