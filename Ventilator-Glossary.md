@@ -1,8 +1,12 @@
-For a deeper understanding of how ventilators work, see [Recommended reading](https://github.com/RespiraWorks/VentilatorSoftware/wiki#recommended-reading).
-
-E.g. [this textbook](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) and [this ventilator manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) both contain a glossary section.
+For a deeper understanding of how ventilators work, see [Recommended reading](https://github.com/RespiraWorks/VentilatorSoftware/wiki#recommended-reading). E.g. [this textbook](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) and [this ventilator manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) both contain a glossary section.
 
 Below is a subset of some particularly common terms used in our project.
+
+# How to use this page
+
+* If you see a definition that is wrong/incomplete, edit it.
+* If you don't know something but figure it out, add it here.
+* If you don't know something and can't figure it out, add it here with a TODO and someone else will fill it in.
 
 # Modes
 
