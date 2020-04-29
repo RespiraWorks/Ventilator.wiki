@@ -7,6 +7,7 @@ Buy:
 - uHDMI adapter (for Raspi 4): https://www.amazon.com/Seadream-Degree-Down-toward-Adapter-Connector/dp/B01EQC345A/
 - mini USB cable: https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/
 - jumper wires: https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/
+- micro SD card: https://www.amazon.com/dp/B06XWMQ81P
 
 Nice to haves
 - Ethernet cable
@@ -25,3 +26,4 @@ Assembly
     b. Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (U10? the right one) (pin 30)
     c. Raspi UART-TXD (pin 8) <--> Nucleo USART3-RX (U10? the right one) (pin 18)
     d. Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (U10? the right one) (pin 25)
+8. Plug that micro SD card in.
