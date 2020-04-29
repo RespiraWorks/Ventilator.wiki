@@ -17,7 +17,7 @@ Assembly
 1. Mount raspi to screen.
 2. Connect HDMI flex cable from screen to raspi. If using raspi4, use the adapter here.
 3. Power screen from powered USB hub of wall power.
-4. Power raspi with microUSB cable.
+4. Power raspi 3b+/4 with microUSB/USB-C cable.
 5. Connect raspi USB to 5V_TS microUSB on screen.
 6. Connect mini USB to Nucleo and USB to your laptop, or raspi, if you're feeling frisky.
 7. Jumper wire time.
