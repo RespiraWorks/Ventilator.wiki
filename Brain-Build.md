@@ -1,7 +1,7 @@
 Here is the "brain build" for devs to get up and running.
 
 Definitely get these:
-- [STM32 Microcontroller](https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D)
+- [Nucleo board with STM32 Microcontroller](https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D)
 - [mini-USB cable](https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/)
 - [7" touchscreen](https://www.aliexpress.com/item/4000747984746.html)
 - [jumper wires](https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/)
