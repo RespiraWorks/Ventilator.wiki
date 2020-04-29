@@ -22,8 +22,8 @@ Assembly
 5. Connect raspi USB to 5V_TS microUSB on screen.
 6. Connect mini USB to Nucleo and USB to your laptop, or raspi, if you're feeling frisky.
 7. Jumper wire time.
-    1. Raspi GPIO13 (pin 33) <--> Nucleo USART3-CTS (U10? the right one) (pin 28)
-    2. Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (U10? the right one) (pin 30)
-    3. Raspi UART-TXD (pin 8) <--> Nucleo USART3-RX (U10? the right one) (pin 18)
-    4. Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (U10? the right one) (pin 25)
+    1. Raspi GPIO13 (pin 33) <--> Nucleo USART3-CTS (CN10 pin 28)
+    2. Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (CN10 pin 30)
+    3. Raspi UART-TXD (pin 8) <--> Nucleo USART3-RX (CN10 pin 18)
+    4. Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (CN10 pin 25)
 8. Plug that micro SD card in.
