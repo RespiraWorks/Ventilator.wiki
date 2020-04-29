@@ -1,13 +1,20 @@
 With revisions from @martukas, I'm updating the "brain build" for devs to get up and running.
 
-Buy:
-- Linux SBC: https://www.mouser.com/ProductDetail/Raspberry-Pi/RPI4-MODBP-2GB-BULK?qs=%2Fha2pyFaduiq9oc0d1uK569Mu3%252BsSMVa9bhYkyZbjQ1oNl8pHrdrS2f8pDbixKgb
-- uC Module: https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D
-- 7" touchscreen: https://www.aliexpress.com/item/4000747984746.html
-- uHDMI adapter (for Raspi 4): https://www.amazon.com/Seadream-Degree-Down-toward-Adapter-Connector/dp/B01EQC345A/
-- mini USB cable: https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/
-- jumper wires: https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/
-- micro SD card: https://www.amazon.com/dp/B06XWMQ81P
+Definitely get these:
+- [STM32 Microcontroller](https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D)
+- [mini-USB cable](https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/)
+- [7" touchscreen](https://www.aliexpress.com/item/4000747984746.html)
+- [jumper wires](https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/)
+
+If you already have a working Raspberry-Pi 3b:
+- [μHDMI cable](https://www.amazon.com/Rankie-Micro-Supports-Ethernet-Return/dp/B00Z07JYLE/)
+- [μUSB cable](https://www.amazon.com/dp/B07JBN6C5C/)
+
+If you DO NOT have a Raspberry-Pi, we recommend getting:
+- [Raspberry-Pi](https://www.mouser.com/ProductDetail/Raspberry-Pi/RPI4-MODBP-2GB-BULK?qs=%2Fha2pyFaduiq9oc0d1uK569Mu3%252BsSMVa9bhYkyZbjQ1oNl8pHrdrS2f8pDbixKgb)
+- [μHDMI adapter](https://www.amazon.com/Seadream-Degree-Down-toward-Adapter-Connector/dp/B01EQC345A/)
+- [μSD card](https://www.amazon.com/dp/B06XWMQ81P)
+- [USB type-C cable](https://www.amazon.com/JSAUX-Charger-Braided-Compatible-Samsung/dp/B076FPGWNZ/ref=sxin_7_ac_d_rm)
 
 Nice to haves
 - Ethernet cable
