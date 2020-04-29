@@ -11,7 +11,7 @@ If you already have a working Raspberry-Pi 3b:
 - [μUSB cable](https://www.amazon.com/dp/B07JBN6C5C/)
 
 If you DO NOT have a Raspberry-Pi, we recommend getting:
-- [Raspberry-Pi](https://www.mouser.com/ProductDetail/Raspberry-Pi/RPI4-MODBP-2GB-BULK?qs=%2Fha2pyFaduiq9oc0d1uK569Mu3%252BsSMVa9bhYkyZbjQ1oNl8pHrdrS2f8pDbixKgb)
+- [Raspberry-Pi 4](https://www.mouser.com/ProductDetail/Raspberry-Pi/RPI4-MODBP-2GB-BULK?qs=%2Fha2pyFaduiq9oc0d1uK569Mu3%252BsSMVa9bhYkyZbjQ1oNl8pHrdrS2f8pDbixKgb)
 - [μHDMI adapter](https://www.amazon.com/Seadream-Degree-Down-toward-Adapter-Connector/dp/B01EQC345A/)
 - [μSD card](https://www.amazon.com/dp/B06XWMQ81P)
 - [USB type-C cable](https://www.amazon.com/JSAUX-Charger-Braided-Compatible-Samsung/dp/B076FPGWNZ/ref=sxin_7_ac_d_rm)
@@ -22,15 +22,16 @@ Nice to haves
 - Water (PSA: stay hydrated!)
 
 Assembly
-1. Mount raspi to screen.
-2. Connect HDMI flex cable from screen to raspi. If using raspi4, use the adapter here.
-3. Power screen from powered USB hub of wall power.
-4. Power raspi 3b+/4 with microUSB/USB-C cable.
-5. Connect raspi USB to 5V_TS microUSB on screen.
-6. Connect mini USB to Nucleo and USB to your laptop, or raspi, if you're feeling frisky.
-7. Jumper wire time.
-    1. Raspi GPIO13 (pin 33) <--> Nucleo USART3-CTS (CN10 pin 28)
-    2. Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (CN10 pin 30)
-    3. Raspi UART-TXD (pin 8) <--> Nucleo USART3-RX (CN10 pin 18)
-    4. Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (CN10 pin 25)
-8. Plug that micro SD card in.
+1. Mount touchscreen legs.
+2. Mount RasPi to screen.
+3. Connect HDMI flex cable from screen to RasPi. If using raspi4, use the adapter and included pigtail.
+4. Power screen from powered USB hub or wall power.
+5. Power RasPi 3b+/4 with μUSB/USB-C cable.
+6. Connect RasPi USB to 5V_TS microUSB on screen.
+7. Connect mini USB to Nucleo and USB to your laptop, or raspi, if you're feeling frisky.
+8. Jumper wire time. Here is reference for [RasPi pinout](https://pinout.xyz/pinout/pin2_5v_power) and here it is for the [Nucleo](https://docs.zephyrproject.org/latest/_images/nucleo-l452re-pinout.png).
+    - Raspi UART-TXD (pin 8) <--> Nucleo USART3-RX (CN10 pin 18)
+    - Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (CN10 pin 25)
+    - Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (CN10 pin 30)
+    - Raspi GPIO13 (pin 33) <--> Nucleo USART3-CTS (CN10 pin 28)
+9. Install OS μSD card and plug it into RasPi.
