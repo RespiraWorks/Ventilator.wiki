@@ -44,6 +44,8 @@ This is a narrative description of how we expect the alpha test to go.  We will 
 * Simulate patient inspiratory effort, record data.
 * End test
 
+*TODO(2020-04-29)* Clarify with Edwin: What behavior do we expect SW to have in extreme cases / failure modes?  Similarly, what behavior do we expect when simulating patient effort?  Current understanding is that, nothing is needed from software.
+
 # Excluded
 
 The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements). Anything mentioned there but not here, is excluded from alpha.
