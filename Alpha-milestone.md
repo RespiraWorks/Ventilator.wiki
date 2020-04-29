@@ -32,6 +32,18 @@ This is an up-to-date snapshot of requirements for the Alpha milestone. Ideally,
 
 * Must not crash irrecoverably or self-destruct.
 
+# Demo Script
+This is a narrative description of how we expect the alpha test to go.  We will probably be running a subset of the tests described in Appendix B of the [MHRA Requirements](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/879382/RMVS001_v4.pdf).
+
+* Hook up RespiraWorks Ventilator to a test lung
+* Begin data recording (ideally by recording ventilator sensor data, or by external means otherwise)
+* Run a set of respiratory cycles at default, middle of the range values.
+* Adjust each of PIP, PEEP, I:E, and RR one at a time, starting from default values, while recording data.
+* Run some of the more extreme corner cases involving two or more of the above settings (i.e. High PIP, low PEEP, Low I:E, high RR, high resistance on test lung, high compliance on test lung), while recording data.
+* Simulate common failure modes (leaky loop, patient obstruction, etc), while recording data.
+* Simulate patient inspiratory effort, record data.
+* End test
+
 # Excluded
 
 The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements). Anything mentioned there but not here, is excluded from alpha.
