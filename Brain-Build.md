@@ -1,4 +1,4 @@
-With revisions from @martukas, I'm updating the "brain build" for devs to get up and running.
+Here is the "brain build" for devs to get up and running.
 
 Definitely get these:
 - [STM32 Microcontroller](https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D)
@@ -34,4 +34,4 @@ Assembly
     - Raspi UART-RXD (pin 10) <--> Nucleo USART3-TX (CN10 pin 25)
     - Raspi GPIO12 (pin 32) <--> Nucleo USART3-RTS (CN10 pin 30)
     - Raspi GPIO13 (pin 33) <--> Nucleo USART3-CTS (CN10 pin 28)
-9. Install OS μSD card and plug it into RasPi.
+9. Install OS on μSD card and plug it into RasPi.
