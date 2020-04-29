@@ -1,5 +1,7 @@
 Here is the "brain build" for devs to get up and running.
 
+NOTE: Shipping times are in flux! To the extent you can, attempt to find a similar product that can get to you faster.
+
 Definitely get these:
 - [Nucleo board with STM32 Microcontroller](https://www.mouser.com/ProductDetail/STMicroelectronics/NUCLEO-L452RE?qs=sGAEpiMZZMtw0nEwywcFgEEYp888DlnM1Y5kGes2rJIHvcJjT1ZDkw%3D%3D)
 - [mini-USB cable](https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/)
