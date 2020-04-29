@@ -7,7 +7,6 @@ Definitely get these:
 - [jumper wires](https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/)
 
 If you already have a working Raspberry-Pi 3b:
-- [μHDMI cable](https://www.amazon.com/Rankie-Micro-Supports-Ethernet-Return/dp/B00Z07JYLE/)
 - [μUSB cable](https://www.amazon.com/dp/B07JBN6C5C/)
 
 If you DO NOT have a Raspberry-Pi, we recommend getting:
