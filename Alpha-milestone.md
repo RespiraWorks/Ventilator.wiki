@@ -44,4 +44,3 @@ Proceed with caution: these need cleanup.
 
 - Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
 - GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
-- Common (e.g. UART): https://github.com/RespiraWorks/VentilatorSoftware/milestone/6
