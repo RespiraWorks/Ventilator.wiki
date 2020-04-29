@@ -46,6 +46,8 @@ This is a narrative description of how we expect the alpha test to go.  We will 
 
 *TODO(2020-04-29)* Clarify with Edwin: What behavior do we expect SW to have in extreme cases / failure modes?  Similarly, what behavior do we expect when simulating patient effort?  Current understanding is that, nothing is needed from software.
 
+* Note: For patient effort, failure modes, and corner cases, we don't except the alpha software to do anything except continue to drive the respiration cycle according to the set parameters.  We just want to record what these cases look like to our sensors.
+
 # Excluded
 
 The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements). Anything mentioned there but not here, is excluded from alpha.
