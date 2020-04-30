@@ -1,7 +1,7 @@
 # 04/30
 Attendees: @brmurray @esc-works @neelfirst @inceptionev @ebhillstrom @sosaysthecaptain @tplusr @sglow Pallavi David C (add yourself if I missed you, sorry!)
 
-Notes
+Notes:
 build team update
 - wiring diagram from edwin, test this afternoon
 - ethan made solenoid low-side fet control with flyback
@@ -28,13 +28,15 @@ sourcing
 sourcing
 - github issues -> excel workflow setup
 
-med research
-- noninvasive: many different forms, from nasal cannula to papr
+med research: noninvasive ventilation
+- many different forms, from nasal cannula to papr
 - has a high risk of aerosolization, esp bipap/cpap
 - moreso than ET intubation?
 - it seems people lean towards nasal cannula > bipap/cpap
 - try to keep flow rates a bit low to reduce aerosolization (30-40 Lpm)
+Notes collected here
 - https://docs.google.com/document/d/1e6GhitN4ZnQjkBDDH7diDuMVEuDr04g3fdiDYTqH3Nw/mobilebasic
+- http://rc.rcjournal.com/content/61/4/529 (This paper notes delivered FiO2 in nasal cannula matches predictions better than std vents)
 
 o2 mixing
 - no way to avoid blower in o2 stream for 100% fio2
