@@ -1,6 +1,69 @@
+# 04/30
+Attendees: @brmurray @esc-works @neelfirst @inceptionev @ebhillstrom @sosaysthecaptain @tplusr @sglow Pallavi David C (add yourself if I missed you, sorry!)
+
+Notes
+build team update
+- wiring diagram from edwin, test this afternoon
+- ethan made solenoid low-side fet control with flyback
+
+fans
+- steve tested moog, hefty heatsink, 20 A per 0.25 sec for full speed
+- keeps cool compared to chinese blower, but same performance otherwise
+- elizabeth: does it have an intake port? yes
+- edwin: testing continuous flow with valves, reliability? testing now
+- testing at 80 Lpm, status?
+- hit max PIP in 0.25 seconds, needed for edge cases (high PIP/PEEP, high RR)
+- marc: pinch valve should be reliable. has not done any testing
+- marc: valve design is probably fine, tubing though will dictate performance
+- not sure if its 22mm or not, caution for alpha builders, some tubing on hand is very stiff
+
+sourcing
+- reaching out to medical colleges doing bm testing
+- JHU, Georgetown, GWU, Virg Common University, also Maryland University
+- neel has done UCSF
+- edwin: stanford/SFGH - https://ventilator.stanford.edu
+- bryan: Cal/UCSF Benioff <-> terence
+- bryan: Kaiser
+- pallavi: private companies: Thermo-Fischer, Genentech
+sourcing
+- github issues -> excel workflow setup
+
+med research
+- noninvasive: many different forms, from nasal cannula to papr
+- has a high risk of aerosolization, esp bipap/cpap
+- moreso than ET intubation?
+- it seems people lean towards nasal cannula > bipap/cpap
+- try to keep flow rates a bit low to reduce aerosolization (30-40 Lpm)
+- https://docs.google.com/document/d/1e6GhitN4ZnQjkBDDH7diDuMVEuDr04g3fdiDYTqH3Nw/mobilebasic
+
+o2 mixing
+- no way to avoid blower in o2 stream for 100% fio2
+- there was an original design approach to fill up inspiratory line with 100% fio2 while patient exhales
+- no validation on that (elizabeth)
+- edwin: we could try to validate our blower for 100% o2, but what is the protocol
+* action: how to demonstrate a fan is safe at 100% o2
+
+long-lead
+- injection molding for filter housing + patient filters
+-- consists of filter
+-- patient connectors
+-- hold-down part
+- other candidate is pinch valve: pending testing on #5
+- blowers from tk fan, this is long lead as well, samples 5/20
+- appear to be identical to micronel blower that RED team has tested (mainstream ventilator component)
+
+ACTIONS
+* this week: test blower with valves, reach decision point between continuous fan with valve or variable speed valve
+* look at stepper motor after the fact
+* venturi testing no longer priority, testing at the Port is going well (edwin)
+* action: how to demonstrate a fan is safe at 100% o2 (https://github.com/RespiraWorks/PhysicalDesign/issues/34)
+* action: other o2 compliant parts required for oxygen mixing (https://github.com/RespiraWorks/PhysicalDesign/issues/4)
+* NB #4 is blocked by #5
+* terence et al - sourcing to establish GH issues -> excel workflow for parts tracking
+
 # 04/23
 Attendees: @esc-works @neelfirst @tijanim @inceptionev @sosaysthecaptain @ebhillstrom
-James B David C Pallavi Roberto Stephen Glow (need your github tags)
+James B David C Pallavi Roberto @sglow (need your github tags)
 
 Reviewed team structure, major thanks to @ebhillstrom for putting it together
 https://docs.google.com/document/d/1j9x2gJ5YY6WqAizgd_FMhJi_y25CMgCJIQHKYvDhW60/edit#
