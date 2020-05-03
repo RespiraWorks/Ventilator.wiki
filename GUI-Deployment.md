@@ -24,3 +24,20 @@ Although it may be possible to automate all these steps, step 4 is the most impo
 ### Running Raspbian (or compatible) image in a VM
 
 Running Raspbian in a VM (e.g. to do CI in a non ARM environment) is fairly easy. One approach is to use [QEMU](https://www.qemu.org/) and a some kernel tweaks to facilitate easy emulation. [This project](https://github.com/dhruvvyas90/qemu-rpi-kernel) describes how to do all of this with relative ease.
+
+During local development, I run the following command to spin up a virtual RPi. 
+
+```
+qemu-system-arm \
+  -nographic \
+  -M versatilepb \
+  -cpu arm1176 \
+  -m 256 \
+  -hda 2020-02-13-raspbian-buster-lite.img \
+  -net nic \
+  -net user,hostfwd=tcp::5022-:22 \
+  -dtb qemu-rpi-kernel/versatile-pb.dtb \
+  -kernel qemu-rpi-kernel/kernel-qemu-4.19.50-buster \
+  -append 'root=/dev/sda2 panic=1' \
+  -no-reboot
+```
