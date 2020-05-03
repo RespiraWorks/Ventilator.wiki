@@ -165,6 +165,19 @@ If you are running the application remotely, via ssh for example, don't forget t
 export DISPLAY=:0
 ```
 
+## Screen resolution issues
+
+The qml layout has been designed for a resolution of 1024x600, in case of the display defaulting to some other setting, this messes up the GUI layout. If this randomly happens to you (it did to me), add the following to the /boot/config.txt file on your Rpi.
+```
+hdmi_cvt=1024 600 60 3 0 0 0
+
+# uncomment to force a specific HDMI mode (this will force VGA)
+hdmi_group=2
+hdmi_mode=87
+```
+
+
+
 # Recommended reading
 
 * [Ventilator Glossary](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
