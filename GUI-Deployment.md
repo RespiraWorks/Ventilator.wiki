@@ -1,6 +1,6 @@
 # Overview
 
-The GUI is a C++/Qt application, meaning it is compiled to machine code. As a result, we will build native and ARM targets during regular development or when deploying to a Raspberry Pi. We're using Docker to make this easier, because it allows us to develop and deploy using the same code and dependencies without having to worry about compatibility or other issues. This also allows us to do continuous integration in the cloud without having to have a test fleet of Raspberry Pis.
+The GUI is a C++/Qt application, meaning it is compiled to machine code. We will build native and ARM targets during regular development or when deploying to a Raspberry Pi. We're using Docker to make this easier, because it allows us to develop and deploy using the same code and dependencies without having to worry about compatibility or other issues. This also allows us to do continuous integration in the cloud without having to have a test fleet of Raspberry Pis.
 
 When deployed to a Raspberry Pi, the system will look like this:
 
