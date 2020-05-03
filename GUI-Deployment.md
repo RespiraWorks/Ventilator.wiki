@@ -7,3 +7,16 @@ When deployed to a Raspberry Pi, the system will look like this:
 * A Raspberry Pi running Raspbian or compatible OS runs the Docker daemon: for now, the daemon will always run a designated image containing the GUI. Eventually, a service will be in place to enable updates. Eventually, we will automate creating this Raspberry Pi image.
 * The Docker GUI image: for now, this contains the GUI code, all of its dependencies, and the tools necessary to build the GUI. A new version of this image is built using [CircleCI](https://app.circleci.com/projects/project-dashboard/github/RespiraWorks) whenever a change is made to the code. During CI, tests are run. An introduction to the approach we're using can be found [here](https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/).
 
+## Automating Raspberry Pi disk image creation
+
+Setting up the Raspberry Pi disk image is nontrivial. Thus, it is our goal to automate as much of it as possible. The overall approach is as follows:
+
+1. From our desired starting point, [Raspbian Buster lite](https://www.raspberrypi.org/downloads/raspbian/), currently, create an SSH-enabled version of the image. (This means loading the image, probably in a VM, and running `sudo systemctl enable ssh`.)
+2. Resize the filesystem. (TODO: add how.)
+3. Save this image to a place where we can easily get it.
+4. Use automation to
+    a. fire up a VM (e.g. using Vagrant) from the base image,
+    b. install (e.g. using Ansible) all necessary libraries, tools, and services,
+    c. upload the image to a public HTTPS repository.
+
+Although it may be possible to automate all these steps, step 4 is the most important and can easily become part of our CI system.
