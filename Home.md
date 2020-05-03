@@ -125,6 +125,13 @@ Now you can build and upload to the device:
 $ pio run -t upload
 ```
 
+If you get the following error, it means platformio was unable to find a connected device.
+
+```
+# This means pio couldn't find a device to upload to.  Check that it's connected?
+Error: Please specify `upload_port` for environment or use global `--upload-port` option.
+```
+
 OK, but how do you know that this is *doing* anything?  You'd need to decode messages off the serial bus.  As of 2020-04-25 this is a work in progress; see e.g. https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2.  Ask Miceuz@ if you want to help build this.
 
 # Graphical Interface
