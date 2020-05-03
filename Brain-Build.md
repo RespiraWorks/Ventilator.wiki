@@ -7,6 +7,7 @@ Definitely get these:
 - [mini-USB cable](https://www.amazon.com/AmazonBasics-USB-2-0-Cable-Male/dp/B00NH13S44/)
 - [7" touchscreen](https://www.aliexpress.com/item/4000747984746.html)
 - [jumper wires](https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B01L5ULRUA/)
+- [μSD-USB adapter](https://www.amazon.com/Anker-Portable-Reader-RS-MMC-Micro/dp/B006T9B6R2)
 
 If you already have a working Raspberry-Pi 3b:
 - [μUSB cable](https://www.amazon.com/dp/B07JBN6C5C/)
