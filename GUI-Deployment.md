@@ -41,6 +41,15 @@ qemu-system-arm \
   -append 'root=/dev/sda2 panic=1' \
   -no-reboot
 ```
+### Enabling SSH
+Spin up QEMU instance of Raspbian image
+
+`$ sudo systemctl enable ssh`
+`$ sudo systemctl start ssh`
+
+Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
+
+[FROM HOST] `$ ssh -p5022 pi@localhost`
 
 ### Resizing the Raspbian image
 In this step, we use `qemu-img resize` to add 3GB of extra storage to the image for space to install docker and the docker GUI image.
