@@ -41,3 +41,22 @@ qemu-system-arm \
   -append 'root=/dev/sda2 panic=1' \
   -no-reboot
 ```
+
+### Resizing the Raspbian image
+In this step, we use `qemu-img resize` to add 3GB of extra storage to the image for space to install docker and the docker GUI image.
+
+`$ qemu-img resize -f raw raspbian.img +3G`
+
+Spin up a QEMU instance of the raspbian image file.
+
+`$ sudo fdisk -l /dev/sda/` (Note starting sector of Linux partition)
+
+`$ sudo fdisk /dev/sda`
+- Delete Linux partition
+- Create new partition (_type_: primary, _start_: starting sector of deleted partition, _end_: default, _remove ext4 signature_: no)
+
+Write changes, exit fdisk, and shut down VM
+
+Spin up a QEMU instance of the image again.
+
+`$ sudo resize2fs /dev/sda2`
