@@ -141,7 +141,7 @@ To install the necessary Qt dependencies, use:
 sudo apt install build-essential qml-module-qtquick-controls2 qml-module-qtquick-layouts qtdeclarative5-dev qtquickcontrols2-5-dev libqt5quick* libqt5charts5-dev qt5-qmake qml-module-qtquick2 qt5-default qml-module-qtcharts
 ```
 
-Please *note* that on the Rpi, we are currently using version 5.11.3 of Qt.
+**Please note** that on the Rpi, we are currently using version 5.11.3 of Qt.
 
 ## Installing Qtcreator
 
