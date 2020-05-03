@@ -129,7 +129,41 @@ OK, but how do you know that this is *doing* anything?  You'd need to decode mes
 
 # Graphical Interface
 
+## Qtcreator
 
+We're using the tool Qtcreator to create the qml layout file (main.qml) that is used to generate the graphical user interface. Note that any ressources (E.g. Images, other qml files) need to be referenced in the qml.qrc file.
+
+## Installing Qt Dependencies
+
+To install the necessary Qt dependencies, use:
+
+```
+sudo apt install build-essential qml-module-qtquick-controls2 qml-module-qtquick-layouts qtdeclarative5-dev qtquickcontrols2-5-dev libqt5quick* libqt5charts5-dev qt5-qmake qml-module-qtquick2 qt5-default qml-module-qtcharts
+```
+
+## Installing Qtcreator
+
+To install Qtcreator, use:
+```
+sudo apt-get install qtcreator
+```
+
+## Building
+
+To build the GUI code, move the the gui directory and type:
+```
+./build.sh
+```
+
+Upon a successful compilation, the executable file is accessible as:
+```
+./build/ProjectVentilatorGUI
+```
+
+If you are running the application remotely, via ssh for example, don't forget to set the display environment variable:
+```
+export DISPLAY=:0
+```
 
 # Recommended reading
 
