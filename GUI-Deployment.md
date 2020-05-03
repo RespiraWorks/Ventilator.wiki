@@ -20,3 +20,7 @@ Setting up the Raspberry Pi disk image is nontrivial. Thus, it is our goal to au
     c. upload the image to a public HTTPS repository.
 
 Although it may be possible to automate all these steps, step 4 is the most important and can easily become part of our CI system.
+
+### Running Raspbian (or compatible) image in a VM
+
+Running Raspbian in a VM (e.g. to do CI in a non ARM environment) is fairly easy. One approach is to use [QEMU](https://www.qemu.org/) and a some kernel tweaks to facilitate easy emulation. [This project](https://github.com/dhruvvyas90/qemu-rpi-kernel) describes how to do all of this with relative ease.
