@@ -70,6 +70,13 @@ Spin up a QEMU instance of the image again.
 
 `$ sudo resize2fs /dev/sda2`
 
-### Preparing a Raspberry Pi
+### Preparing a Raspberry Pi and Interacting with The GUI
 
 [This article](https://medium.com/@elango_11461/how-to-setup-raspberry-pi-3-model-b-only-using-usb-drive-and-android-phone-charger-b66048a78a7e) is useful for those who want to work with a RPi, but may not have an SD card or adaptor. This approach can also be used to set up a RPi that'll be used in a "headless" manner.
+
+Interacting with the GUI in a development setting can be accomplished a few different ways:
+
+1. Connect a Touchscreen to the RPi.
+2. Connect a usb mouse, usb keyboard, and HDMI display to the RPi.
+3. Enable SSH on the RPi using `sudo raspi-config`, then use X11 forwarding over SSH when connecting from your development machine.
+4. Enable VNC on the RPi using `sudo raspi-config`, then use a VNC client from your development machine. Note - it appears only the RealVNC client will work.
