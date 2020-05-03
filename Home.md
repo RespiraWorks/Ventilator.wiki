@@ -72,6 +72,7 @@ $ apt-get install pre-commit
 # Then activate pre-commit in this repository.
 $ pre-commit install
 ```
+# Cycle Controller
 
 ## PlatformIO
 
@@ -125,6 +126,10 @@ $ pio run -t upload
 ```
 
 OK, but how do you know that this is *doing* anything?  You'd need to decode messages off the serial bus.  As of 2020-04-25 this is a work in progress; see e.g. https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2.  Ask Miceuz@ if you want to help build this.
+
+# Graphical Interface
+
+
 
 # Recommended reading
 
