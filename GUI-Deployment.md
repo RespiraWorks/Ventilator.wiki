@@ -41,16 +41,6 @@ qemu-system-arm \
   -append 'root=/dev/sda2 panic=1' \
   -no-reboot
 ```
-### Enabling SSH
-Spin up QEMU instance of Raspbian image
-
-`$ sudo systemctl enable ssh`
-`$ sudo systemctl start ssh`
-
-Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
-
-[FROM HOST] `$ ssh -p5022 pi@localhost`
-
 ### Resizing the Raspbian image
 In this step, we use `qemu-img resize` to add 3GB of extra storage to the image for space to install docker and the docker GUI image.
 
@@ -61,14 +51,27 @@ Spin up a QEMU instance of the raspbian image file.
 `$ sudo fdisk -l /dev/sda/` (Note starting sector of Linux partition)
 
 `$ sudo fdisk /dev/sda`
-- Delete Linux partition
-- Create new partition (_type_: primary, _start_: starting sector of deleted partition, _end_: default, _remove ext4 signature_: no)
+- Delete Linux partition (`d` -> `2`)
+- Create new partition (`n` ->  _type_: primary, _start_: starting sector of deleted partition, _end_: default, _remove ext4 signature_: no)
 
-Write changes, exit fdisk, and shut down VM
+Write changes and exit fdisk (`w`)
+
+Shut down VM (`Ctrl+A` -> `C` -> `system_powerdown` -> `Ctrl+A` -> `X`)
 
 Spin up a QEMU instance of the image again.
 
 `$ sudo resize2fs /dev/sda2`
+
+### Enabling SSH
+Spin up QEMU instance of Raspbian image
+
+`$ sudo systemctl enable ssh`
+
+`$ sudo systemctl start ssh`
+
+Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
+
+[FROM HOST] `$ ssh -p5022 pi@localhost`
 
 ### Preparing a Raspberry Pi and Interacting with The GUI
 
