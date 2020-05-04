@@ -83,7 +83,7 @@ Interacting with the GUI in a development setting can be accomplished a few diff
 
 ### Troubleshooting Raspberry Pi Issues
 
-If you have difficulty connecting to the RPi, hook it up to a display, mouse, and keyboard and ensure that the Wifi or Ethernet configuration is correct. When using Wifi, you may need to add an ISO "country code" to the `/etc/wpa_supplicant/wpa_supplicant.conf` file. Here is an example that works for me. Note the `update_config=` will cause the file to be updated if you modify the configuration using the GUI.
+If you have difficulty connecting to the RPi, hook it up to a display, mouse, and keyboard and ensure that the Wifi or Ethernet configuration is correct. When using Wifi, you may need to add an ISO "country code" to the `/etc/wpa_supplicant/wpa_supplicant.conf` file. Here is an example that works for me. Note the `update_config=1` will cause the file to be updated if you modify the configuration using the GUI.
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
