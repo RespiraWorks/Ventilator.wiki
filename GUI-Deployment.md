@@ -11,7 +11,7 @@ When deployed to a Raspberry Pi, the system will look like this:
 
 Setting up the Raspberry Pi disk image is nontrivial. Thus, it is our goal to automate as much of it as possible. The overall approach is as follows:
 
-1. From our desired starting point, [Raspbian Buster lite](https://www.raspberrypi.org/downloads/raspbian/), currently, create an SSH-enabled version of the image. (This means loading the image, probably in a VM, and running `sudo systemctl enable ssh`.)
+1. From our desired starting point, [Raspbian Buster](https://www.raspberrypi.org/downloads/raspbian/), currently, create an SSH-enabled version of the image. (This means loading the image, probably in a VM, and running `sudo systemctl enable ssh`.)
 2. Resize the filesystem to accommodate the software we will install. (TODO: add how.)
 3. Save this image to a place where we can easily get it.
 4. Use automation to
