@@ -21,6 +21,7 @@ If you DO NOT have a Raspberry-Pi, we recommend getting:
 Nice to haves
 - Ethernet cable
 - Powered USB hub
+- [Elbow USB-C adapter](https://www.amazon.com/Poyiccot-2-Pack-Degree-Adapter-Extension/dp/B071XHQJG8/)
 - Water (PSA: stay hydrated!)
 
 Assembly
