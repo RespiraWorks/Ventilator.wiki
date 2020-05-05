@@ -68,7 +68,9 @@ Run the ansible playbook to install docker and set the image to automatically bo
 
 Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now boot into it from a Raspberry Pi by writing it to an SD card. When a GUI is uploaded to dockerhub, the ansible script will be updated to ensure the Pi automatically boots into the GUI too (TODO)
 
-## Running Raspbian (or compatible) image in a VM
+### Running Raspbian (or compatible) image in a VM
+
+_Note: this section is important only if you intend to develop or test without needing to use an actual Raspberry Pi 3B+._
 
 Running Raspbian in a VM (e.g. to do CI in a non ARM environment) is fairly easy. One approach is to use [QEMU](https://www.qemu.org/) and a some kernel tweaks to facilitate easy emulation. [This project](https://github.com/dhruvvyas90/qemu-rpi-kernel) describes how to do all of this with relative ease.
 
