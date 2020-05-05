@@ -12,7 +12,7 @@ When deployed to a Raspberry Pi, the system will look like this:
 Setting up the Raspberry Pi disk image is nontrivial. Thus, it is our goal to automate as much of it as possible. The overall approach is as follows:
 
 1. From our desired starting point, [Raspbian Buster](https://www.raspberrypi.org/downloads/raspbian/), currently, create an SSH-enabled version of the image. (This means loading the image, probably in a VM, and running `sudo systemctl enable ssh`.)
-2. Resize the filesystem to accommodate the software we will install. (TODO: add how.)
+2. Resize the filesystem to accommodate the software we will install.
 3. Save this image to a place where we can easily get it.
 4. Use automation to
     a. fire up a VM (e.g. using Vagrant) from the base image,
@@ -21,7 +21,54 @@ Setting up the Raspberry Pi disk image is nontrivial. Thus, it is our goal to au
 
 Although it may be possible to automate all these steps, step 4 is the most important and can easily become part of our CI system.
 
-### Running Raspbian (or compatible) image in a VM
+## Raspbian Image Generation
+### I. Resizing the Raspbian image
+In this step, we use `qemu-img resize` to add 3GB of extra storage to the image for space to install docker and the docker GUI image.
+
+[HOST] `$ qemu-img resize -f raw raspbian.img +3G`
+
+Spin up a QEMU instance of the raspbian image file.
+
+[QEMU] `$ sudo fdisk -l /dev/sda/` (Note starting sector of Linux partition)
+
+[QEMU] `$ sudo fdisk /dev/sda`
+- Delete Linux partition (`d` -> `2`)
+- Create new partition (`n` ->  _type_: primary, _start_: starting sector of deleted partition, _end_: default, _remove ext4 signature_: no)
+
+Write changes and exit fdisk (`w`)
+
+Shut down VM (`Ctrl+A` -> `C` -> `system_powerdown` -> `Ctrl+A` -> `X`)
+
+Spin up a QEMU instance of the image again.
+
+[QEMU] `$ sudo resize2fs /dev/sda2`
+### II. Enable SSH & CLI Booting
+Spin up a QEMU instance of the image
+
+[QEMU] `$ sudo systemctl enable ssh`
+
+[QEMU] `$ sudo systemctl start ssh`
+
+Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
+
+[HOST] `$ ssh -p5022 pi@localhost`
+
+Save host fingerprint
+
+Now to boot into Openbox by default, we first need to enable booting into the command line by default instead of the Raspbian desktop environment
+
+[QEMU] `$ sudo raspi-config`
+
+Navigate to `3 Boot Options` -> `Console`
+
+### III. Docker & Openbox (Automated)
+Run the ansible playbook to install docker and set the image to automatically boot into Openbox with the following command:
+
+[HOST] `$ ansible-playbook --ask-become-pass rpi-primer.yml`
+
+Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now boot into it from a Raspberry Pi by writing it to an SD card. When a GUI is uploaded to dockerhub, the ansible script will be updated to ensure the Pi automatically boots into the GUI too (TODO)
+
+## Running Raspbian (or compatible) image in a VM
 
 Running Raspbian in a VM (e.g. to do CI in a non ARM environment) is fairly easy. One approach is to use [QEMU](https://www.qemu.org/) and a some kernel tweaks to facilitate easy emulation. [This project](https://github.com/dhruvvyas90/qemu-rpi-kernel) describes how to do all of this with relative ease.
 
@@ -33,45 +80,16 @@ qemu-system-arm \
   -M versatilepb \
   -cpu arm1176 \
   -m 256 \
-  -hda 2020-02-13-raspbian-buster-lite.img \
+  -hda 2020-02-13-raspbian-buster.img \
   -net nic \
   -net user,hostfwd=tcp::5022-:22 \
-  -dtb qemu-rpi-kernel/versatile-pb.dtb \
-  -kernel qemu-rpi-kernel/kernel-qemu-4.19.50-buster \
+  -dtb versatile-pb.dtb \
+  -kernel kernel-qemu-4.19.50-buster \
   -append 'root=/dev/sda2 panic=1' \
   -no-reboot
 ```
-### Resizing the Raspbian image
-In this step, we use `qemu-img resize` to add 3GB of extra storage to the image for space to install docker and the docker GUI image.
 
-`$ qemu-img resize -f raw raspbian.img +3G`
-
-Spin up a QEMU instance of the raspbian image file.
-
-`$ sudo fdisk -l /dev/sda/` (Note starting sector of Linux partition)
-
-`$ sudo fdisk /dev/sda`
-- Delete Linux partition (`d` -> `2`)
-- Create new partition (`n` ->  _type_: primary, _start_: starting sector of deleted partition, _end_: default, _remove ext4 signature_: no)
-
-Write changes and exit fdisk (`w`)
-
-Shut down VM (`Ctrl+A` -> `C` -> `system_powerdown` -> `Ctrl+A` -> `X`)
-
-Spin up a QEMU instance of the image again.
-
-`$ sudo resize2fs /dev/sda2`
-
-### Enabling SSH
-Spin up QEMU instance of Raspbian image
-
-`$ sudo systemctl enable ssh`
-
-`$ sudo systemctl start ssh`
-
-Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
-
-[FROM HOST] `$ ssh -p5022 pi@localhost`
+The appropriate kernel (kernel-qemu-4.19.50-buster) and device tree (versatile-pb.dtb) must be in the same directory as the Raspbian image (2020-02-13-raspbian-buster.img)
 
 ### Preparing a Raspberry Pi and Interacting with The GUI
 
