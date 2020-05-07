@@ -22,7 +22,7 @@ Integration tests check that the software low-level layers integrate properly wi
 These are basically unit tests, but with hardware in the loop: They need to use the actual low-level layers, but the high level layers can be test-specific.
 
 ## Functional tests
-Functional tests, which check that the software actually does what it is supposed to do, and these usually need to use the actual software in its entirety, preferably in release mode, as they are the .
+Functional tests, which check that the software actually does what it is supposed to do, and these usually need to use the actual software in its entirety, preferably in release mode, as they are the most complete tests we run.
 For that reason, they are preferably run on the target chip, but this rule is not set in stone.
 
 # Testing on the platform
