@@ -3,7 +3,7 @@ When working on embedded software, there are some things that can be tested with
 
 Anything that involves the physical signals obviously falls into the second category. But some functional tests also need to be performed on the actual target in order to capture issues that are specific to the hardware.
 
-We usually distinguish three types of system tests for embedded software:
+We usually distinguish three types of tests for embedded software:
 * Unit tests, which I think everybody is familiar with, that can usually be run outside the actual target.
 * Integration tests, which are similar to units tests but involve the physical signals and should therefore be run on the target.
 * Functional tests, which are the most complete tests and can be run either on the actual target or not, depending on their scope, and on the stage of development.
