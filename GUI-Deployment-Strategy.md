@@ -61,7 +61,7 @@ Now to boot into Openbox by default, we first need to enable booting into the co
 
 [QEMU] `$ sudo raspi-config`
 
-Navigate to `3 Boot Options` -> `Console`
+Navigate to `3 Boot Options` -> `Console Autologin`
 
 ### III. Docker & Openbox (Automated)
 Run the ansible playbook to install docker and set the image to automatically boot into Openbox with the following command:
