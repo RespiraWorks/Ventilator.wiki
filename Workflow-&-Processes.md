@@ -31,10 +31,9 @@ If you're new to git, the concept of rebasing your branch may be foreign to you.
 
 Say you've got a git branch that you're working on which fixes some issue.  Before that branch can get merged into the master some time will pass.  Design reviews have to occur, changes made based on that feedback, etc.  During that time other changes will have been made to the master, so you want to rebase before the final commit.
 
-The command to rebase your branch onto the master is the following:
-`git rebase origin/master`
+Before you do your rebase you'll want to perform a fetch.  `git fetch`.  Fetch gets the latest content from origin and updates the origin/foo pointers ("branches").  Without that, the next command will rebase to whatever was the last-known state of origin, which might be old.
 
-This will make sure that you're rebasing against an up to date version of the master branch.
+Once that's done you can rebase using `git rebase origin/master`.  This command will make sure that you're rebasing against an up to date version of the master branch.
 
 There may be conflicts caused by this, so you may have to go through a few cycles of fixing conflicts and then continuing the merge.  Check the git documentation for all the details, but you basically edit the file that's got the conflicts and correct them, `git add` the updated file, then continue the rebase using
 `git rebase --continue`
