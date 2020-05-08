@@ -87,13 +87,13 @@ qemu-system-arm \
   -hda 2020-02-13-raspbian-buster.img \
   -net nic \
   -net user,hostfwd=tcp::5022-:22 \
-  -dtb versatile-pb.dtb \
+  -dtb versatile-pb-buster.dtb \
   -kernel kernel-qemu-4.19.50-buster \
   -append 'root=/dev/sda2 panic=1' \
   -no-reboot
 ```
 
-The appropriate kernel (kernel-qemu-4.19.50-buster) and device tree (versatile-pb.dtb) must be in the same directory as the Raspbian image (2020-02-13-raspbian-buster.img)
+The appropriate kernel (kernel-qemu-4.19.50-buster) and device tree (versatile-pb-buster.dtb) must be in the same directory as the Raspbian image (2020-02-13-raspbian-buster.img)
 
 ### Preparing a Raspberry Pi and Interacting with The GUI
 
