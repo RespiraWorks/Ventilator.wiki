@@ -3,7 +3,7 @@
 We follow trunk workflow. You cannot commit to master. Focus on one feature and keep your branch short.
 1. branch out from master
 2. implement one thing
-3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history).
+3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history).  See below for some additional details on rebasing.
 4. make pull request
 5. once your code is approved, merge (using the Github Merge button with creation of a merge commit). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
 
@@ -25,3 +25,30 @@ Each PR must be reviewed by at least one other person. We determine code review 
   * [Alpha GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/1)
 * **[Labels](https://github.com/RespiraWorks/VentilatorSoftware/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
+
+# Hints on rebasing a branch
+If you're new to git, the concept of rebasing your branch may be foreign to you.  Rebasing basically means pulling your branch forward in time so it looks like a branch off the current master.  Doing this makes the git history much neater and makes it easier to tell where a problem occurred later.
+
+Say you've got a git branch that you're working on which fixes some issue.  Before that branch can get merged into the master some time will pass.  Design reviews have to occur, changes made based on that feedback, etc.  During that time other changes will have been made to the master, so you want to rebase before the final commit.
+
+The command to rebase your branch onto the master is the following:
+`git rebase origin/master`
+
+This will make sure that you're rebasing against an up to date version of the master branch.
+
+There may be conflicts caused by this, so you may have to go through a few cycles of fixing conflicts and then continuing the merge.  Check the git documentation for all the details, but you basically edit the file that's got the conflicts and correct them, `git add` the updated file, then continue the rebase using
+`git rebase --continue`
+
+Once the rebase is done you'll want to make sure you code still builds and fix any problems caused by the rebase.  Then, force push your new branch:
+`git push -f`
+
+After the rebase if you check the `git status` git may helpfully suggest that you pull in the latest changes from your branch.  For example:
+`--->git status`   
+`On branch issue_215_stm32hal`   
+`Your branch and 'origin/issue_215_stm32hal' have diverged,`   
+`and have 91 and 16 different commits each, respectively.`   
+`  (use "git pull" to merge the remote branch into yours)`   
+`nothing to commit, working tree clean`  
+
+You may be tempted to `git pull` like the comment suggests.  **Don't do it, it's a trap!**  Git is helpfully suggesting how you can merge back into the branch that you're working on, but you don't want to do that.  Think of your remote branch as a write only backup of your work.  You don't want to pull changes from it, you want to push your new rebased version onto it.  That's why you want to `git push -f`.  You need to force the push (hence the -f) because you're overwriting the previous remote version.
+
