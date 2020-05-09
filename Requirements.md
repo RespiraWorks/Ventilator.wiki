@@ -1,6 +1,6 @@
-# User-facing requirements
+This page is the index for the ventilator's software requirements.
 
-User-facing requirements for the final product are currently tracked [here](https://drive.google.com/file/d/1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX/view) but will be moved into the current wiki
+The requirements here are a subset of the [canonical top-level requirements](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q).
 
 # Alpha milestone
 
