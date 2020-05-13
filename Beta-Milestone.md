@@ -24,8 +24,8 @@ Functional requirements are based on a variety of standards and regulations and 
 As well as much more robust testing and debugging:
 * A debugging interface - ability for developers to debug what's going on in more detail than the user-facing GUI provides
 * Continuous Integration that runs tests on a real device:
-** Running unit tests against a device - which is also critical for validating the correctness of the HAL
-** Running integration tests against a full ventilator assembly
+  * Running unit tests against a device - which is also critical for validating the correctness of the HAL
+  * Running integration tests against a full ventilator assembly
 * Continuous Integration that builds a GUI image for RPi
 * Simulation testing of the controller against a ventilator model in Modelica
 
