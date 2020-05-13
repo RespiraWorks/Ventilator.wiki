@@ -5,9 +5,31 @@ This is an up-to-date snapshot of requirements for the Beta milestone. Ideally, 
 * If you learn that something is not a requirement, edit the page.
 * If you find yourself wondering about a requirement, find out the answer (eg. ask on Slack) and edit the page.
 
+# Dates
+
+TODO - when do we want to deliver Beta? Ethan mentioned ~6-8 weeks.
+
 # Objectives
 
-TBD
+TODO - this needs to be expanded and clarified.
+
+Beta will functionally implement most of what the final version needs to have, lacking only completeness of validation, regulatory documentation etc. This includes:
+
+* New ventilation modes supported by the controller and in the GUI
+* Other device functionality, such as alarms and self-test mode
+* A new GUI, developed by ICS
+
+Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool.
+
+As well as much more robust testing and debugging:
+* A debugging interface - ability for developers to debug what's going on in more detail than the user-facing GUI provides
+* Continuous Integration that runs tests on a real device:
+** Running unit tests against a device - which is also critical for validating the correctness of the HAL
+** Running integration tests against a full ventilator assembly
+* Continuous Integration that builds a GUI image for RPi
+* Simulation testing of the controller against a ventilator model in Modelica
+
+The above is a raw draft, there is still much planning to do.
 
 # Requirements
 
