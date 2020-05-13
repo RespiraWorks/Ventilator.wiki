@@ -38,3 +38,15 @@ TBD
 # Issue hotlists
 
 TBD
+
+# Brain dump, to be sorted and reorganized into sections above
+
+We also need:
+* Calibration tools/modes for subsystems
+* Validation testing plans for specific subsystems (this might be software or additional documentation overhead)
+* Listing and managing the software-specific risks (note: this work is underway [here](https://docs.google.com/spreadsheets/d/1qlTV5HqxnhlJXuhbSsEIfU-YwnN6PzgASv9_2dc5-cM/edit?usp=sharing) by jam@)
+* We need a software architecture review
+
+Specific software designs needed:
+* A design for alarm management ([Slack thread](https://respiraworks.slack.com/archives/C0100SF3N5T/p1589153203185000))
+* A design for controller self-test mode ([Slack thread](https://respiraworks.slack.com/archives/C0100SF3N5T/p1589153203185000))
