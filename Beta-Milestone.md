@@ -7,16 +7,22 @@ This is an up-to-date snapshot of requirements for the Beta milestone. Ideally, 
 
 # Dates
 
-TODO - when do we want to deliver Beta? Ethan mentioned ~6-8 weeks.
+Begin testing: July 1
+End testing: Aug 31
+Capstone achievement - critical design review that verifies the requirements compliance matrix
 
 # Objectives
 
 TODO - this needs to be expanded and clarified.
+* Functionally complete
+* Test infrastructure - how to test functional requirements
+* Documentation infrastructure - propagating test results through reports
+* 
 
 Beta will functionally implement most of what the final version needs to have, lacking only completeness of validation, regulatory documentation etc. This includes:
 
-* New ventilation modes supported by the controller and in the GUI
-* Other device functionality, such as alarms and self-test mode
+* New ventilation modes supported by the controller and in the GUI (AC and PSV)
+* Other device functionality, such as alarms and self-test mode, debug interface
 * A new GUI, developed by ICS
 
 Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool. [Here](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q) is a list of these requirements compiled by dburhham@ - as of May 12, it is still being refined.
@@ -59,6 +65,8 @@ Specific software designs needed:
 We need simulated integration testing of physical scenarios such as "patient is hooked up" etc.
 
 We have a sub-team of folks from Modelon who hang out on [#modelica](https://app.slack.com/client/T0102KRCH5M/C011HUP75EJ) and build a model of the system (ventilator + patient + controller) in Modelica, a language for simulating physical systems. We want to integrate our Controller with that model so we can simulate what would happen if the real ventilator was being controlled by it. See [these meeting notes](https://docs.google.com/document/d/14lrTVcYuuUii7QTvuJJneex-_uKSHQ33Hg9CR5pOARo/edit#heading=h.cpwphjtw2hj8) for more.
+
+Can we check in regularly against Modelica to gain confidence that we're meeting functional requirements?
 
 Contact persons:
 * On Modelica side, John Batteh and Elizabeth Hillstrom.
