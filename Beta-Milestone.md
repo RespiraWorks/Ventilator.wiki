@@ -42,6 +42,7 @@ TBD
 # Brain dump, to be sorted and reorganized into sections above
 
 We also need:
+* Architecture / preliminary design review
 * Calibration tools/modes for subsystems
 * Validation testing plans for specific subsystems (this might be software or additional documentation overhead)
 * Listing and managing the software-specific risks (note: this work is underway [here](https://docs.google.com/spreadsheets/d/1qlTV5HqxnhlJXuhbSsEIfU-YwnN6PzgASv9_2dc5-cM/edit?usp=sharing) by jam@)
