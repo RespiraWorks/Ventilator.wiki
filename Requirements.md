@@ -1,6 +1,4 @@
-This page is the index for the ventilator's software requirements.
-
-The requirements here are a subset of the [canonical top-level requirements](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q).
+This page is the entry point for understanding the ventilator's software requirements per milestone.
 
 # Alpha milestone
 
@@ -8,4 +6,4 @@ We have completed the Alpha milestone. See [Alpha Milestone](https://github.com/
 
 # Beta milestone
 
-Beta is the milestone we're currently aiming for. See [Beta Milestone](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Beta-Milestone).
+Beta is the milestone we're currently aiming for. Requirements for Beta are discussed at [Beta Milestone](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Beta-Milestone).
