@@ -1,6 +1,6 @@
 # This milestone is complete.
 
-**Information below only for posterity.**
+_Information below only for posterity._
 
 # Objectives
 * Provide a physical proof-of-concept for demonstration and review with medical experts
