@@ -6,7 +6,6 @@ Product:
 * [Beta](Beta-milestone)
 
 Dev workflow:
-* [Creating & managing issues](Creating-&-managing-issues)
 * [Workflow & Processes](Workflow-&-Processes)
 
 Design:
