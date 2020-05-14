@@ -1,1 +1,0 @@
-https://github.com/RespiraWorks/VentilatorSoftware/blob/cd3e57a62921738293cf14b4db8744f1fde7bca8/common/generated_libs/network_protocol/network_protocol.proto#L1
