@@ -39,7 +39,7 @@ The above is a raw draft, there is still much planning to do.
 
 ## Functional requirements
 
-Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool. [This doc](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q) contains a list of these requirements. Look at "System requirements" and "Software requirements". As of May 13, both are still being refined.
+Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool. [This doc](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q) is the top-level index of these requirements. Look at "System requirements". As of May 13, Software requirements are being discussed [here](https://docs.google.com/spreadsheets/d/1YrEav55_uxZ-TiyRyuloUBfCu_i24GubZoLCKv5SxVE/edit#gid=0). As of May 13, both system and software requirements are still being refined.
 
 # Issue hotlists
 
