@@ -1,7 +1,5 @@
 [Home](Home)
 
-[This sidebar](_Sidebar)
-
 Product:
 * [Requirements](Requirements)
 * [Alpha](Alpha-milestone)
