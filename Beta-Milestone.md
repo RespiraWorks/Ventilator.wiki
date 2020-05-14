@@ -25,8 +25,6 @@ Beta will functionally implement most of what the final version needs to have, l
 * Other device functionality, such as alarms and self-test mode, debug interface
 * A new GUI, developed by ICS
 
-Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool. [Here](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q) is a list of these requirements compiled by dburhham@ - as of May 12, it is still being refined.
-
 As well as much more robust testing and debugging:
 * A debugging interface - ability for developers to debug what's going on in more detail than the user-facing GUI provides
 * Continuous Integration that runs tests on a real device:
@@ -39,7 +37,9 @@ The above is a raw draft, there is still much planning to do.
 
 # Requirements
 
-TBD
+## Functional requirements
+
+Functional requirements are based on a variety of standards and regulations and will be managed in the Valispace tool. [This doc](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.hns1phejm63q) contains a list of these requirements. Look at "System requirements" and "Software requirements". As of May 13, both are still being refined.
 
 # Issue hotlists
 
