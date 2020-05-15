@@ -51,7 +51,7 @@ We have Github events (PRs open/close, issues) connected to `#software-notificat
 # Code structure
 
 * `common` - code shared across controller and GUI (mostly UART communications)
-* `controller` - arduino/stm32 code for hardware controller
+* `controller` - stm32 code for hardware controller
 * `gui` - graphical interface
 
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
@@ -104,12 +104,11 @@ Sometimes PlatformIO can get into a bad state - e.g. if things don't build for y
 $ rm -rf .pio/
 ```
 
-This has been tested with an RF-nano Arduino board, which has similar parts and
-pinout to an Arduino Nano.
+This used to be run and tested on arduino, but we have now transitioned to STM32.
 
-## Running on an Arduino
+## Running on the controller
 
-Plug in the Arduino to your laptop, then ask platformio to list all devices connected.  You should see a USB serial port corresponding to your device.
+Plug in the STM32 to your laptop, then ask platformio to list all devices connected.  You should see a USB serial port corresponding to your device.
 
 ```
 $ pio device list
@@ -131,6 +130,7 @@ If you get the following error, it means platformio was unable to find a connect
 # This means pio couldn't find a device to upload to.  Check that it's connected?
 Error: Please specify `upload_port` for environment or use global `--upload-port` option.
 ```
+Alternatively, you can upload the firmware.elf and firmware.bin files to the controller as mounted USB storage device.
 
 OK, but how do you know that this is *doing* anything?  You'd need to decode messages off the serial bus.  As of 2020-04-25 this is a work in progress; see e.g. https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2.  Ask Miceuz@ if you want to help build this.
 
