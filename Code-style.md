@@ -1,4 +1,4 @@
-For C++, we generally follow the [Google C++ Style Guide]. 
+For C++, we generally follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html). 
 
 # Naming Conventions
 
