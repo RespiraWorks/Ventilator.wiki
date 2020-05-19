@@ -7,7 +7,7 @@ Product:
 
 Dev workflow:
 * [Workflow & Processes](Workflow-&-Processes)
-
+* [Code Style](Code-style)
 Design:
 * [Design](Design)
 * [Embedded software testing](Embedded-software-testing)
