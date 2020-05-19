@@ -56,6 +56,8 @@ We have Github events (PRs open/close, issues) connected to `#software-notificat
 
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
 
+Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Code-style).
+
 # Setting up your development environment
 
 ## Precommit hooks
@@ -72,10 +74,6 @@ $ apt-get install pre-commit
 # Then activate pre-commit in this repository.
 $ pre-commit install
 ```
-
-## Code style naming conventions
-
-We had agreed to (almost) google style, where we have `ClassesLikeThis`, `methods_and_variables_like_this` and `member_variables_like_this_`.
 
 # Cycle Controller
 
