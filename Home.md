@@ -72,6 +72,11 @@ $ apt-get install pre-commit
 # Then activate pre-commit in this repository.
 $ pre-commit install
 ```
+
+## Code style naming conventions
+
+We had agreed to (almost) google style, where we have `ClassesLikeThis`, `methods_and_variables_like_this` and `member_variables_like_this_`.
+
 # Cycle Controller
 
 ## PlatformIO
