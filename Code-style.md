@@ -1,6 +1,14 @@
-# Naming Conventions
-We had agreed to (almost) google style, where we have `ClassesLikeThis`, `methods_and_variables_like_this` and `member_variables_like_this_`.
+For C++, we generally follow the [Google C++ Style Guide]. 
 
-# How to set up VS Code to the formatting rules
+# Naming Conventions
+
+Per above, we intend to follow the Google style guide: classes `LikeThis`, functions and methods `LikeThis()` (trivial methods `like_this()`), local variables `like_this`, and class member variables `like_this_`. As of writing, this is not enforced, but we intend to enforce it.
+
+# Formatting
+We autoformat both C++ and Python code: c++ using `clang-format`, Python using `black`.
+
+Make sure you install our [pre-commit hooks](https://github.com/RespiraWorks/VentilatorSoftware/wiki#precommit-hooks): they will reformat your code on commit, and error out if any changes were made (in that case, simply amend your commit with the formatting changes).
+
+## How to set up VS Code to the formatting rules
  * take this plugin https://marketplace.visualstudio.com/items?itemName=xaver.clang-format
  * point it to the clang-format binary at `~/.cache/pre-commit-jlebar`
