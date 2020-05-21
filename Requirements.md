@@ -12,6 +12,10 @@ We intend to formally manage our product requirements (both hardware and softwar
 
 Not yet, but we're trying to get there: many of them need clarification, many are missing, some may be vague or redundant. If something looks off, it probably is - please do your part to clarify it and edit the requirement - see below how.
 
+## How do I use Valispace efficiently?
+
+See [Using-Valispace](Using Valispace).
+
 ## Is everything in Valispace?
 
 As of writing (May 19), system requirements have been transferred from [this spreadsheet](https://drive.google.com/file/d/1HgBBUELFsKxpqV9qQ_b9u50Z6b0gqHHX/view?usp=sharing) and software requirements from [this spreadsheet](https://docs.google.com/spreadsheets/d/1YrEav55_uxZ-TiyRyuloUBfCu_i24GubZoLCKv5SxVE/edit#gid=0) to Valispace. There is a top-level requirements index document [here](https://docs.google.com/document/d/18nqg36VkDUn594jnHEbXHlZkW_4Bj2x9HIhAgLesSlw/edit#heading=h.7d6o03ezbpqo) which contains a few other categories of requirements that haven't been transferred to Valispace.
