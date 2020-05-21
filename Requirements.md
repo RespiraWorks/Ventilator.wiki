@@ -14,7 +14,7 @@ Not yet, but we're trying to get there: many of them need clarification, many ar
 
 ## How do I use Valispace efficiently?
 
-See [Using-Valispace](Using Valispace).
+See [Using Valispace](Using-Valispace).
 
 ## Is everything in Valispace?
 
