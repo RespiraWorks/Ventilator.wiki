@@ -2,6 +2,7 @@
 
 Product:
 * [Requirements](Requirements)
+* [Using Valispace](Using-Valispace)
 * [Alpha](Alpha-milestone)
 * [Beta](Beta-milestone)
 
