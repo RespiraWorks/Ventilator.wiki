@@ -2,11 +2,12 @@
 
 ## Overview 
 
-[**Overview screencast**](https://www.dropbox.com/s/8l98n8822l3pidf/RespiraWorks-GitHub-Editing_SystemDesign_Content.mov?dl=0).
+[**Overview screencast**](https://www.dropbox.com/s/8l98n8822l3pidf/RespiraWorks-GitHub-Editing_SystemDesign_Content.mov?dl=0)
 
 *(screencast - total time: 32:37)*
 
 **Screencast contents:**
+
 * 0:00 - Repository architecture
 * 12:11 - Editing files
 * 20:35 - Committing changes, creating a branch, and issuing a pull request (PR) via the GitHub web interface
