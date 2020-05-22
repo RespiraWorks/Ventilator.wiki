@@ -27,3 +27,4 @@ We use Workast, a task-tracking tool, to organize and delegate the updates that 
 * Task cards are assigned to no one by default. **Assign yourself to a card when you start working on it so others know not to work on it.**
 * Prioritize tasks with the "High Priority" tag (red bar on the task card) first. These are likely tasks that are blocking others' work. 
 * If you're looking for something to help with, look at the "Content Changes Needed" list first and grab a task there. "Missing Content (#todos)" is the second priority. If you have questions, contact @gracecanfield
+* Only mark a task completed after you receive approval on a PR and your change has been merged to master.
