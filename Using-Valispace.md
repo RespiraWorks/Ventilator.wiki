@@ -1,5 +1,8 @@
 This page should be a collection of best practices and tips on using Valispace in the context of our project.
 
+# How to get access
+Go to `#requirements` slack channel and look at the pinned messages.
+
 # Guidelines
 
 TODO How should our hierarchy of reqs look like - eg. when do you need a separate spec vs a separate section vs tag?
