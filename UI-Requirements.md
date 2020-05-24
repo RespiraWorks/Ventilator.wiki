@@ -35,4 +35,5 @@ Overall UI flow:
   * Things must be visible from a certain distance
   * Errors can kill a patient, and the UI is used by overworked staff. It is very important to design for minimizing chance of human error.
   * Consider the likely working conditions - eg maybe we need a dark and a light theme? Or maybe not.
+  * The UI should be colorblind-friendly, at least for elements where discerning the color is safety-critical.
 
