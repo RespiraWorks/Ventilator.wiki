@@ -24,8 +24,9 @@ We use Workast, a task-tracking tool, to organize and delegate the updates that 
 
 ### Guidelines for Using Workast
 
-* Prioritize tasks in the `#ToDo: Short-term` list first.
+
 * Task cards are assigned to no one by default. **Assign yourself to a card when you start working on it so others know not to work on it, and move it into the `In Progress` column.**
-* Prioritize tasks with the "High Priority" tag (red bar on the task card) first. These are likely tasks that are blocking others' work. 
-* If you're looking for something to help with, look at the "Content Changes Needed" list first and grab a task there. "Missing Content (#todos)" is the second priority. If you have questions, contact @gracecanfield
+* Focus on tasks in the `#ToDo: Short-term` list first. Within that, prioritize tasks with the "High Priority" tag (red bar on the task card) first. These are likely tasks that are blocking others' work. 
+* If there are no tasks in the `#ToDo: Short-term` list, work on tasks in the `#ToDo: Long-term` list.
+* After you finish working on a task and submit a PR (be sure to assign a reviewer or no one will be notified!), move the task in Workast to the `In Review` column. 
 * Only mark a task completed after you receive approval on a PR and your change has been merged to master.
