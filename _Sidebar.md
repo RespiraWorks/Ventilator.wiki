@@ -2,9 +2,10 @@
 
 Product:
 * [Requirements](Requirements)
+* [UI Requirements](UI-Requirements)
 * [Using Valispace](Using-Valispace)
-* [Alpha](Alpha-milestone)
 * [v0.2](v0.2-Milestone)
+* [Alpha](Alpha-milestone) (done)
 
 Dev workflow:
 * [Workflow & Processes](Workflow-&-Processes)
