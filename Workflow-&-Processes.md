@@ -13,6 +13,10 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 Each PR must be reviewed by at least one other person. To find a reviewer, either see who authored or reviewed recent changes to this file, or ask on `#software`.
 
+You can merge only if all precommit workflows pass, and after all reviewers have either approved the full contents of the PR or indicated that you don't need to wait for their approval.
+
+After "approval with comments", it's fine to address the comments and merge the PR if the changes are trivial. Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for another review round.
+
 # Using GitHub Issues
 
 * **[Milestones](https://github.com/RespiraWorks/VentilatorSoftware/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
