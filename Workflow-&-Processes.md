@@ -11,7 +11,7 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 # Code Review
 
-Each PR must be reviewed by at least one other person. To find a reviewer, either see who authored or reviewed recent changes to this file, or ask on `#software`.
+Each PR must be reviewed by at least one other person. When you create a PR, it is posted automatically to `software-notifications` channel. To find a reviewer, either see who authored or reviewed recent changes to this file, or ask on `#software`.
 
 You can merge only if all precommit workflows pass, and after all reviewers have either approved the full contents of the PR or indicated that you don't need to wait for their approval.
 
