@@ -4,7 +4,7 @@ Product:
 * [Requirements](Requirements)
 * [Using Valispace](Using-Valispace)
 * [Alpha](Alpha-milestone)
-* [Beta](Beta-milestone)
+* [v0.2](v0.2-Milestone)
 
 Dev workflow:
 * [Workflow & Processes](Workflow-&-Processes)
