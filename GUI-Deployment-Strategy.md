@@ -57,12 +57,6 @@ Shut down and spin up the instance to save changes. For Ansible to be able to co
 
 Save host fingerprint
 
-Now to boot into Openbox by default, we first need to enable booting into the command line by default instead of the Raspbian desktop environment
-
-[QEMU] `$ sudo raspi-config`
-
-Navigate to `3 Boot Options` -> `Console Autologin`
-
 ### III. Docker & Openbox (Automated)
 Run the ansible playbook to install docker and set the image to automatically boot into Openbox with the following command:
 
