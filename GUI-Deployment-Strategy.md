@@ -31,7 +31,7 @@ In this step, we use `qemu-img resize` to add 3GB of extra storage to the image 
 
 Spin up a QEMU instance of the raspbian image file.
 
-[QEMU] `$ sudo fdisk -l /dev/sda/` (Note starting sector of Linux partition)
+[QEMU] `$ sudo fdisk -l /dev/sda` (Note starting sector of Linux partition)
 
 [QEMU] `$ sudo fdisk /dev/sda`
 - Delete Linux partition (`d` -> `2`)
