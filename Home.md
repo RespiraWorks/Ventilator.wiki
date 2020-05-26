@@ -31,3 +31,9 @@ We use Workast, a task-tracking tool, to organize and delegate the updates that 
 * After you finish working on a task, submit a PR (be sure to assign a reviewer—Grace or Martin—or no one will be notified!), and link to the Workast task from the description of your PR. *(More details on how to edit and submit PRs are found in the overview screencast linked above.)*
 * Move the task in Workast to the `In Review` column. Link to your GitHub PR as a comment on the Workast task.
 * Only mark a task completed after you receive approval on a PR and your change has been merged to master.
+
+
+### Guidelines for Pull Requests
+
+* For change-makers: If you are the author of a branch and a reviewer has made comments, don't resolve those comments yourself. Comment on comments to note that you've made updates accordingly and then let the reviewer resolve comments as they're confirming the updates.
+* For reviewers: If you notice nitpicky fixes, just edit the files yourself rather than asking the change-maker to make a bunch of fixes. This will save time.
