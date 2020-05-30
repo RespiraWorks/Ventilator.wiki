@@ -1,13 +1,10 @@
-# Build status
-
-[![Build Status](https://travis-ci.com/RespiraWorks/VentilatorSoftware.svg?branch=master)](https://travis-ci.com/RespiraWorks/VentilatorSoftware)
-
 # What is this?
 
 This is software for the RespiraWorks open source ventilator. Read more here:
   * [Website](https://respira.works/)
   * [GoFundMe page](https://www.gofundme.com/f/open-source-pandemic-ventilator)
-
+  * [System design (hardware design) repository](https://github.com/RespiraWorks/SystemDesign)
+  
 It is a “monorepo” in that it contains all the code that will be deployed to different devices. This is an easier way to deal with shared and tightly coupled code. 
 
 # Do you want to contribute?
@@ -50,15 +47,20 @@ We have Github events (PRs open/close, issues) connected to `#software-notificat
 
 # Code structure
 
+Production code primarily resides in the following sub directories:
+
 * `common` - code shared across controller and GUI (mostly UART communications)
 * `controller` - stm32 code for hardware controller
 * `gui` - graphical interface
 
+Documentation on how to build and test the code is in those directories. Try to keep
+documentation close to the code that it explains. If you you make changes that affect
+assumptions about hardware or build toolchain, make sure the relevant documentation
+is updated.
+
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
 
 Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Code-style).
-
-# Setting up your development environment
 
 ## Precommit hooks
 
@@ -74,121 +76,6 @@ $ apt-get install pre-commit
 # Then activate pre-commit in this repository.
 $ pre-commit install
 ```
-
-# Cycle Controller
-
-## PlatformIO
-
-We use [platformio](https://platformio.org/) for building the controller code.  platformio has a CLI and an IDE.  You'll need the platformio CLI in order to build from the command-line, even if you also install the IDE.
-
- * Install CLI: https://docs.platformio.org/en/latest/core/installation.html#super-quick-mac-linux
- * Install IDE: https://docs.platformio.org/en/latest/integration/ide/vscode.html#installation
-
-Here's a [video introduction](https://www.youtube.com/watch?v=EIkGTwLOD7o) to platformio.
-
-PlatformIO works on Windows as well. You'll need to install [Atom](https://atom.io/), [Clang+LLVM](https://releases.llvm.org/download.html), and [Python](https://www.python.org/downloads/windows/). (Note: you may be asked to install Python 2.7, but PlatformIO works with Python 3.5+ as well, ostensibly.)
-
-## Building and testing
-
-After installing platformio, you should be able to build and test as follows.
-
-```
-$ ./test.sh
-# This will run a few commands, such as "platformio run" and
-# "platformio test -e native".
-```
-
-This is the same script that runs on our continuous integration server (Travis CI).
-Run it frequently during development to catch errors/style violations early.
-
-Sometimes PlatformIO can get into a bad state - e.g. if things don't build for you at `master`, try:
-
-```
-$ rm -rf .pio/
-```
-
-This used to be run and tested on arduino, but we have now transitioned to STM32.
-
-## Running on the controller
-
-Plug in the STM32 to your laptop, then ask platformio to list all devices connected.  You should see a USB serial port corresponding to your device.
-
-```
-$ pio device list
-/dev/cu.usbserial-14220
------------------------
-Hardware ID: USB VID:PID=1A86:7523 LOCATION=20-2.2
-Description: USB2.0-Serial
-```
-
-Now you can build and upload to the device:
-
-```
-$ pio run -t upload
-```
-
-If you get the following error, it means platformio was unable to find a connected device.
-
-```
-# This means pio couldn't find a device to upload to.  Check that it's connected?
-Error: Please specify `upload_port` for environment or use global `--upload-port` option.
-```
-Alternatively, you can upload the firmware.elf and firmware.bin files to the controller as mounted USB storage device.
-
-OK, but how do you know that this is *doing* anything?  You'd need to decode messages off the serial bus.  As of 2020-04-25 this is a work in progress; see e.g. https://github.com/RespiraWorks/VentilatorSoftware/commit/69ae546cbfaf76a98f0ae169581c22903381a4b2.  Ask Miceuz@ if you want to help build this.
-
-# Graphical Interface
-
-## Qtcreator
-
-We're using the tool Qtcreator to create the qml layout file (main.qml) that is used to generate the graphical user interface. Note that any ressources (E.g. Images, other qml files) need to be referenced in the qml.qrc file.
-
-## Installing Qt Dependencies
-
-To install the necessary Qt dependencies, use:
-
-```
-sudo apt install build-essential qml-module-qtquick-controls2 qml-module-qtquick-layouts qtdeclarative5-dev qtquickcontrols2-5-dev libqt5quick* libqt5charts5-dev qt5-qmake qml-module-qtquick2 qt5-default qml-module-qtcharts
-```
-
-**Please note** that on the Rpi, we are currently using version 5.11.3 of Qt.
-
-## Installing Qtcreator
-
-To install Qtcreator, use:
-```
-sudo apt-get install qtcreator
-```
-
-## Building
-
-To build the GUI code, move the the gui directory and type:
-```
-./build.sh
-```
-
-Upon a successful compilation, the executable file is accessible as:
-```
-./build/ProjectVentilatorGUI
-```
-
-If you are running the application remotely, via ssh for example, don't forget to set the display environment variable:
-```
-export DISPLAY=:0
-```
-
-## Screen resolution issues
-
-The qml layout has been designed for a resolution of 1024x600, in case of the display defaulting to some other setting, this messes up the GUI layout. If this randomly happens to you (it did to me), add the following to the /boot/config.txt file on your Rpi.
-```
-hdmi_cvt=1024 600 60 3 0 0 0
-
-# uncomment to force a specific HDMI mode (this will force VGA)
-hdmi_group=2
-hdmi_mode=87
-```
-
-
 
 # Recommended reading
 
