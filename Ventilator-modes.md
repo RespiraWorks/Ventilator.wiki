@@ -57,3 +57,5 @@ The operator defines the following control parameters:
  - Patient pressure
  - flow rate
  - FiO2.
+
+*jlebar*: I don't believe it's possible to control both patient pressure and flow rate.  Trying to clarify this in https://respiraworks.slack.com/archives/C011UMNUWGZ/p1590904911451700?thread_ts=1590895687.450400&cid=C011UMNUWGZ and https://respiraworks.slack.com/archives/C011UMNUWGZ/p1590938052463200
