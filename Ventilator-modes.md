@@ -49,7 +49,6 @@ In this mode the breath cycle shall be defined by the control parameters below. 
 In this mode there are no breath cycles. 
 
 The operator defines the following control parameters:
- - constant pressure (2-20 cmH2O)
  - constant flow rate (up to maximum possible L/min)
  - constant FiO2 (21-100%)
 
@@ -57,5 +56,8 @@ The operator defines the following control parameters:
  - Patient pressure
  - flow rate
  - FiO2.
+
+**Relevant alarms:**
+ - patient pressure out of bounds (user set, 2-20 cmH2O)
 
 *jlebar*: I don't believe it's possible to control both patient pressure and flow rate.  Trying to clarify this in https://respiraworks.slack.com/archives/C011UMNUWGZ/p1590904911451700?thread_ts=1590895687.450400&cid=C011UMNUWGZ and https://respiraworks.slack.com/archives/C011UMNUWGZ/p1590938052463200
