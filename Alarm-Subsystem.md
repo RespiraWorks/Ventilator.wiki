@@ -23,17 +23,19 @@ ISO-60601-8 ([here](https://drive.google.com/file/d/1wr9WwpoUfvIk1hiBeBqECrA6jUg
 
 **Alarm signal** - something the UI presents to the user that lets them know about an alarm occurrence: e.g. changing the visuals of some UI elements, or buzzing. In the end, the UI presents all alarms via a bunch of signals.
 
-There are different types of signals: **Audio** and **Visual** signals, they are treated differently. There also can be more than one type of Audio signal, and more than one type of Visual signal for an alarm. One alarm Occurrence may trigger several Signals - e.g. both visual and audial, or several different visual signals. Different signal types are differently affected by Suppressions, e.g. "audio pause" pauses only audio signals.
+**Signal types**: there are **Audio** and **Visual** signals. They are treated differently in several ways. A given alarm occurrence can generate several different types of visual signals at the same time.
 
-The GUI does not just exactly present the union of active signals from each alarm - it is more complex:
-* There can be only one audio signal played at the same time
+**Presentation of signals:** The GUI presents the union of active signals from each alarm with some rules:
+* There can be only one audio signal played at the same time; highest-priority signal wins.
 * If several signals should affect the state of a UI element (e.g. background color of a sensor widget), the highest-priority one wins.
 
-Signals are tied to occurrences but with a few gimmicks:
+**Signals vs Occurrences**: Signals are tied to occurrences, with a few gimmicks:
 * A signal may in some cases be generated after a **Signal generation delay** from the moment the Occurrence begins.
 * There are **Latching** and **Non-Latching** signals. Latching signals are started by the occurrence and ended manually by a RESET. Non-latching signals automatically stop when the condition stops.
 
-**Suppression** - an action by the operator that makes there be fewer signals going on, eg. because they believe an alarm occurrence is a false positive, or if they have taken action on it and no longer need to be notified. There are several types of suppressions:
+**Suppression** - an action by the operator that makes there be fewer signals going on (eg. because they believe an alarm occurrence is a false positive, or if they simply have taken note of it).
+
+There are several types of suppressions:
   * **ALARM OFF** and **ALARM PAUSE** - suppresses all signals from an alarm, respectively indefinitely (until the suppression is lifted) and for a specified time. Applies to signals from all occurrences of this alarm.
   * **AUDIO OFF** and **AUDIO PAUSE** - suppresses just the audio signals from an alarm. Also applies to all occurrences.
   * **GLOBAL AUDIO PAUSE** (not in the standard, but in our system requirements) - suppresses audio signals from all alarms for a specified time. Ditto.
