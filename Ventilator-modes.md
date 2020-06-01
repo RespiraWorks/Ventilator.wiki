@@ -15,7 +15,8 @@ In this mode a breath cycle is defined by the control parameters below. The pati
  - PEEP
  - RR
  - FiO2
- - I-time
+ - I:E ratio
+ - Tidal Volume (TV)
 
 **Relevant Alarms:**
  * Low tidal volume 
@@ -38,7 +39,8 @@ In this mode the breath cycle shall be defined by the control parameters below. 
  - PEEP
  - RR
  - FiO2
- - I-time
+ - I:E ratio
+ - TV
 
 **Relevant Alarms:**
  * Low tidal volume 
