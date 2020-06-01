@@ -44,25 +44,32 @@ There are several types of suppressions:
 
 ## Architecture
 
-The alarm subsystem manages its internal state independently for each alarm, and the state of all alarms is finally joined at the GUI for presentation: the presentation of the state of all alarms in the GUI is a complex function because several alarms may affect the same widget or request to play a sound.
+The alarm subsystem manages its internal state **independently for each alarm**, and the state of all alarms is finally **joined for presentation** at the GUI level _(the presentation of the state of all alarms in the GUI is a complex function because several alarms may affect the same widget or request to play a sound).
 
 The suppression state associated with an alarm is also maintained and presented in the GUI.
 
 For managing the internal state associated with one alarm, data flows from bottom (sensor readings) to top (signals) via several layers, where the function of each layer depends on the parameters configurable in the GUI.
 
-The overall scheme is like this:
-* There is a global, fixed, well-known set of alarms. For each alarm:
-  * We know this alarm's condition and its priority.
-  * Keep track of _current occurrence_ by repeatedly evaluating the condition and watching when it starts and stops being true
-  * For each signal that this alarm may in principle generate:
-    * Keep track of whether the alarm currently proposes to generate this signal. Usually this is the same as "condition is met", but for latching signals it is managed differently.
-    * Keep track of the suppression state of this signal (not suppressed; OFF; PAUSED until a certain time; ACKNOWLEDGED indefinitely or until a certain time)
-    * Be able to tell whether the signal is currently _active_ - i.e. the signal is proposed but not suppressed.
-* The GUI state of all elements is bound to the different queries and mutators over the respective active signals, e.g.:
-  * The "list of all active alarms" widget is bound to the query "collect all alarms that have an active signal"
-  * The background color of the pressure sensor reading widget is bound to the query "red if the PRESSURE TOO HIGH or PRESSURE TOO LOW alarm is active, otherwise green"
-  * A component that rings the buzzer is bound to the query "there is an active audio signal from any alarm AND audio alarms are not currently globally suppressed"
-  * A widget displaying the Leak alarm has an "Acknowledge" button that is visible only if the respective audio signal is not currently suppressed, and which, if you press it, sets the suppression state of that signal to ACKNOWLEDGED.
+### Maintaining the state of an alarm
+
+There is a global, fixed, well-known set of alarms.
+
+**The state of each alarm is maintained as follows:**
+* Its priority is known and fixed.
+* Its condition function is controlled by GUI parameters and can be changed at any time.
+* Keep track of _current occurrence_ by repeatedly evaluating the condition and watching when it starts and stops being true
+* For each signal that this alarm may in principle generate:
+  * Keep track of whether the alarm currently _proposes_ to generate this signal. Usually this is the same as "condition is met", but for latching signals it is managed differently.
+  * Keep track of the suppression state of this signal (not suppressed; OFF; PAUSED until a certain time; ACKNOWLEDGED indefinitely or until a certain time). The GUI may modify this.
+  * Be able to tell whether the signal is currently _active_ - i.e. the signal is proposed but not suppressed.
+
+### Binding alarm state to GUI elements
+
+The rendering and actions of GUI elements are **bound to queries and updates** over the respective active signals, e.g.:
+* The "list of all active alarms" widget is bound to the query "collect all alarms that have an active signal"
+* The background color of the pressure sensor reading widget is bound to the query "red if the PRESSURE TOO HIGH or PRESSURE TOO LOW alarm is active, otherwise green"
+* A component that rings the buzzer is bound to the query "there is an active audio signal from any alarm AND audio alarms are not currently globally suppressed"
+* A widget displaying the Leak alarm has an "Acknowledge" button that is visible only if the respective audio signal is not currently suppressed, and which, if you press it, sets the suppression state of that signal to ACKNOWLEDGED.
 
 ## C++ representation
 
