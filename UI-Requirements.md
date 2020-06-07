@@ -61,6 +61,7 @@ Consider a **"check settings"** alarm. Per [notes](https://docs.google.com/docum
 * Alarm fatigue is real. Need to make alarm management simple and conductive towards minimizing fatigue.
 
 **Additional alarms per ISO 80601-2-12:**
+(See [Slack thread](https://respiraworks.slack.com/archives/C011UMNUWGZ/p1591500042061800?thread_ts=1591207530.031400&cid=C011UMNUWGZ))
 ![](https://i.imgur.com/DJqVFaL.png)
 
 ## Event logs (not in v0.2)
