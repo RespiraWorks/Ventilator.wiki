@@ -39,6 +39,12 @@ _Note: Different sources seem to indicate that pressure-controlled modes are goi
 **Measured vs. commanded values**: All or almost all values have a "commanded" and "measured" value. E.g. ventilator tries to achieve a certain PIP - this is the "commanded" value - but what it actually achieves is the "measured" value. If they're too far off, this is bad and usually triggers an alarm.
 
 ## Alarms
+**Alarm formats:**
+* https://docs.google.com/document/d/1bMZfkq_p8dkg7F0ZGVIFhityv-s3GVRMsm_Nd1zNlww/edit#heading=h.yvoratpyj4xl
+* Specifies visual flashing frequency / duty cycle
+* Specifies auditory pulse frequency / pattern
+* Derived from 60601-1-8
+
 **Alarm conditions:**
 The main alarm types for v0.2 are **"measured value too far from commanded value"** and **"the device is in a bad state"** _(eg some tube disconnected, battery low etc)_.
 
