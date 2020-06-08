@@ -16,6 +16,13 @@ In order to edit documentation in GitHub, you'll need to use [Markdown](https://
 
 *Note: This screencast does not cover getting the repo running on your local machine. If you’d prefer to do that, talk to @gracecanfield and she can help. If you don't know what that means, you probably don't need to worry about it and can just edit files from GitHub's web interface.*
 
+
+## Communication
+
+Communication about updating the repository happens in the following RespiraWorks Slack channels:
+* `#system-design-repo` - Used for all communication between humans about status, process, and updates to the repository documentation.
+* `system-design-notifications` - This is the place where new requests to update the repository documentation can be submitted using the Workast command `/todo` (more details on Workast below). Aside from that, this channel's sole purpose is for "bot" notifications about GitHub and Workast activity. (We separated this into its own channel to avoid unnecessary "noise" being added to the main repo channel listed above.)
+
 ## Tracking Documentation Updates Needed
 
 We use Workast, a task-tracking tool, to organize and delegate the updates that need to be made to the repository documentation.
