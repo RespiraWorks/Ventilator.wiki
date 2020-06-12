@@ -77,6 +77,12 @@ $ apt-get install pre-commit
 $ pre-commit install
 ```
 
+If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
+
+```
+$ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
+```
+
 # Recommended reading
 
 * [Ventilator Glossary](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
