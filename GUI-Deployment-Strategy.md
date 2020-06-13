@@ -58,11 +58,15 @@ Shut down and spin up the instance to save changes. For Ansible to be able to co
 Save host fingerprint
 
 ### III. Docker & Openbox (Automated)
-Run the ansible playbook to install docker and set the image to automatically boot into Openbox with the following command:
+Ansible uses sshpass with this script since it relies on an ssh connection. Make sure sshpass is installed by running:
+
+[HOST] `$ apt-get install sshpass`
+
+With the qemu instance running, open another terminal window and run the ansible playbook with the following command:
 
 [HOST] `$ ansible-playbook --ask-become-pass rpi-primer.yml`
 
-Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now boot into it from a Raspberry Pi by writing it to an SD card. When a GUI is uploaded to dockerhub, the ansible script will be updated to ensure the Pi automatically boots into the GUI too (TODO)
+Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now burn the image to an SD card and boot it up in a Raspberry Pi. This script installed docker, set up openbox, and cached the latest GUI from dockerhub.
 
 ### Running Raspbian (or compatible) image in a VM
 
