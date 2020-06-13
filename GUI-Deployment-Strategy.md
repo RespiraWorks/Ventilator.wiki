@@ -39,7 +39,12 @@ Spin up a QEMU instance of the raspbian image file. See _Running Raspbian (or co
 
 Write changes and exit fdisk (`w`)
 
-Shut down VM (`Ctrl+A` -> `C` -> `system_powerdown` -> `Ctrl+A` -> `X`)
+Shut down VM 
+[QEMU] `$ sudo shutdown -h now`
+
+OR
+
+(`Ctrl+A` -> `C` -> `system_powerdown` -> `Ctrl+A` -> `X`)
 
 Spin up a QEMU instance of the image again.
 
@@ -55,16 +60,18 @@ Shut down and spin up the instance to save changes. For Ansible to be able to co
 
 [HOST] `$ ssh -p5022 pi@localhost`
 
-Save host fingerprint
+Enter yes to save host fingerprint
 
 ### III. Docker & Openbox (Automated)
 Ansible uses sshpass with this script since it relies on an ssh connection. Make sure sshpass is installed by running:
 
 [HOST] `$ apt-get install sshpass`
 
-With the qemu instance running, open another terminal window and run the ansible playbook with the following command:
+With the qemu instance running, open another terminal window and run the ansible playbook with the following command in the same directory as the hosts file:
 
-[HOST] `$ ansible-playbook --ask-become-pass rpi-primer.yml`
+[HOST] `$ ansible-playbook -i hosts --ask-become-pass rpi-primer.yml`
+
+Enter the raspberry pi password when asked.
 
 Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now burn the image to an SD card and boot it up in a Raspberry Pi. This script installed docker, set up openbox, and cached the latest GUI from dockerhub.
 
