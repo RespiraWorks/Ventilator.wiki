@@ -29,7 +29,7 @@ In this step, we use `qemu-img resize` to add 3GB of extra storage to the image 
 
 [HOST] `$ qemu-img resize -f raw raspbian.img +3G`
 
-Spin up a QEMU instance of the raspbian image file.
+Spin up a QEMU instance of the raspbian image file. See _Running Raspbian (or compatible) image in a VM_ for the command.
 
 [QEMU] `$ sudo fdisk -l /dev/sda` (Note starting sector of Linux partition)
 
