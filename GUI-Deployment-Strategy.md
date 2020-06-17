@@ -13,9 +13,9 @@ When deployed to a Raspberry Pi, the system will look like this:
 
 You can get a disk image either by following the instructions in the next section, or downloading one from [here](http://ps3.respira.works/rpi-images/).
 
-Once you have a disk image, you need to burn it to the rpi.  Follow steps [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
+Once you have a disk image, you need to burn it to the rpi.  Follow steps [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  You will need a MicroSD adapter.
 
-The disk image will come with some version of the RespiraWorks GUI app.  To upgrade it, *TODO*.
+The disk image will come with some version of the RespiraWorks GUI app.  To upgrade it to latest master, ssh to the Pi (TODO: how, exactly?) and run `docker pull respiraworks/gui`.
 
 ## Manual Raspberry Pi disk image creation
 
