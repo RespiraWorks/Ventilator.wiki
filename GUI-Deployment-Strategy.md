@@ -15,7 +15,7 @@ You can get a disk image either by following the instructions in the next sectio
 
 Once you have a disk image, you need to burn it to the rpi.  Follow steps [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  You will need a MicroSD adapter.
 
-The disk image will come with some version of the RespiraWorks GUI app.  To upgrade it to latest master, ssh to the Pi (TODO: how, exactly?) and run `docker pull respiraworks/gui`.
+The disk image will come with some version of the RespiraWorks GUI app.  To upgrade it to latest master, connect you Pi to wifi, ssh to it, and run `docker pull respiraworks/gui`.  To build the GUI app yourself, see instructions in the "Build the GUI Locally for the rPi" section.
 
 ## Manual Raspberry Pi disk image creation
 
