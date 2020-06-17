@@ -6,8 +6,8 @@ The following is a description of how we intend to implement this deployment str
 
 When deployed to a Raspberry Pi, the system will look like this:
 
-* A Raspberry Pi running Raspbian or compatible OS runs the Docker daemon: for now, the daemon will always run a designated image containing the GUI. Eventually, a service will be in place to enable updates. Eventually, we will automate creating this Raspberry Pi image.
-* The Docker GUI image: for now, this contains the GUI code, all of its dependencies, and the tools necessary to build the GUI. A new version of this image is built using [CircleCI](https://app.circleci.com/projects/project-dashboard/github/RespiraWorks) whenever a change is made to the code. During CI, tests are run. An introduction to the approach we're using can be found [here](https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/).
+* A Raspberry Pi running Raspbian runs the Docker daemon: for now, the daemon will always run a designated image containing the GUI. Eventually, a service will be in place to enable updates. Eventually, we will automate creating this Raspberry Pi image.
+* The Docker GUI image: for now, this contains the GUI code, all of its dependencies, and the tools necessary to build the GUI. A new version of this image is built using [CircleCI](https://app.circleci.com/projects/project-dashboard/github/RespiraWorks) whenever a change is made to the code. During CI, tests are run. An introduction to the approach we're using can be found [here](https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/). 
 
 ## Starting from an existing disk image
 
@@ -134,3 +134,69 @@ network={
 	key_mgmt=WPA-PSK
 }
 ```
+
+## Build the GUI Locally
+As discussed earlier, there are two layers to the GUI. The Docker image contains the Qt dependencies and built GUI. This docker image is run as a container on the rPi and the GUI executable built inside the container is run. For emphasis, the GUI executable is _not_ built to developer hardware or the rPi directly for deployment. The GUI is built inside the Docker container. Hence, to build the GUI for deployment testing on the rPi, we need to build the Docker image itself:
+
+Update package list:
+
+[HOST] `sudo apt-get update`
+
+Install Docker:
+
+[HOST] `sudo apt-get install -y docker-ce`
+
+Because the rPi has armv7 CPU architecture, the Docker image must be built using `buildx`, Docker's cross platform builder.
+
+Install binfmt-support:
+
+[HOST] `sudo apt-get install -y binfmt-support`
+
+Enable Docker Experimental mode for cross-platform builds:
+
+[HOST] `export DOCKER_CLI_EXPERIMENTAL=enabled`
+
+Create an image builder instance:
+
+[HOST] `docker buildx create --name gui`
+
+Use image builder:
+
+[HOST] `docker buildx use gui`
+
+Inspect builder:
+
+[HOST] `docker buildx inspect --bootstrap`
+
+Now from the `VentilatorSoftware/` directory, build the Docker image of GUI for armv7:
+
+[HOST] `docker buildx build --platform linux/arm/v7 -t respiraworks/gui_local --load -f gui/Dockerfile .`
+
+_Note: The above steps are followed by the CircleCI machine upon every push to master. See the [config file](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/.circleci/config.yml) for more details._
+
+After the Docker build is complete, we need to transfer it to the rPi. The fastest way would be to export the Docker image you built and transferring it to the rPi with a USB drive.
+
+Save the Docker image as a tar file to the current directory:
+[HOST] `docker save -o gui_local.tar respiraworks/gui_local`
+
+Now transfer it to the rPi. This can be done manually with a USB drive or over the network with `scp`
+
+If you are using the raspbian image we generated, then it'll try to run the GUI from the master branch on boot. To test the Docker image we just built, we'll need to first stop any running Docker containers of the GUI:
+
+List Docker containers running:
+[rPi] `docker container ls`
+
+Now copy the container IDs of the containers running and run the following for each one:
+[rPi] `docker stop <container id>`
+
+Now load the tar of the GUI into Docker:
+
+[rPi] `docker load -i gui_local.tar`
+
+To run the GUI, run the following command:
+
+[rPi] `docker run --name=gui_local --privileged -d --restart unless-stopped --volume="$HOME/.Xauthority:/root/.Xauthority:rw" --env="DISPLAY" --net=host -i -t respiraworks/gui_local /gui/build/app/ProjectVentilatorGUI`
+
+To stop it, you need to stop the Docker container since we have a flag to automatically restart it when it crashes:
+
+`docker stop gui_local`
