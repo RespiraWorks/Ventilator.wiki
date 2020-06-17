@@ -135,7 +135,7 @@ network={
 }
 ```
 
-## Build the GUI Locally
+## Build the GUI Locally for the rPi
 As discussed earlier, there are two layers to the GUI. The Docker image contains the Qt dependencies and built GUI. This docker image is run as a container on the rPi and the GUI executable built inside the container is run. For emphasis, the GUI executable is _not_ built to developer hardware or the rPi directly for deployment. The GUI is built inside the Docker container. Hence, to build the GUI for deployment testing on the rPi, we need to build the Docker image itself:
 
 Update package list:
