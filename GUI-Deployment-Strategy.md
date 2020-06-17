@@ -177,6 +177,7 @@ _Note: The above steps are followed by the CircleCI machine upon every push to m
 After the Docker build is complete, we need to transfer it to the rPi. The fastest way would be to export the Docker image you built and transferring it to the rPi with a USB drive.
 
 Save the Docker image as a tar file to the current directory:
+
 [HOST] `docker save -o gui_local.tar respiraworks/gui_local`
 
 Now transfer it to the rPi. This can be done manually with a USB drive or over the network with `scp`
@@ -184,9 +185,11 @@ Now transfer it to the rPi. This can be done manually with a USB drive or over t
 If you are using the raspbian image we generated, then it'll try to run the GUI from the master branch on boot. To test the Docker image we just built, we'll need to first stop any running Docker containers of the GUI:
 
 List Docker containers running:
+
 [rPi] `docker container ls`
 
 Now copy the container IDs of the containers running and run the following for each one:
+
 [rPi] `docker stop <container id>`
 
 Now load the tar of the GUI into Docker:
