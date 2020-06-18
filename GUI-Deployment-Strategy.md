@@ -57,12 +57,20 @@ OR
 Spin up a QEMU instance of the image again.
 
 [QEMU] `$ sudo resize2fs /dev/sda2`
-### II. Enable SSH & CLI Booting
+### II. Enable SSH & UART
 Spin up a QEMU instance of the image
 
 [QEMU] `$ sudo systemctl enable ssh`
 
 [QEMU] `$ sudo systemctl start ssh`
+
+[QEMU] `$ sudo raspi-config`
+
+Navigate to `Interfacing Options` -> `Serial`
+
+login shell over serial: `no`
+
+hardware enabled: `yes`
 
 Shut down and spin up the instance to save changes. For Ansible to be able to connect to the instance, you must SSH manually at least once prior to save the host fingerprint
 
@@ -136,6 +144,15 @@ network={
 ```
 
 ## Build the GUI Locally for the rPi
+First, burn the custom Raspbian image to a microSD card. If you don't want to make your own, you can download it [here](http://ps3.respira.works/rpi-images/). This image was based on Raspbian's May 27, 2020 release. To burn it, follow [these](https://www.raspberrypi.org/documentation/installation/installing-images/) instructions. You'll need a microSD card adapter if you don't already have one.
+
+To recap, the following changes have been made from fresh Raspbian to the image provided:
+1) Docker is installed
+2) respiraworks/gui Docker image (built as of June 17th, 2020) is cached
+3) Openbox is set up so the GUI Docker container is spun up on boot
+4) default password is changed to `respiraworks`
+5) disable first-time boot set-up wizard (deleted /etc/xdg/autostart/piwiz.desktop)
+
 As discussed earlier, there are two layers to the GUI. The Docker image contains the Qt dependencies and built GUI. This docker image is run as a container on the rPi and the GUI executable built inside the container is run. For emphasis, the GUI executable is _not_ built to developer hardware or the rPi directly for deployment. The GUI is built inside the Docker container. Hence, to build the GUI for deployment testing on the rPi, we need to build the Docker image itself:
 
 Update package list:
