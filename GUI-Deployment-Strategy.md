@@ -9,13 +9,11 @@ When deployed to a Raspberry Pi, the system will look like this:
 * A Raspberry Pi running Raspbian runs the Docker daemon: for now, the daemon will always run a designated image containing the GUI. Eventually, a service will be in place to enable updates. Eventually, we will automate creating this Raspberry Pi image.
 * The Docker GUI image: for now, this contains the GUI code, all of its dependencies, and the tools necessary to build the GUI. A new version of this image is built using [CircleCI](https://app.circleci.com/projects/project-dashboard/github/RespiraWorks) whenever a change is made to the code. During CI, tests are run. An introduction to the approach we're using can be found [here](https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/). 
 
-## Starting from an existing disk image
+You can get a Raspbian disk image either by following the instructions in the _Manual Raspberry Pi disk image creation_ section, or downloading the latest one from [here](http://ps3.respira.works/rpi-images/). The pi user's password is `respiraworks`.
 
-You can get a disk image either by following the instructions in the next section, or downloading one from [here](http://ps3.respira.works/rpi-images/).
+Once you have a disk image, you need to burn it to the rPi.  Follow steps [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  You will need a MicroSD adapter.
 
-Once you have a disk image, you need to burn it to the rpi.  Follow steps [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  You will need a MicroSD adapter.
-
-The disk image will come with some version of the RespiraWorks GUI app.  To upgrade it to latest master, connect you Pi to wifi, ssh to it, and run `docker pull respiraworks/gui`.  To build the GUI app yourself, see instructions in the "Build the GUI Locally for the rPi" section.
+The disk image will come with the latest RespiraWorks GUI app upon generation of the disk image and be set up to start it fullscreen on boot. To build the GUI app yourself, see the _Build the GUI Locally for the rPi_ section.
 
 ## Manual Raspberry Pi disk image creation
 
@@ -89,9 +87,33 @@ With the qemu instance running, open another terminal window and run the ansible
 
 Enter the raspberry pi password when asked.
 
-Once the script is done running, shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now burn the image to an SD card and boot it up in a Raspberry Pi. This script installed docker, set up openbox, and cached the latest GUI from dockerhub.
+Change the default pi user's password to `respiraworks`:
 
-### Running Raspbian (or compatible) image in a VM
+[QEMU] `$ sudo raspi-config`
+
+Navigate to `Change User Password` and use `respiraworks` when prompted. 
+
+Now shut down the QEMU instance and all the changes we made to the image are now written to the image. You can now [burn the image to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) and boot it up in a Raspberry Pi. This script installed docker, set up openbox, and cached the latest GUI from dockerhub. 
+
+### Update the GUI Docker image after changes have been committed to `master`:
+
+Stop the GUI Docker container if running:
+
+[rPi] `$ docker stop gui`
+
+Delete the GUI Docker container:
+
+[rPi] `$ docker container rm gui`
+
+[rPi] `$ docker system prune`
+
+Pull the latest GUI Docker image:
+
+[rPi] `$ docker pull respiraworks/gui`
+
+Now after you reboot the rPi, the new GUI should start on boot. 
+
+## Running Raspbian (or compatible) image in a VM
 
 _Note: this section is important only if you intend to develop or test without needing to use an actual Raspberry Pi 3B+._
 
