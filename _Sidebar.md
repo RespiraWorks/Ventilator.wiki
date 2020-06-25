@@ -18,5 +18,8 @@ Design:
 * [GUI Deployment Strategy](GUI-Deployment-Strategy)
 * [Network protobuf](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/common/generated_libs/network_protocol/network_protocol.proto)
 
+[System Design](System-design):
+* [HW team meeting notes](Hardware-Team-Meeting-Notes)
+
 Other:
 * [Ventilator Glossary](Ventilator-Glossary)
