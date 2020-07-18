@@ -12,7 +12,7 @@
 * [Alpha](Alpha-milestone) (done)
 
 **Software:**
-* [Overview](Home)
+* [Overview](Software-Overview)
 * Dev workflow:
   * [Workflow & Processes](Workflow-&-Processes)
   * [Code Style](Code-style)
