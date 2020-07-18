@@ -6,6 +6,8 @@
 
 *(screencast - total time: 32:37)*
 
+**NOTE:** Any portions of the video referring to Workast are out of date. We no longer use Workast.
+
 **Screencast contents:**
 
 * 0:00 - Repository architecture
@@ -20,25 +22,15 @@ In order to edit documentation in GitHub, you'll need to use [Markdown](https://
 ## Communication
 
 Communication about updating the repository happens in the following RespiraWorks Slack channels:
-* `#system-design-repo` - Used for all communication between humans about status, process, and updates to the repository documentation.
-* `system-design-notifications` - This is the place where new requests to update the repository documentation can be submitted using the Workast command `/todo` (more details on Workast below). Aside from that, this channel's sole purpose is for "bot" notifications about GitHub and Workast activity. (We separated this into its own channel to avoid unnecessary "noise" being added to the main repo channel listed above.)
+* `#repo-documentation` - Used for all communication between humans about status, process, and updates to the repository documentation.
+* `#repo-notifications` - This channel's sole purpose is for "bot" notifications about GitHub and Workast activity. (We separated this into its own channel to avoid unnecessary "noise" being added to the main repo channel listed above.)
 
 ## Tracking Documentation Updates Needed
 
-We use Workast, a task-tracking tool, to organize and delegate the updates that need to be made to the repository documentation.
+We use GitHub issues to organize and delegate the updates that need to be made to the repository documentation.
 
-[**Workast board**](https://respiraworks.workast.io/list/5ec1ec3d3425e910786b4ab2?board) 
-
-### Using Workast
-
-
-* Task cards are assigned to no one by default. **Assign yourself to a card when you start working on it so others know not to work on it, and move it into the `In Progress` column.**
-* Focus on tasks in the `#ToDo: Short-term` list first. Within that, prioritize tasks with the "High Priority" tag (red bar on the task card) first. These are likely tasks that are blocking others' work. 
-* If there are no tasks in the `#ToDo: Short-term` list, work on tasks in the `#ToDo: Long-term` list.
-* After you finish working on a task, submit a PR (be sure to assign a reviewer—Grace or Martin—or no one will be notified!), and link to the Workast task from the description of your PR. *(More details on how to edit and submit PRs are found in the overview screencast linked above.)*
-* Move the task in Workast to the `In Review` column. Link to your GitHub PR as a comment on the Workast task.
-* Only mark a task completed after you receive approval on a PR and your change has been merged to master.
-
+* [**Documentation updates project board**](https://github.com/RespiraWorks/Ventilator/projects/3) 
+* If you know of an update that should be made to the repo documentation, make it yourself if you can and submit a Pull Request (see below). If you are unable to make an update yourself, add the details so someone else can make the update [*here*](https://tinyurl.com/rw-doc-issue).
 
 ### Pull Requests
 
