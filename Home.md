@@ -4,6 +4,8 @@ This is software for the RespiraWorks open source ventilator. Read more here:
   * [Website](https://respira.works/)
   * [GoFundMe page](https://www.gofundme.com/f/open-source-pandemic-ventilator)
   * [System design (hardware design) repository](https://github.com/RespiraWorks/SystemDesign)
+  * [Ventilator Software Architecture](https://docs.google.com/document/d/1FPB31V72r_keu1_xjUfYCUXGLxBC5hoyCT1naPNNNTA/edit)
+
   
 It is a “monorepo” in that it contains all the code that will be deployed to different devices. This is an easier way to deal with shared and tightly coupled code. 
 
@@ -52,6 +54,7 @@ Production code primarily resides in the following sub directories:
 * `common` - code shared across controller and GUI (mostly UART communications)
 * `controller` - stm32 code for hardware controller
 * `gui` - graphical interface
+* `pcb` - design of the custom circuit board
 
 Documentation on how to build and test the code is in those directories. Try to keep
 documentation close to the code that it explains. If you you make changes that affect
