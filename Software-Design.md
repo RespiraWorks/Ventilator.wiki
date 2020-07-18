@@ -1,5 +1,3 @@
-# Software Design
-
 For an overview of the software modules, refer to:
 https://docs.google.com/document/d/1FPB31V72r_keu1_xjUfYCUXGLxBC5hoyCT1naPNNNTA/edit
 
