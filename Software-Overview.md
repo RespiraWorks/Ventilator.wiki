@@ -1,0 +1,95 @@
+# What is this?
+
+This is software for the RespiraWorks open source ventilator. Read more here:
+  * [Website](https://respira.works/)
+  * [GoFundMe page](https://www.gofundme.com/f/open-source-pandemic-ventilator)
+  * [System design (hardware design) repository](https://github.com/RespiraWorks/SystemDesign)
+  * [Ventilator Software Architecture](https://docs.google.com/document/d/1FPB31V72r_keu1_xjUfYCUXGLxBC5hoyCT1naPNNNTA/edit)
+
+  
+It is a “monorepo” in that it contains all the code that will be deployed to different devices. This is an easier way to deal with shared and tightly coupled code. 
+
+# Do you want to contribute?
+
+* Read all of this before you begin working on something!
+* Join our slack by contacting us through the main [website](https://respira.works/).
+* Review the overall project [onboarding doc](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753)
+* Join [our github organization](https://github.com/RespiraWorks) by contacting your team lead or Martin Shetty at one of the #software channels. They might be away from their computer, so you have a better chance if you post publicly.
+* Review [notes](https://drive.google.com/drive/folders/14e9RMxeEx8YFvoj0tjlXQuwQz6LpCtYE) on software architecture
+* Choose an area of work below
+* Look at what issues are urgent and/or selected for development on our [project board](https://github.com/orgs/RespiraWorks/projects/1). If you are unable to access it, make sure you’ve been added to our organization as described above.
+* If you think you are sitting around with nothing to do and your talent is going to waste, say something to Martin, or if need be, go directly to Ethan.
+* If you think we are doing something wrong, say it! Same deal. We are trying to get a tremendous effort under way at breakneck speeds, so we should be aware of our mistakes ASAP.
+* Try to have fun! 🍻
+
+# Team organization and process
+
+## Requirements
+
+Please see [here](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements).
+
+## Sub-teams
+
+| Area  | Lead  | Channel  | Upcoming milestones  |
+|---|---|---|---|
+| Testing/integration/deployment  | Hugh Francis `@hhff` | #devops | [Issues](https://docs.google.com/document/d/194k2I6yN-dEmmOXRY2X1TDbMbRIrK-CFOLG_lCxkUDg/edit) |
+| Cycle controller  | Justin Lebar `@jlebar` |  #software-controller | [Alpha/controller](https://github.com/RespiraWorks/VentilatorSoftware/milestone/4)<br> [Alpha/common](https://github.com/RespiraWorks/VentilatorSoftware/milestone/6) |
+| Graphical interface  | Riley Wilbur `@rwilbur` | #software-gui  | [Alpha/GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/1)  |
+| Algorithm development | (tentative) Daniel Burnham<br>Maybe talk to Martin and Ethan as well | #software-controller | [Current rough sketch](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit?usp=sharing) |
+
+## Regular meetings
+
+The software team has weekly meetings on Wed 1pm PST on Zoom, contact Curtis to be added to the invite, or follow the `#software` channel. Meetings notes from that and other software-related meetings are kept [here](https://docs.google.com/document/d/14lrTVcYuuUii7QTvuJJneex-_uKSHQ33Hg9CR5pOARo/edit?pli=1).
+
+## Development workflow
+
+We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
+
+We have Github events (PRs open/close, issues) connected to `#software-notifications` on Slack.
+
+# Code structure
+
+Production code primarily resides in the following sub directories:
+
+* `common` - code shared across controller and GUI (mostly UART communications)
+* `controller` - stm32 code for hardware controller
+* `gui` - graphical interface
+* `pcb` - design of the custom circuit board
+
+Documentation on how to build and test the code is in those directories. Try to keep
+documentation close to the code that it explains. If you you make changes that affect
+assumptions about hardware or build toolchain, make sure the relevant documentation
+is updated.
+
+[This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
+
+Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Code-style).
+
+## Precommit hooks
+
+Please install [pre-commit](http://pre-commit.com) and activate it for this
+repository.  We use pre-commit to autoformat code and for other things. 
+
+```
+# Install pre-commit
+$ brew install pre-commit
+# OR
+$ apt-get install pre-commit
+
+# Then activate pre-commit in this repository.
+$ pre-commit install
+```
+
+If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
+
+```
+$ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
+```
+
+# Recommended reading
+
+* [Ventilator Glossary](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
+* [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
+* Real Engineering - [A Guide To Designing Low-Cost Ventilators for COVID-19](https://www.youtube.com/watch?v=7vLPefHYWpY) (video)
+* [Medical Ventilator System Basics](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) - a detailed textbook about ventilators in general.
+* [PB560 Ventilator User Manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) - user manual for a particular ventilator.
