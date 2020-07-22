@@ -83,7 +83,7 @@ In addition to the explicitly listed questions on each requirement, a few recurr
 
 (TODO this should probably just be a separate page)
 
-We have completed and successfully demonstrated the [Alpha Milestone](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Alpha-milestone).
+We have completed and successfully demonstrated the [Alpha Milestone](https://github.com/RespiraWorks/Ventilator/wiki/Alpha-milestone).
 
-Currently we're working towards the [Beta Milestone](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Beta-Milestone).
+Currently we're working towards the [Beta Milestone](https://github.com/RespiraWorks/Ventilator/wiki/Beta-Milestone).
 

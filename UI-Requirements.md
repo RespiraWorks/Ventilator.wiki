@@ -24,7 +24,7 @@ Results of self-test should be retained in memory.
 * Should you confirm that patient is not connected?
 * Should device refuse to operate if a check fails?
 
-See also https://github.com/RespiraWorks/VentilatorSoftware/issues/307.
+See also https://github.com/RespiraWorks/Ventilator/issues/307.
 
 ## Ventilation modes
 

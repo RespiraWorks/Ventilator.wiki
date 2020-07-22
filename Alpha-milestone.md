@@ -13,7 +13,7 @@ _Information below only for posterity._
 
 * Must have a minimal GUI (graphical user interface) that can display pressure trace, flow trace, volume trace
   * GUI is ideally our specialized QT GUI, but if that's not ready by demo time, we can use [this approach](https://github.com/RespiraWorks/PhysicalDesign/wiki/Plotting-and-recording-live-data-from-an-MCU)
-    * *jlebar*: That approach won't work with our current protobuf-based protocol.  We can change our code to output something parseable by that tool if necessary, but my preference would be to do something that we don't have to throw away.  For example, Albertas put together a [proof of concept Python script](https://github.com/RespiraWorks/VentilatorSoftware/commit/330895ea391ee70cf156fb5bd8673434b3908846) that reads protobuf data from the Arduino.  We could use an approach like this to draw graphs in Python.
+    * *jlebar*: That approach won't work with our current protobuf-based protocol.  We can change our code to output something parseable by that tool if necessary, but my preference would be to do something that we don't have to throw away.  For example, Albertas put together a [proof of concept Python script](https://github.com/RespiraWorks/Ventilator/commit/330895ea391ee70cf156fb5bd8673434b3908846) that reads protobuf data from the Arduino.  We could use an approach like this to draw graphs in Python.
 
 * GUI must obtain pressure, flow, volume data from the controller
   * [Per Ethan](https://respiraworks.slack.com/archives/C012H3G1GQ5/p1587857837002500): Flow/volume do not need to be right, just look right:
@@ -22,7 +22,7 @@ _Information below only for posterity._
   * Absolute worst case, use synthetic data for demo
 
 * Controller must implement Pressure Control (aka Command Pressure) mode
-  * Defined in [this presentation slide](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit#slide=id.g739b1a32cc_0_12), prototyped in [pid.cpp](https://github.com/RespiraWorks/VentilatorSoftware/blob/fee155d5d4e8fa029b2e83e4753cfaeb15b9b365/controller/src/pid.cpp), correct implementation tracked [here](https://github.com/RespiraWorks/VentilatorSoftware/issues/17)
+  * Defined in [this presentation slide](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit#slide=id.g739b1a32cc_0_12), prototyped in [pid.cpp](https://github.com/RespiraWorks/Ventilator/blob/fee155d5d4e8fa029b2e83e4753cfaeb15b9b365/controller/src/pid.cpp), correct implementation tracked [here](https://github.com/RespiraWorks/Ventilator/issues/17)
   * Within alpha, for demo, controller can implement this autonomously, i.e. with parameters hard-coded in the controller rather than obtained from the GUI.
   * However, getting mode parameters from GUI is a nice-to-have, per objective 2 above.
 
@@ -46,7 +46,7 @@ This is a narrative description of how we expect the alpha test to go.  We will 
 
 # Excluded
 
-The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements). Anything mentioned there but not here, is excluded from alpha.
+The alpha milestone is part of the project's overall [requirements](https://github.com/RespiraWorks/Ventilator/wiki/Requirements). Anything mentioned there but not here, is excluded from alpha.
 
 If you have further questions, ask on [#alpha-reqs](https://app.slack.com/client/T0102KRCH5M/C012H3G1GQ5/thread/C0100SF3N5T-1587858521.093800).
 
@@ -54,5 +54,5 @@ If you have further questions, ask on [#alpha-reqs](https://app.slack.com/client
 
 Proceed with caution: these need cleanup.
 
-- Controller: https://github.com/RespiraWorks/VentilatorSoftware/milestone/4
-- GUI: https://github.com/RespiraWorks/VentilatorSoftware/milestone/1
+- Controller: https://github.com/RespiraWorks/Ventilator/milestone/4
+- GUI: https://github.com/RespiraWorks/Ventilator/milestone/1

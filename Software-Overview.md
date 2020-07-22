@@ -26,15 +26,15 @@ It is a “monorepo” in that it contains all the code that will be deployed to
 
 ## Requirements
 
-Please see [here](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Requirements).
+Please see [here](https://github.com/RespiraWorks/Ventilator/wiki/Requirements).
 
 ## Sub-teams
 
 | Area  | Lead  | Channel  | Upcoming milestones  |
 |---|---|---|---|
 | Testing/integration/deployment  | Hugh Francis `@hhff` | #devops | [Issues](https://docs.google.com/document/d/194k2I6yN-dEmmOXRY2X1TDbMbRIrK-CFOLG_lCxkUDg/edit) |
-| Cycle controller  | Justin Lebar `@jlebar` |  #software-controller | [Alpha/controller](https://github.com/RespiraWorks/VentilatorSoftware/milestone/4)<br> [Alpha/common](https://github.com/RespiraWorks/VentilatorSoftware/milestone/6) |
-| Graphical interface  | Riley Wilbur `@rwilbur` | #software-gui  | [Alpha/GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/1)  |
+| Cycle controller  | Justin Lebar `@jlebar` |  #software-controller | [Alpha/controller](https://github.com/RespiraWorks/Ventilator/milestone/4)<br> [Alpha/common](https://github.com/RespiraWorks/Ventilator/milestone/6) |
+| Graphical interface  | Riley Wilbur `@rwilbur` | #software-gui  | [Alpha/GUI](https://github.com/RespiraWorks/Ventilator/milestone/1)  |
 | Algorithm development | (tentative) Daniel Burnham<br>Maybe talk to Martin and Ethan as well | #software-controller | [Current rough sketch](https://docs.google.com/presentation/d/1DA1BQlCj8wNv60pGGzrldPfZBmr6WAH4WbrD4W7i43U/edit?usp=sharing) |
 
 ## Regular meetings
@@ -43,7 +43,7 @@ The software team has weekly meetings on Wed 1pm PST on Zoom, contact Curtis to 
 
 ## Development workflow
 
-We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Branch-naming-&-commit-messages) guidelines.
+We follow a trunk workflow and try to log decisions in tickets as much as possible. Please see the [workflow guidelines](https://github.com/RespiraWorks/Ventilator/wiki/Workflow-&-Processes), [ticket](https://github.com/RespiraWorks/Ventilator/wiki/Creating-&-managing-issues) and [branch](https://github.com/RespiraWorks/Ventilator/wiki/Branch-naming-&-commit-messages) guidelines.
 
 We have Github events (PRs open/close, issues) connected to `#software-notifications` on Slack.
 
@@ -63,7 +63,7 @@ is updated.
 
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
 
-Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Code-style).
+Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/Ventilator/wiki/Code-style).
 
 ## Precommit hooks
 
@@ -88,7 +88,7 @@ $ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
 
 # Recommended reading
 
-* [Ventilator Glossary](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
+* [Ventilator Glossary](https://github.com/RespiraWorks/Ventilator/wiki/Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
 * [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
 * Real Engineering - [A Guide To Designing Low-Cost Ventilators for COVID-19](https://www.youtube.com/watch?v=7vLPefHYWpY) (video)
 * [Medical Ventilator System Basics](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) - a detailed textbook about ventilators in general.

@@ -33,4 +33,4 @@ This wiki contains workflow-related documentation for the repository and working
 * [Design](Design)
 * [Embedded software testing](Embedded-software-testing)
 * [GUI Deployment Strategy](GUI-Deployment-Strategy)
-* [Network protobuf](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/common/generated_libs/network_protocol/network_protocol.proto)
+* [Network protobuf](https://github.com/RespiraWorks/Ventilator/blob/master/common/generated_libs/network_protocol/network_protocol.proto)

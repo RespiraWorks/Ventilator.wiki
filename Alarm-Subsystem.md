@@ -1,4 +1,4 @@
-This is a proposed technical design for the alarm subsystem of the ventilator GUI, in response to https://github.com/RespiraWorks/VentilatorSoftware/issues/306.
+This is a proposed technical design for the alarm subsystem of the ventilator GUI, in response to https://github.com/RespiraWorks/Ventilator/issues/306.
 
 Almost all alarms will be computed and displayed in the GUI. An exception is the "GUI unresponsive" buzzer alarm implemented on the controller. The current document focuses solely on the GUI-computed alarms.
 

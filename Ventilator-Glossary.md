@@ -1,4 +1,4 @@
-For a deeper understanding of how ventilators work, see [Recommended reading](https://github.com/RespiraWorks/VentilatorSoftware/wiki#recommended-reading). E.g. [this textbook](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) and [this ventilator manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) both contain a glossary section.
+For a deeper understanding of how ventilators work, see [Recommended reading](https://github.com/RespiraWorks/Ventilator/wiki#recommended-reading). E.g. [this textbook](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) and [this ventilator manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) both contain a glossary section.
 
 Below is a subset of some particularly common terms used in our project.
 
@@ -10,7 +10,7 @@ Below is a subset of some particularly common terms used in our project.
 
 # Modes
 
-**Command Pressure** mode - TODO fill in what this means. This is the only mode we're supporting in [Alpha](https://github.com/RespiraWorks/VentilatorSoftware/wiki/Alpha-milestone). Parameters: PEEP, PIP, RR, I:E, Rise time.
+**Command Pressure** mode - TODO fill in what this means. This is the only mode we're supporting in [Alpha](https://github.com/RespiraWorks/Ventilator/wiki/Alpha-milestone). Parameters: PEEP, PIP, RR, I:E, Rise time.
 
 **Pressure Control** mode - same as **Command Pressure**.
 

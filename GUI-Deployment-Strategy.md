@@ -207,11 +207,11 @@ Inspect builder:
 
 [HOST] `docker buildx inspect --bootstrap`
 
-Now from the `VentilatorSoftware/` directory, build the Docker image of GUI for armv7:
+Now from the `Ventilator/` directory, build the Docker image of GUI for armv7:
 
 [HOST] `docker buildx build --platform linux/arm/v7 -t respiraworks/gui_local --load -f gui/Dockerfile .`
 
-_Note: The above steps are followed by the CircleCI machine upon every push to master. See the [config file](https://github.com/RespiraWorks/VentilatorSoftware/blob/master/.circleci/config.yml) for more details._
+_Note: The above steps are followed by the CircleCI machine upon every push to master. See the [config file](https://github.com/RespiraWorks/Ventilator/blob/master/.circleci/config.yml) for more details._
 
 After the Docker build is complete, we need to transfer it to the rPi. The fastest way would be to export the Docker image you built and transferring it to the rPi with a USB drive.
 

@@ -19,11 +19,11 @@ After "approval with comments", it's fine to address the comments and merge the 
 
 # Using GitHub Issues
 
-* **[Milestones](https://github.com/RespiraWorks/VentilatorSoftware/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
-  * [Beta common](https://github.com/RespiraWorks/VentilatorSoftware/milestone/7)
-  * [Beta controller](https://github.com/RespiraWorks/VentilatorSoftware/milestone/5)
-  * [Beta GUI](https://github.com/RespiraWorks/VentilatorSoftware/milestone/2)
-* **[Labels](https://github.com/RespiraWorks/VentilatorSoftware/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
+* **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
+  * [Beta common](https://github.com/RespiraWorks/Ventilator/milestone/7)
+  * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
+  * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
+* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
 
 # Hints on rebasing a branch
