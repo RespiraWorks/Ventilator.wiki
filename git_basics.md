@@ -1,4 +1,4 @@
-# Maintaining and Updating Repository Documentation
+# Git basics
 
 ## Overview 
 

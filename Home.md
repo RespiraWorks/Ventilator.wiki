@@ -1,23 +1,42 @@
-This wiki contains workflow-related documentation for the repository and working within the repository. 
+# RespiraWorks Ventilator repository
 
-## Overview
+This is the contribution guide for collaborators working with our repository.
 
-* [Repository Documentation Workflow](System-design)
-* [Ventilator Glossary](Ventilator-Glossary)
+## Purpose of the wiki
 
-## Product
+The purpose of the wiki is to define the best practices for collaborating on the repository.
+There should be little to no technical content defining the actual requirements, design and engineering decisions in
+the wiki, because we want to explicitly track all of this with full version control and transparency.
 
-### Requirements
+## The basics
 
-* [Requirements](Requirements)
-* [Software UI Requirements](UI-Requirements)
-* [Using Valispace](Using-Valispace)
+If you are contributing to hardware design or regulatory documentation or basically anything that is not software,
+you may want to read a guide on how to format pages using [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-### Additional
+You should also learn the [basics of how git works](git_basics.md) for version control.
 
-* [Ventilator modes](Ventilator-modes)
-* [v0.2](v0.2-Milestone)
-* [Alpha](Alpha-milestone) (done)
+## Precommit hooks
+
+If you intend to check out and edit the repository locally, you should install 
+[pre-commit](http://pre-commit.com) and activate it for this
+repository.  We use pre-commit to autoformat code and for other things. 
+
+```
+# Install pre-commit
+$ brew install pre-commit
+# OR
+$ apt-get install pre-commit
+
+# Then activate pre-commit in this repository.
+$ pre-commit install
+```
+
+If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
+
+```
+$ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
+```
+
 
 ## Software
 
@@ -28,9 +47,7 @@ This wiki contains workflow-related documentation for the repository and working
 * [Workflow & Processes](Workflow-&-Processes)
 * [Code Style](Code-style)
 
-### Design
+## Bonus
 
-* [Design](Design)
-* [Embedded software testing](Embedded-software-testing)
-* [GUI Deployment Strategy](GUI-Deployment-Strategy)
-* [Network protobuf](https://github.com/RespiraWorks/Ventilator/blob/master/common/generated_libs/network_protocol/network_protocol.proto)
+**TODO:** This might have to go elsewhere.
+* [Ventilator Glossary](Ventilator-Glossary)

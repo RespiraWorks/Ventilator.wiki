@@ -19,12 +19,27 @@ After "approval with comments", it's fine to address the comments and merge the 
 
 # Using GitHub Issues
 
+Please use the provided templates and fill out your tickets thoughtfully. The main goal is to provide enough information
+for a complete stranger to be able to begin work on an issue without much personal consultation with other team members.
+This is especially important in a distributed, volunteer project such as ours.
+
 * **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
   * [Beta common](https://github.com/RespiraWorks/Ventilator/milestone/7)
   * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
   * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
 * **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
+
+# Branch naming
+
+It is advisable that you name your branch after the issue that it addresses, for example, it could be named:
+
+```issue_123_implement_motor_interface```
+
+You may also start working on things that are not defined in tickets, in which case keep your branch short but descriptive.
+However, carefully consider if it is not best to first define your problem in a ticket and document how it relates to
+existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem\
+you have discovered in a more formal way.
 
 # Hints on rebasing a branch
 If you're new to git, the concept of rebasing your branch may be foreign to you.  Rebasing basically means pulling your branch forward in time so it looks like a branch off the current master.  Doing this makes the git history much neater and makes it easier to tell where a problem occurred later.

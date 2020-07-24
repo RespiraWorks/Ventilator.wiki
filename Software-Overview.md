@@ -3,9 +3,7 @@
 This is software for the RespiraWorks open source ventilator. Read more here:
   * [Website](https://respira.works/)
   * [GoFundMe page](https://www.gofundme.com/f/open-source-pandemic-ventilator)
-  * [System design (hardware design) repository](https://github.com/RespiraWorks/SystemDesign)
   * [Ventilator Software Architecture](https://docs.google.com/document/d/1FPB31V72r_keu1_xjUfYCUXGLxBC5hoyCT1naPNNNTA/edit)
-
   
 It is a “monorepo” in that it contains all the code that will be deployed to different devices. This is an easier way to deal with shared and tightly coupled code. 
 
@@ -64,27 +62,6 @@ is updated.
 [This document](https://docs.google.com/document/d/1hztIBu9DR52r0LQuIpt6DZByBLfXfJy21BGqk2F34g8/edit) provides a write-up of controller architecture (written on Apr 20 - could be a bit out of date by the time you read this).
 
 Agreements on [Code Style are captured on this page](https://github.com/RespiraWorks/Ventilator/wiki/Code-style).
-
-## Precommit hooks
-
-Please install [pre-commit](http://pre-commit.com) and activate it for this
-repository.  We use pre-commit to autoformat code and for other things. 
-
-```
-# Install pre-commit
-$ brew install pre-commit
-# OR
-$ apt-get install pre-commit
-
-# Then activate pre-commit in this repository.
-$ pre-commit install
-```
-
-If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
-
-```
-$ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
-```
 
 # Recommended reading
 
