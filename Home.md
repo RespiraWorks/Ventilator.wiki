@@ -4,7 +4,7 @@ Thank you for taking an interest in contributing to our project.
 
 We realize this is a lot of material. Follow the relevant links, but make time to come back and read more when possible.
 
-## Join our team
+# Join our team
 
 Firstly, you should join us on our [Slack](https://slack.com/) channels, where we conduct most of our day-to-day
 communication. Please mail us at  [join-us@respira.works](mailto:join-us@respira.works?subject=[GitHub]%20Join%20request)
@@ -18,16 +18,17 @@ You should also review our general [onboarding guide](https://www.notion.so/Resp
 
 Once you receive an invitation to our Google Suite, please accept it so you have write access to our google drive folders.
 
-## Honesty and action
+# Transparency and action
 
 * Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss
   any objections at a later meeting.
 * If you think we are doing something wrong, say it! We are trying to get a tremendous effort under way at
   breakneck speeds, so we should be aware of our mistakes ASAP.
-* If you think you are sitting around with nothing to do and your talent is going to waste, say something!
+* If you think you are sitting around with nothing to do and your talent is going to waste, say something.
+  Or just take charge.
 * Try to have fun!
 
-## Purpose of the wiki
+# Purpose of the wiki
 
 The purpose of the wiki is to define the best practices for collaborating on the repository.
 
@@ -36,7 +37,7 @@ because we want to explicitly track all of this with full version control in the
 
 Otherwise, please feel free to add any helpful information to this guide.
 
-## Git and markdown
+# Git and markdown
 
 If you do not have experience in open source software projects, you may not be familiar with git and markdown.
 
@@ -47,7 +48,7 @@ Markdown is a simple HTML-like language for drafting documentation, such as this
 
 If any of this is new to you, please start with our [git basics guide](Git-Basics).
 
-## General documentation
+# General documentation
 
 There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
 potentially helpful to building or testing a prototype or any of its components, please add this information to the
@@ -57,20 +58,28 @@ The goal is maximum visibility and and discoverability by all possible collabora
 **outside of our team**. If you add any content, link it from somewhere obvious. If it there is not one obvious
 place to link from, link from multiple places. Cross-link as much as needed.
 
-## Precommit hooks
+# Precommit hooks
 
 If you intend to check out and edit the repository locally, you should install 
 [pre-commit](http://pre-commit.com) and activate it for this
 repository.  We use pre-commit to autoformat code and for other things. 
 
-```
-# Install pre-commit
-$ brew install pre-commit
-# OR
-$ apt-get install pre-commit
+Install pre-commit with:
 
-# Then activate pre-commit in this repository.
-$ pre-commit install
+```
+apt-get install pre-commit
+``` 
+
+or
+
+```
+brew install pre-commit
+```
+
+Then activate pre-commit in this repository.
+
+```
+pre-commit install
 ```
 
 If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
@@ -88,7 +97,7 @@ is not as fragile as software, it is also harder to error-check in automated way
 for all changes. 
 
 Each pull request (henceforth: **PR**) must be reviewed by at least one other person. When you create a PR, it is
-posted automatically to `repo-notifications` channel. To find a reviewer, either see who authored or reviewed recent
+posted automatically to `#repo-notifications` channel. To find a reviewer, either see who authored or reviewed recent
 changes to this file, or ask around on Slack.
 
 You can merge only if all precommit workflows pass, and after all reviewers have either approved the full contents of
@@ -161,12 +170,11 @@ you have discovered in a more formal way.
 
 ## Software documentation
 
-Documentation on how to build and test the code is in those directories. Try to keep
-documentation close to the code that it explains. If you you make changes that affect
-assumptions about hardware or build toolchain, make sure the relevant documentation
-is updated.
+Documentation on how to build and test the code is in those directories. Try to keep documentation close to the code
+that it explains. If you you make changes that affect assumptions about hardware or build toolchain, make sure the
+relevant documentation is updated.
 
-If you are implementing anything related to specific hardware. Reference relevant datasheets or specification documents.
+If you are implementing anything related to specific hardware, reference relevant datasheets or specification documents.
 Do so gratuitously, especially if there are firmware constants or other "magic numbers". 
 
 ## Code style
