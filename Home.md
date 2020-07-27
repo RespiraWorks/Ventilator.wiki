@@ -13,7 +13,7 @@ the wiki, because we want to explicitly track all of this with full version cont
 If you are contributing to hardware design or regulatory documentation or basically anything that is not software,
 you may want to read a guide on how to format pages using [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-You should also learn the [basics of how git works](git_basics.md) for version control.
+You should also learn the [basics of how git works](Git-Basics.md) for version control.
 
 ## Precommit hooks
 
