@@ -85,12 +85,12 @@ pre-commit install
 If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
 
 ```
-$ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
+pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
 ```
 
 If you fail to do this, automatic checks will fail and you will not be allowed to merge.
 
-## Code Review
+# Code Review
 
 We are creating a medical device. Rigorous code review is essential to quality assurance. While documentation
 is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we require peer review
@@ -107,7 +107,7 @@ After "approval with comments", it's fine to address the comments and merge the 
 Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for
 another review round.
 
-## Continuous integration
+# Continuous integration
 
 We run continuous integration services for this repository. This includes:
 * Builds of controller and GUI software
@@ -127,7 +127,7 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 We have Github events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
 
-## Squash before merge
+# Squash before merge
 
 Before merging your branch, it is advisable that you squash your commits into one, as described
 [here](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
@@ -168,7 +168,7 @@ However, carefully consider if it is not best to first define your problem in a 
 existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem\
 you have discovered in a more formal way.
 
-## Software documentation
+# Software documentation
 
 Documentation on how to build and test the code is in those directories. Try to keep documentation close to the code
 that it explains. If you you make changes that affect assumptions about hardware or build toolchain, make sure the
@@ -177,16 +177,11 @@ relevant documentation is updated.
 If you are implementing anything related to specific hardware, reference relevant datasheets or specification documents.
 Do so gratuitously, especially if there are firmware constants or other "magic numbers". 
 
-## Code style
+# Code style
 
 Agreements on [Code Style are captured on this page](Code-style).
 
-## Requirements
-
-Please see [here](https://github.com/RespiraWorks/Ventilator/wiki/Requirements).
-
-
-## Additional reading
+# Additional reading
 
 **TODO:** This might have to go elsewhere.
 
