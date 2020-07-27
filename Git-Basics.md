@@ -1,5 +1,3 @@
-# Git basics
-
 ## Overview 
 
 [**Overview screencast**](https://www.dropbox.com/s/8l98n8822l3pidf/RespiraWorks-GitHub-Editing_SystemDesign_Content.mov?dl=0)
@@ -14,9 +12,12 @@
 * 12:11 - Editing files
 * 20:35 - Committing changes, creating a branch, and issuing a pull request (PR) via the GitHub web interface
 
-In order to edit documentation in GitHub, you'll need to use [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), a simple and easy-to-learn formatting language.
+In order to edit documentation in GitHub, you'll need to use [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet),
+a simple and easy-to-learn formatting language.
 
-*Note: This screencast does not cover getting the repo running on your local machine. If you’d prefer to do that, talk to @gracecanfield and she can help. If you don't know what that means, you probably don't need to worry about it and can just edit files from GitHub's web interface.*
+*Note: This screencast does not cover getting the repo running on your local machine. If you’d prefer to do that,
+talk to @gracecanfield and she can help. If you don't know what that means, you probably don't need to worry about it
+and can just edit files from GitHub's web interface.*
 
 
 ## Communication
@@ -51,3 +52,50 @@ We use a simple formatting language called Markdown to efficiently edit and form
   * Example: If we were editing a document inside the `ventilator-design` directory in the repository and wanted to add a link to a file in that same directory, we would do `[read more here](conop.md)` instead of `[read more here](https://github.com/RespiraWorks/SystemDesign/blob/master/ventilator-design/conop.md` .
 * If you need to link to a file or directory in a different parent directory than the one you're currently in, you can use `..` to tell GitHub to "go up one directory" and then use a relative path to the directory or file you're trying to link to. 
   * Example: If you were editing a document inside of the `ventilator-design` folder and wanted to add a link to a directory that lives in a different parent directory, we'd do `see [here](../research-development/project-pinch-valve) instead of `see [here](https://github.com/RespiraWorks/SystemDesign/tree/master/research-development/project-pinch-valve)`. This tells GitHub, "go up one level to the root directory, then go to to the research-development folder and link to the project-pinch-valve folder."
+  
+## Rebasing a branch
+
+If you're new to git, the concept of rebasing your branch may be foreign to you.  Rebasing basically means pulling your
+branch forward in time so it looks like a branch off the current master.  Doing this makes the git history much neater
+and makes it easier to tell where a problem occurred later.
+
+Say you've got a git branch that you're working on which fixes some issue.  Before that branch can get merged into the
+master some time will pass.  Design reviews have to occur, changes made based on that feedback, etc.  During that time
+other changes will have been made to the master, so you want to rebase before the final commit.
+
+Before you do your rebase you'll want to perform a fetch.  `git fetch origin`.  Fetch gets the latest content from
+origin and updates the origin/foo pointers ("branches").  Without that, the next command will rebase to whatever was the
+last-known state of origin, which might be old.
+
+Once that's done you can rebase using `git rebase origin/master`.  This command will make sure that you're rebasing
+against an up-to-date version of the master branch.
+
+There may be conflicts caused by this, so you may have to go through a few cycles of fixing conflicts and then
+continuing the merge.  Check the git documentation for all the details, but you basically edit the file that's got the
+conflicts and correct them, `git add` the updated file, then continue the rebase using
+```git rebase --continue```
+
+Once the rebase is done you'll want to make sure you code still builds and fix any problems caused by the rebase.
+Then, force push your new branch:
+```git push -f```
+
+After the rebase if you check the `git status` git may helpfully suggest that you pull in the latest changes from your
+branch.  For example:
+```
+--->git status   
+On branch issue_215_stm32hal   
+Your branch and 'origin/issue_215_stm32hal' have diverged,   
+and have 91 and 16 different commits each, respectively.  
+  (use "git pull" to merge the remote branch into yours)   
+nothing to commit, working tree clean
+```
+
+You may be tempted to `git pull` like the comment suggests.
+
+**Don't do it, it's a trap!**
+
+Git is helpfully suggesting how you can merge back into the branch that you're working on, but you don't want to do
+that.  Think of your remote branch as a write only backup of your work.  You don't want to pull changes from it, you
+want to push your new rebased version onto it.  That's why you want to `git push -f`.  You need to force the push
+(hence the -f) because you're overwriting the previous remote version.
+
