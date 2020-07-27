@@ -1,7 +1,7 @@
-# RespiraWorks Ventilator contribution guide
-
 Thank you for taking an interest in contributing to our project.
+
 **Please read all of the following before you begin working on something.**
+
 We realize this is a lot of material. Follow the relevant links, but make time to come back and read more when possible.
 
 ## Join our team
