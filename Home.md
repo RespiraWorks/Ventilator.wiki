@@ -168,7 +168,9 @@ accordingly. Inform the team but do not hesitate to act.
 
 ## Starting work on an issue
 
-Issues marked with the yellow **Needs help** label are good first issues that you can jump in on as a newcomer.
+Issues marked with the yellow
+[**Needs help**](https://github.com/RespiraWorks/Ventilator/issues?q=is%3Aopen+is%3Aissue+label%3A%22Needs+help%22) 
+label are good first issues that you can jump in on as a newcomer.
 
 Please assign yourself to an issue when you begin actual work on it. If you do not have time to work on it, do not assign yourself
 so that others know it is free for the taking.
