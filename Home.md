@@ -32,7 +32,7 @@ Once you receive an invitation to our Google Suite, please accept it so you have
 
 The purpose of the wiki is to define the best practices for collaborating on the repository.
 
-The wiki should contain no technical content, such as requirements, design and engineering decisions,
+The wiki should contain no technical content, such as requirements, design or engineering decisions,
 because we want to explicitly track all of this with full version control in the main repository.
 
 Otherwise, please feel free to add any helpful information to this guide.
@@ -55,7 +55,7 @@ potentially helpful to building or testing a prototype or any of its components,
 repository.
 
 The goal is maximum visibility and and discoverability by all possible collaborators, including ones from
-**outside of our team**. If you add any content, link it from somewhere obvious. If it there is not one obvious
+**outside of our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
 place to link from, link from multiple places. Cross-link as much as needed.
 
 # Precommit hooks
@@ -88,24 +88,26 @@ If at any point you want to run pre-commit over all the changes in your branch (
 pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
 ```
 
-If you fail to do this, automatic checks will fail and you will not be allowed to merge.
+If you fail to do this, automatic checks will fail and **you will not be allowed to merge your changes**.
 
 # Code Review
 
-We are creating a medical device. Rigorous code review is essential to quality assurance. While documentation
+We are creating a medical device. Rigorous code review is essential for quality assurance. While documentation
 is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we require peer review
-for all changes. 
+for all changes, not just for code.
 
 Each pull request (henceforth: **PR**) must be reviewed by at least one other person. When you create a PR, it is
 posted automatically to `#repo-notifications` channel. To find a reviewer, either see who authored or reviewed recent
 changes to this file, or ask around on Slack.
 
-You can merge only if all precommit workflows pass, and after all reviewers have either approved the full contents of
+You can merge only if all CI checks have passed, and after all reviewers have either approved the full contents of
 the PR or indicated that you don't need to wait for their approval.
 
 After "approval with comments", it's fine to address the comments and merge the PR if the changes are trivial.
 Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for
 another review round.
+
+For more on how PR's work in github, read [this](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
 # Continuous integration
 
@@ -113,6 +115,10 @@ We run continuous integration services for this repository. This includes:
 * Builds of controller and GUI software
 * Broken link checks for all documentation
 * Integration tests with hardware -- **coming soon**
+
+Currently, CI jobs are run in [circle.ci](https://app.circleci.com/pipelines/github/RespiraWorks/Ventilator).
+
+When any checks fail for for your PR's there will be direct links to the failing CI jobs from the PR panel.
 
 # Workflow
 
@@ -141,10 +147,13 @@ for a complete stranger to be able to begin work on an issue without much person
 This is especially important in a distributed, volunteer project such as ours.
 
 * **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
-  * [Beta common](https://github.com/RespiraWorks/Ventilator/milestone/7)
+  * [Beta mechanical](https://github.com/RespiraWorks/Ventilator/milestone/15)
+  * [Beta CAD](https://github.com/RespiraWorks/Ventilator/milestone/20)
+  * [Finalize oxygen design](https://github.com/RespiraWorks/Ventilator/milestone/17)
+  * [Beta software](https://github.com/RespiraWorks/Ventilator/milestone/24)
   * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
   * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
-  * **TODO:** update with more...
+  * [Beta alarms](https://github.com/RespiraWorks/Ventilator/milestone/14)
 * **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
 
@@ -157,6 +166,13 @@ If you are unable to access the project boards, make sure you’ve been added to
 If you see duplicated issues, obsolete issues, or issue dependencies or any other problems, please update them
 accordingly. Inform the team but do not hesitate to act.
 
+## Starting work on an issue
+
+Issues marked with the yellow **Needs help** label are good first issues that you can jump in on as a newcomer.
+
+Please assign yourself to an issue when you begin actual work on it. If you do not have time to work on it, do not assign yourself
+so that others know it is free for the taking.
+
 # Branch naming
 
 It is advisable that you name your branch after the issue that it addresses, for example, it could be named:
@@ -165,13 +181,13 @@ It is advisable that you name your branch after the issue that it addresses, for
 
 You may also start working on things that are not defined in tickets, in which case keep your branch short but descriptive.
 However, carefully consider if it is not best to first define your problem in a ticket and document how it relates to
-existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem\
+existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem
 you have discovered in a more formal way.
 
 # Software documentation
 
-Documentation on how to build and test the code is in those directories. Try to keep documentation close to the code
-that it explains. If you you make changes that affect assumptions about hardware or build toolchain, make sure the
+Documentation on how to build and test the code is in the same directories as the code. Try to keep documentation close to
+the code that it explains. If you you make changes that affect assumptions about hardware or build toolchain, make sure the
 relevant documentation is updated.
 
 If you are implementing anything related to specific hardware, reference relevant datasheets or specification documents.
@@ -182,8 +198,6 @@ Do so gratuitously, especially if there are firmware constants or other "magic n
 Agreements on [Code Style are captured on this page](Code-style).
 
 # Additional reading
-
-**TODO:** This might have to go elsewhere.
 
 * [Ventilator Glossary](Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
 * [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
