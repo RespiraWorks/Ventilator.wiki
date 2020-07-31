@@ -92,13 +92,13 @@ If you fail to do this, automatic checks will fail and **you will not be allowed
 
 # Code Review
 
-We are creating a medical device. Rigorous code review is essential for quality assurance. While documentation
-is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we require peer review
-for all changes, not just for code.
-
-Each pull request (henceforth: **PR**) must be reviewed by at least one other person. When you create a PR, it is
+We are creating a life-critical medical device. Rigorous code review is essential for quality assurance. Each pull
+request (henceforth: **PR**) must be reviewed by at least one other person. When you create a PR, it is
 posted automatically to `#repo-notifications` channel. To find a reviewer, either see who authored or reviewed recent
 changes to this file, or ask around on Slack.
+
+If a reviewer makes a comment or request for changes, do not close this comment yourself. It is for your reviewer to
+decide that they are satisfied with your changes and/or explanation of that particular issue.
 
 You can merge only if all CI checks have passed, and after all reviewers have either approved the full contents of
 the PR or indicated that you don't need to wait for their approval.
@@ -106,6 +106,9 @@ the PR or indicated that you don't need to wait for their approval.
 After "approval with comments", it's fine to address the comments and merge the PR if the changes are trivial.
 Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for
 another review round.
+
+While documentation is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we
+require peer review for all changes, not just for code.
 
 For more on how PR's work in github, read [this](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
