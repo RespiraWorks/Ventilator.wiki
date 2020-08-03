@@ -155,7 +155,7 @@ Please use the provided templates and fill out your tickets thoughtfully. The ma
 for a complete stranger to be able to begin work on an issue without much personal consultation with other team members.
 This is especially important in a distributed, volunteer project such as ours.
 
-* **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We’re using milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
+* **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We use milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
   * [Beta mechanical](https://github.com/RespiraWorks/Ventilator/milestone/15)
   * [Beta CAD](https://github.com/RespiraWorks/Ventilator/milestone/20)
   * [Finalize oxygen design](https://github.com/RespiraWorks/Ventilator/milestone/17)
@@ -163,7 +163,7 @@ This is especially important in a distributed, volunteer project such as ours.
   * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
   * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
   * [Beta alarms](https://github.com/RespiraWorks/Ventilator/milestone/14)
-* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We’re using labels to categorize priority, role the task is related to, or other useful tags. Green labels identify which team the issue belongs to. 
+* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. *Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem.
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
 
 Issues are also prioritized using Project boards, of which we currently have 2:
