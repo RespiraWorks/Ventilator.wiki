@@ -163,7 +163,7 @@ This is especially important in a distributed, volunteer project such as ours.
   * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
   * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
   * [Beta alarms](https://github.com/RespiraWorks/Ventilator/milestone/14)
-* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. *Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem.
+* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. **Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem.
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
 
 Issues are also prioritized using Project boards, of which we currently have 2:
