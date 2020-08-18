@@ -72,6 +72,18 @@ Before you clone the repository to your local machine, you **must** install `git
 
 You can install `git-lfs` with either `git` or `brew` depending on your system.
 
+After this, you can clone the repository as usual and the LFS-tracked files will be downloaded correctly
+
+```
+git clone git@github.com:RespiraWorks/Ventilator.git
+```
+
+For special cases when you do want to clone only the (mostly) text-based parts of the repository, ignoring the LFS content, this can still be done using
+
+```
+GIT_LFS_SKIP_SMUDGE=1 git clone git@github.com:RespiraWorks/Ventilator.git
+```
+
 ## Already cloned?
 
 If you are new to the project **and** you jumped the gun and cloned the repo without LFS, you can still correct this. Install `git-lfs` as above and now in your repo directory run the following to bring in the missing files:
