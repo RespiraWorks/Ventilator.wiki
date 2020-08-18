@@ -171,9 +171,9 @@ For more on how PR's work in github, read [this](https://docs.github.com/en/gith
 # Continuous integration
 
 We run continuous integration services for this repository. This includes:
-* Broken link checks for all markdown pages
-* Builds and unit tests controller and GUI software
-* publishes test coverage reports at [codecov.io](https://codecov.io/gh/RespiraWorks/Ventilator).
+* proken link checks for all markdown pages
+* builds and unit tests of controller and GUI code
+* publishing of test coverage reports at [codecov.io](https://codecov.io/gh/RespiraWorks/Ventilator).
 * Integration tests with hardware -- **coming soon**
 
 Currently, CI jobs are run in [circle.ci](https://app.circleci.com/pipelines/github/RespiraWorks/Ventilator).
