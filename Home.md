@@ -2,6 +2,8 @@ Thank you for taking an interest in contributing to our project.
 
 **Please read all of the following before you begin working on something.**
 
+**Please read at least halfway down before even cloning the repository!**
+
 We realize this is a lot of material. Follow the relevant links, but make time to come back and read more when possible.
 
 # Join our team
@@ -48,7 +50,9 @@ Markdown is a simple HTML-like language for drafting documentation, such as this
 
 If any of this is new to you, please start with our [git basics guide](Git-Basics).
 
-# General documentation
+# Purpose of the repository
+
+The repository tracks the entirety of the ventilator design - hardware and software. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
 
 There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
 potentially helpful to building or testing a prototype or any of its components, please add this information to the
@@ -56,7 +60,51 @@ repository.
 
 The goal is maximum visibility and and discoverability by all possible collaborators, including ones from
 **outside of our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
-place to link from, link from multiple places. Cross-link as much as needed.
+place to link from, link from all potentially related pages. Cross-link as much as needed.
+
+# Cloning (with Large File Storage)
+
+Before you clone the repository to your local machine, you **must** install `git-lfs`. We have many large binary files related to CAD and PCB design which are tracked using the Git Large File Storage extension (henceforth **LFS**). If you do not have LFS installed, those files will not be cloned to your local file system correctly.
+
+You can install `git-lfs` with either `git` or `brew` depending on your system.
+
+## Already cloned?
+
+If you are new to the project **and** you jumped the gun and cloned the repo without LFS, you can still correct this. Install `git-lfs` as above and now in your repo directory run the following to bring in the missing files:
+
+```
+git lfs pull
+```
+
+## LFS migration
+
+If you are already a contributor and our recent migration of some files to LFS has invalidated your local copy of the repo, you may might have to resolve some conflicts. In particular you might discover yourself to be thousands of commits diverged from repo history.
+
+First make sure you are working on master:
+```
+git checkout master
+```
+
+This step deals with `fatal: refusing to merge unrelated histories`
+```
+git pull -f --allow-unrelated-histories 
+```
+
+This will lead to merging conflicts, and at this point, you might as well just download the whole project from github (as a zip file) and replace all of the files in your `Ventilator` directory with those from the zip file. Then
+
+```
+git commit -a
+```
+
+at this point, if you run git status, you'll see your local master is ahead of origin (by more than 1k commits)
+
+```
+git reset --soft origin
+git commit
+```
+
+and voila, you should have your local master in line with `origin/master`.
+
 
 # Precommit hooks
 
