@@ -247,15 +247,17 @@ It is advisable that you name your branch after the issue that it addresses, for
 
 ```issue_123_implement_motor_interface```
 
+This helps other team members understand the context for what you are working on without necessarily getting in touch with you.
+
 You may also start working on things that are not defined in tickets, in which case keep your branch short but descriptive.
 However, carefully consider if it is not best to first define your problem in a ticket and document how it relates to
 existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem
-you have discovered in a more formal way.
+you have spontaneously discovered.
 
 # Software documentation
 
 Documentation on how to build and test the code is in the same directories as the code. Try to keep documentation close to
-the code that it explains. If you you make changes that affect assumptions about hardware or build toolchain, make sure the
+the code that it explains. If you make changes that affect assumptions about hardware or build toolchain, make sure the
 relevant documentation is updated.
 
 If you are implementing anything related to specific hardware, reference relevant datasheets or specification documents.
