@@ -125,6 +125,7 @@ git commit
 
 and voila, you should have your local master in line with `origin/master`.
 
+For more details on the LFS migration, check out issue #863.
 
 # Precommit hooks
 
