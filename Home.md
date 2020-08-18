@@ -29,7 +29,7 @@ Once you receive an invitation to our Google Suite, please accept it so you have
   Or just take charge.
 * Try to have fun!
 
-# Purpose of the wiki
+# Purpose of wiki
 
 The purpose of this wiki is to define the best practices for collaborating on the repository.
 
@@ -38,7 +38,7 @@ because we want to explicitly track all of this with full version control in the
 
 Otherwise, please feel free to add any helpful information to this guide.
 
-# Purpose of the repository
+# Purpose of repository
 
 The repository tracks the entirety of the ventilator design - hardware, software, requirements, testing. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
 
