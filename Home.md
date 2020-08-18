@@ -52,7 +52,7 @@ If any of this is new to you, please start with our [git basics guide](Git-Basic
 
 # Purpose of the repository
 
-The repository tracks the entirety of the ventilator design - hardware and software. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
+The repository tracks the entirety of the ventilator design - hardware, software, requirements, testing. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
 
 There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
 potentially helpful to building or testing a prototype or any of its components, please add this information to the
@@ -76,7 +76,7 @@ If you are new to the project **and** you jumped the gun and cloned the repo wit
 git lfs pull
 ```
 
-## LFS migration
+## LFS migration fallout
 
 If you are already a contributor and our recent migration of some files to LFS has invalidated your local copy of the repo, you may might have to resolve some conflicts. In particular you might discover yourself to be thousands of commits diverged from repo history.
 
