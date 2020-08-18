@@ -23,21 +23,37 @@ Once you receive an invitation to our Google Suite, please accept it so you have
 # Transparency and action
 
 * Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss
-  any objections at a later meeting.
-* If you think we are doing something wrong, say it! We are trying to get a tremendous effort under way at
-  breakneck speeds, so we should be aware of our mistakes ASAP.
+  any objections at a later meeting. Git keeps a history of everything, so it is literally impossible to make an irreversible mistake.
+* If you think we are doing something wrong, say it! We are trying to get a lot done and fast, so we should be aware of our mistakes ASAP.
 * If you think you are sitting around with nothing to do and your talent is going to waste, say something.
   Or just take charge.
 * Try to have fun!
 
 # Purpose of the wiki
 
-The purpose of the wiki is to define the best practices for collaborating on the repository.
+The purpose of this wiki is to define the best practices for collaborating on the repository.
 
 The wiki should contain no technical content, such as requirements, design or engineering decisions,
 because we want to explicitly track all of this with full version control in the main repository.
 
 Otherwise, please feel free to add any helpful information to this guide.
+
+# Purpose of the repository
+
+The repository tracks the entirety of the ventilator design - hardware, software, requirements, testing. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
+
+Somewhat uniquely, we track a lot of non-software content in the repository, including a lot of "readme's" and other documents that might seem to be better candidates for the wiki. However, tracking this documentation in the repository is better because it ensures:
+* superior version control
+* strict procedures for peer review
+* automated scripts that periodically check the validity of all links
+
+There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
+potentially helpful to building or testing a prototype or any of its components, please add this information to the
+repository.
+
+The goal is maximum visibility and and discoverability by all possible collaborators, including ones from
+**outside of our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
+place to link from, link from all potentially related pages. Cross-link as much as needed.
 
 # Git and markdown
 
@@ -49,18 +65,6 @@ technical projects in distributed teams.
 Markdown is a simple HTML-like language for drafting documentation, such as this page.
 
 If any of this is new to you, please start with our [git basics guide](Git-Basics).
-
-# Purpose of the repository
-
-The repository tracks the entirety of the ventilator design - hardware, software, requirements, testing. The goal is to make it possible for someone to build the ventilator based on the information provided in the repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
-
-There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
-potentially helpful to building or testing a prototype or any of its components, please add this information to the
-repository.
-
-The goal is maximum visibility and and discoverability by all possible collaborators, including ones from
-**outside of our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
-place to link from, link from all potentially related pages. Cross-link as much as needed.
 
 # Cloning (with Large File Storage)
 
