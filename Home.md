@@ -78,7 +78,11 @@ git lfs pull
 
 ## LFS migration fallout
 
-If you are already a contributor and our recent migration of some files to LFS has invalidated your local copy of the repo, you may might have to resolve some conflicts. In particular you might discover yourself to be thousands of commits diverged from repo history.
+If you are already a contributor and our recent migration of some files to LFS has invalidated your local copy of the repo, you may might have to resolve some conflicts. In particular you might discover yourself unable to pull master.
+
+At this point, the recommended course of action is to nuke your local repo and clone it fresh :)
+
+If, for whatever reason (local, unpushed commits) you are unwilling to do that, here is a somewhat involved but effective alternative.
 
 First make sure you are working on master:
 ```
