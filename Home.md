@@ -167,14 +167,15 @@ For more on how PR's work in github, read [this](https://docs.github.com/en/gith
 # Continuous integration
 
 We run continuous integration services for this repository. This includes:
-* Builds of controller and GUI software
-* Broken link checks for all documentation
+* Broken link checks for all markdown pages
+* Builds and unit tests controller and GUI software
+* publishes test coverage reports at [codecov.io](https://codecov.io/gh/RespiraWorks/Ventilator).
 * Integration tests with hardware -- **coming soon**
 
 Currently, CI jobs are run in [circle.ci](https://app.circleci.com/pipelines/github/RespiraWorks/Ventilator).
 Please make sure you can log in and view the test logs. You can authenticate in CircleCi using your github credentials.
 
-When any checks fail for for your PR's there will be direct links to the failing CI jobs from the PR panel.
+When any checks fail for your PR's, there will be direct links to the failing CI jobs from the PR panel.
 
 Occasionally, the `dead-link-test` will fail for completely valid links in the documentation. This is because some websites
 quite understandably block crawler bots like our link checker. In such cases, you will need to whitelist that link's domain
