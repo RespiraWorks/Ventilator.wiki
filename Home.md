@@ -94,36 +94,11 @@ git lfs pull
 
 ## LFS migration fallout
 
-If you are already a contributor and our recent migration to LFS has invalidated your local copy, you might discover yourself unable to pull master.
-
-At this point, the recommended course of action is to nuke your local repo and clone it fresh :)
-
-If, for whatever reason (local, unpushed commits) you are unwilling to do that, here is a somewhat involved but effective alternative.
-
-First make sure you are working on master:
-```
-git checkout master
-```
-
-This step deals with `fatal: refusing to merge unrelated histories`
-```
-git pull -f --allow-unrelated-histories 
-```
-
-This will lead to merging conflicts, and at this point, you might as well just download the whole project from github (as a zip file) and replace all of the files in your `Ventilator` directory with those from the zip file. Then
+If you are already a contributor, our recent migration to LFS may have invalidated your local copy. Should you discover yourself unable to pull master, try
 
 ```
-git commit -a
+ git reset --hard origin
 ```
-
-at this point, if you run git status, you'll see your local master is ahead of origin (by more than 1k commits)
-
-```
-git reset --soft origin
-git commit
-```
-
-and voila, you should have your local master in line with `origin/master`.
 
 For more details on the LFS migration, check out [issue #863](https://github.com/RespiraWorks/Ventilator/issues/863).
 
