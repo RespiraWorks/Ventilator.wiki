@@ -111,7 +111,7 @@ repository.  We use pre-commit to autoformat code and for other things.
 Install pre-commit with:
 
 ```
-apt-get install pre-commit
+(sudo) pip install pre-commit
 ``` 
 
 or
