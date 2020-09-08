@@ -108,13 +108,13 @@ If you intend to check out and edit the repository locally, you should install
 [pre-commit](http://pre-commit.com) and activate it for this
 repository.  We use pre-commit to autoformat code and for other things. 
 
-Install pre-commit with:
+Install pre-commit (debian/ubuntu):
 
 ```
 (sudo) pip install pre-commit
 ``` 
 
-or
+or (macOS):
 
 ```
 brew install pre-commit
