@@ -126,6 +126,10 @@ Then activate pre-commit in this repository.
 pre-commit install
 ```
 
+Now, every time you commit, this utility will check your changed files for formatting issues. If it reports any problems, it will also fix those files. So all you have to do is add and commit again.
+
+Consequently, if you need to trigger pre-commit to check specific files, just edit those files by adding some whitespace, and make a commit.
+
 If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
 
 ```
