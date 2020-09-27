@@ -68,9 +68,9 @@ If any of this is new to you, please start with our [git basics guide](Git-Basic
 
 # Cloning (with Large File Storage)
 
-Before you clone the repository to your local machine, you **must** install `git-lfs`. We have many large binary files related to CAD and PCB design which are tracked using the Git Large File Storage extension (henceforth **LFS**). If you do not have LFS installed, those files will not be cloned to your local file system correctly.
+Before you clone the repository to your local machine, you **must** install `git-lfs`. We have many large binary files related to CAD and PCB design which are tracked using the Git Large File Storage extension (henceforth **LFS**). If you do not have LFS installed, those files will not be cloned to your local file system correctly. You will also be unable to commit similar files correctly.
 
-You can install `git-lfs` with either `git` or `brew` depending on your system.
+You can install `git-lfs` with either `apt` or `brew` depending on your system.
 
 After this, you can clone the repository as usual and the LFS-tracked files will be downloaded correctly
 
@@ -101,6 +101,14 @@ If you are already a contributor, our recent migration to LFS may have invalidat
 ```
 
 For more details on the LFS migration, check out [issue #863](https://github.com/RespiraWorks/Ventilator/issues/863).
+
+### Adding new binary files
+
+If you are adding any binary (non-text) files to the repository you **must** use LFS. File types that are by default added to LFS are listed in `.gitattributes`. Check that all your binary files are covered by this. If you are introducing a new file type that is not already covered, you should first add this filter by running something like:
+
+```
+git lfs track "*.psd"
+```
 
 # Precommit hooks
 
