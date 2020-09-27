@@ -102,7 +102,7 @@ If you are already a contributor, our recent migration to LFS may have invalidat
 
 For more details on the LFS migration, check out [issue #863](https://github.com/RespiraWorks/Ventilator/issues/863).
 
-### Adding new binary files
+## Adding new binary files
 
 If you are adding any binary (non-text) files to the repository you **must** use LFS. File types that are by default added to LFS are listed in `.gitattributes`. Check that all your binary files are covered by this. If you are introducing a new file type that is not already covered, you should first add this filter by running something like:
 
