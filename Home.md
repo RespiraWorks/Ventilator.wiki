@@ -114,15 +114,23 @@ git lfs track "*.psd"
 
 If you intend to check out and edit the repository locally, you should install 
 [pre-commit](http://pre-commit.com) and activate it for this
-repository.  We use pre-commit to autoformat code and for other things. 
+repository.  We use pre-commit to autoformat code and documentation pages. 
 
-Install pre-commit (debian/ubuntu/Windows):
+## Windows only
+
+If you are using Windows, there is some extra work.
+
+You should check that both `python` and `pip` run in `git bash`. If not, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip), [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt) and [here](https://stackoverflow.com/questions/32597209/python-not-working-in-the-command-line-of-git-bash).
+
+You will also likely have to install Visual Studio, in particular, the "Desktop development with C++" package, otherwise the steps below may fail.
+
+## Installing pre-commit
+
+On Debian/Ubuntu or Windows:
 
 ```
 (sudo) pip install pre-commit
 ``` 
-
-On Windows, you should check that both `python` and `pip` run in `git bash`. If not, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip), [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt) and [here](https://stackoverflow.com/questions/32597209/python-not-working-in-the-command-line-of-git-bash).
 
 or (macOS):
 
@@ -130,7 +138,7 @@ or (macOS):
 brew install pre-commit
 ```
 
-Then activate pre-commit in this repository.
+Then activate pre-commit in this repository, by running the following in the repository path:
 
 ```
 pre-commit install
