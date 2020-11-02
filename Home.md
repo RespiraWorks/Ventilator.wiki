@@ -122,7 +122,7 @@ Install pre-commit (debian/ubuntu/Windows):
 (sudo) pip install pre-commit
 ``` 
 
-On Windows, you may have trouble running pip. If so, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip) and [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt).
+On Windows, you should check that both `python` and `pip` run in `git bash`. If not, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip), [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt) and [here](https://stackoverflow.com/questions/32597209/python-not-working-in-the-command-line-of-git-bash).
 
 or (macOS):
 
