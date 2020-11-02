@@ -116,11 +116,13 @@ If you intend to check out and edit the repository locally, you should install
 [pre-commit](http://pre-commit.com) and activate it for this
 repository.  We use pre-commit to autoformat code and for other things. 
 
-Install pre-commit (debian/ubuntu):
+Install pre-commit (debian/ubuntu/Windows):
 
 ```
 (sudo) pip install pre-commit
 ``` 
+
+On Windows, you may have trouble running pip. If so, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip) and [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt).
 
 or (macOS):
 
