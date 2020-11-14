@@ -5,24 +5,24 @@ Configure your own if there's a set of shortcuts you're already familiar with an
 2. Open the KiCAD schematic editor, go to Preferences&rarr;Preferences, choose Hotkeys on the left, press the Import button, and choose the eeschema.hotkeys file.  Press OK.
 3. Open the KiCAD layout editor, go to Preferences&rarr;Preferences, choose Hotkeys on the left, press the Import button, and choose the eeschema.hotkeys file.  Press OK.
 ## Use
-You can see the full list from the Hotkeys section in Preferences, but these are the most important keys to know.
-**Both schematic and layout:**
-'W' starts a wire or trace
-'X' moves an object (breaking any connections it may have), while 'G' drags an object or trace instead (attempting to keep its connections intact)
-'C' shows properties of an object
-'R' rotates
-'D' deletes
-'Q' duplicates
-'Shift-G' shows a prompt for moving an object by an exact amount
-'Ctrl-F' shows a search
-'T' places text
-**Schematic only:**
-'A' adds a part from the library - you can then immediately start typing to search
-**Layout only:**
-'A' summons a part by reference
-'V' places a via
-'S' and 'Shift-S' increment or decrement the trace size
-'Space' changes trace orientation
+You can see the full list from the Hotkeys section in Preferences, but these are the most important keys to know.  
+**Both schematic and layout:**  
+'W' starts a wire or trace  
+'X' moves an object (breaking any connections it may have), while 'G' drags an object or trace instead (attempting to keep its connections intact)  
+'C' shows properties of an object  
+'R' rotates  
+'D' deletes  
+'Q' duplicates  
+'Shift-G' shows a prompt for moving an object by an exact amount  
+'Ctrl-F' shows a search  
+'T' places text  
+**Schematic only:**  
+'A' adds a part from the library - you can then immediately start typing to search  
+**Layout only:**  
+'A' summons a part by reference  
+'V' places a via  
+'S' and 'Shift-S' increment or decrement the trace size  
+'Space' changes trace orientation  
 
 # Recommended plugins
 * [KiBOM](https://github.com/SchrodingersGat/KiBoM): Generates much better BOMs than the export scripts that come with KiCAD; place [bom.ini](https://github.com/RespiraWorks/KiCad-Library/blob/main/bom.ini) in your project directory for a proven-good configuration which handles a lot of the subtleties correctly.
