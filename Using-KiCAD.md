@@ -3,7 +3,7 @@ Configure your own if there's a set of shortcuts you're already familiar with an
 ## Installation
 1. Download the *.hotkeys files from [the KiCAD Library repo](https://github.com/RespiraWorks/KiCad-Library).
 2. Open the KiCAD schematic editor, go to Preferences&rarr;Preferences, choose Hotkeys on the left, press the Import button, and choose the eeschema.hotkeys file.  Press OK.
-3. Open the KiCAD layout editor, go to Preferences&rarr;Preferences, choose Hotkeys on the left, press the Import button, and choose the eeschema.hotkeys file.  Press OK.
+3. Open the KiCAD layout editor, go to Preferences&rarr;Preferences, choose Hotkeys on the left, press the Import button, and choose the pcbnew.hotkeys file.  Press OK.
 ## Use
 You can see the full list from the Hotkeys section in Preferences, but these are the most important keys to know.  
 **Both schematic and layout:**  
