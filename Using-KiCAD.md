@@ -10,7 +10,7 @@ You can see the full list from the Hotkeys section in Preferences, but these are
 'W' starts a wire or trace  
 'X' moves an object (breaking any connections it may have), while 'G' drags an object or trace instead (attempting to keep its connections intact)  
 'C' shows properties of an object  
-'R' rotates  
+'R' rotates, 'F' flips  
 'D' deletes  
 'Q' duplicates  
 'Shift-G' shows a prompt for moving an object by an exact amount  
