@@ -28,3 +28,6 @@ You can see the full list from the Hotkeys section in Preferences, but these are
 * [KiBOM](https://github.com/SchrodingersGat/KiBoM): Generates much better BOMs than the export scripts that come with KiCAD; place [bom.ini](https://github.com/RespiraWorks/KiCad-Library/blob/main/bom.ini) in your project directory for a proven-good configuration which handles a lot of the subtleties correctly.
 * [KiCAD action plugins](https://github.com/MitjaNemec/Kicad_action_plugins): All plugins here are useful, but replicate_layout is the essential one for copying a layout between multiple identical copies of a schematic section.
 * [Interactive HTML BOM](https://github.com/MitjaNemec/InteractiveHtmlBom): Generates a local HTML file which highlights part locations; very useful for debugging and/or soldering.
+
+# Directory setup
+The library paths on the KiCAD project are currently set up so that they will work correctly when the "Ventilator" repository is checked out in the same directory as the "KiCAD-Library" repository.  For example, my (Don's) GitHub folder contains "KiCAD-Library", "Ventilator", etc.
