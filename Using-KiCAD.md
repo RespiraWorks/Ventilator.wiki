@@ -31,3 +31,7 @@ You can see the full list from the Hotkeys section in Preferences, but these are
 
 # Directory setup
 The library paths on the KiCAD project are currently set up so that they will work correctly when the "Ventilator" repository is checked out in the same directory as the "KiCAD-Library" repository.  For example, my (Don's) GitHub folder contains "KiCAD-Library", "Ventilator", etc.
+
+# Schematic conventions
+Manufacturer information is kept in the custom "Manufacturer" and "Part Number" fields: these will be exported to the BOM with the 'bom.ini' KiBOM settings in the repository.  You can add these fields to a part in the schematic editor from the part properties dialog ('C' key), or you can assign these in bulk in Tools->Edit Symbol Fields...
+Schematic symbols in the library with unambiguous part numbers (an IC with one package option, for example, rather than a generic BJT or resistor) should have these fields created and filled in the library symbol itself.
