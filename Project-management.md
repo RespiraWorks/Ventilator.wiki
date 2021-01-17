@@ -4,4 +4,6 @@ When creating columns in projects, do not automate anything with regard to PRs. 
 
 * We want PRs to trace back to tickets. Link PRs to the originating issue.
 * If you close a ticket, please comment why.
+* Never delete tickets. Only close them after commenting.
+* Only engineers or the people who actually worked on the ticket should close the ticket.
 
