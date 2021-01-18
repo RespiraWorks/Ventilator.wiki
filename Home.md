@@ -259,9 +259,11 @@ This is especially important in a distributed, volunteer project such as ours.
 * **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. **Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem.
 * **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
 
-Issues are also prioritized using Project boards, of which we currently have 2:
-* [Software](https://github.com/orgs/RespiraWorks/projects/1)
-* [Hardware](https://github.com/orgs/RespiraWorks/projects/2)
+Issues are also prioritized using Project boards, of which we currently have 4:
+* [General documentation (non-engineering)](https://github.com/RespiraWorks/Ventilator/projects/3)
+* [Mechanical, pneumatics and manufacturing design](https://github.com/RespiraWorks/Ventilator/projects/6)
+* [Electrical and circuit design](https://github.com/RespiraWorks/Ventilator/projects/7)
+* [Software engineering](https://github.com/RespiraWorks/Ventilator/projects/5)
 
 If you are unable to access the project boards, make sure you’ve been added to our organization as described above.
 
