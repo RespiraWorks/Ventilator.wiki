@@ -11,7 +11,6 @@ We will likely have to produce very meticulous summaries of how we designed our 
 * Select Basic Kanban as the template.
 * The user interface is pretty intuitive. So it is easy to add / edit columns.
 * Change the column names to mirror other boards in the project, unless yours has to be designed differently. 
-
-When creating columns in projects, do not automate anything with regard to PRs. PRs may be related to software, hardware, PCB, or anything else. They should not end up on the same board.
+* When creating columns in projects, do not automate anything with regard to PRs. PRs may be related to software, hardware, PCB, or anything else. They should not end up on the same board.
 
 
