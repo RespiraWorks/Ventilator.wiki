@@ -7,5 +7,5 @@ The following provisional versioning guidelines have been developed to avoid amb
 * the "Covent" version shall continue to be referred to as `0.2`, as this has already caught on
 * the first metal-enclosed version with oxygen shall be referred to as `0.3`
 * the next iteration with new PCB and possibly new enclosure shall be called `0.4`
-* we could potentially tag and make an official release (github feature) of 0.4 and possibly even of 0.3 once we deem the docs in the repo to completely reflect the reality of that design
+* we could potentially tag and make an official release (github feature) of `0.4` and possibly even of `0.3` once we deem the docs in the repo to completely reflect the reality of that design
 * old tickets may be retroactively updated to refer to these versions using this less ambiguous versioning schema
