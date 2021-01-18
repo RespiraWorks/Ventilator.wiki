@@ -6,4 +6,6 @@ When creating columns in projects, do not automate anything with regard to PRs. 
 * If you close a ticket, please comment why.
 * Never delete tickets. Only close them after commenting.
 * Only engineers or the people who actually worked on the ticket should close the ticket.
+# How to create a new project board
+
 
