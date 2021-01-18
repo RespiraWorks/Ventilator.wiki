@@ -8,6 +8,7 @@ We will likely have to produce very meticulous summaries of how we designed our 
 
 * Go to the Projects tab in the appropriate GitHub repo.
 * Click on the new project button on the Projects tab page.
+* Add a title and a description.
 * Select Basic Kanban as the template.
 * The user interface is pretty intuitive. So it is easy to add / edit columns.
 * Change the column names to mirror other boards in the project, unless yours has to be designed differently. 
