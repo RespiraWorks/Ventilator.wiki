@@ -248,27 +248,19 @@ Please use the provided templates and fill out your tickets thoughtfully. The ma
 for a complete stranger to be able to begin work on an issue without much personal consultation with other team members.
 This is especially important in a distributed, volunteer project such as ours.
 
-* **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We use milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Currently, we are working towards:
-  * [Beta mechanical](https://github.com/RespiraWorks/Ventilator/milestone/15)
-  * [Beta CAD](https://github.com/RespiraWorks/Ventilator/milestone/20)
-  * [Finalize oxygen design](https://github.com/RespiraWorks/Ventilator/milestone/17)
-  * [Beta software](https://github.com/RespiraWorks/Ventilator/milestone/24)
-  * [Beta controller](https://github.com/RespiraWorks/Ventilator/milestone/5)
-  * [Beta GUI](https://github.com/RespiraWorks/Ventilator/milestone/2)
-  * [Beta alarms](https://github.com/RespiraWorks/Ventilator/milestone/14)
-* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. **Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem.
-* **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for posterity.
+* **Documentation & decision-making:** We use GitHub Issues and comments within specific issues to track specifications and decisions related to functionality. If a decision related to a specific piece of functionality is originally decided in Slack or in a meeting, please document that outcome in the related issue for permanence and discoverability. Once a technical decision is finalized, the outcome should be committed as changes to the repository itself - either as code in case of software, or as mechanical design specification documents. Only then is an issue considered closed.
+* **[Milestones](https://github.com/RespiraWorks/Ventilator/milestones):** We use milestones to organize and easily filter high-level categories of work by area of functionality (equivalent to epics, for those familiar). We try to keep separate milestones for each team. Milestones help us prioritize features for the upcoming prototype version. Here is our tentative [versioning schema](https://github.com/RespiraWorks/Ventilator/wiki/Versioning-schema).
+* **[Labels](https://github.com/RespiraWorks/Ventilator/labels):** We use labels to categorize tasks thematically but not chronologically. Green labels identify which team the issue belongs to. **Needs help** indicates good first issues for newcomers to pick up. **Needs detail** indicates inadequate definition of the problem. As a newcomer with unique experience and specialization, you may also be able to fill out some of those missing details.
 
 Issues are also prioritized using Project boards, of which we currently have 4:
 * [General documentation (non-engineering)](https://github.com/RespiraWorks/Ventilator/projects/3)
-* [Mechanical, pneumatics and manufacturing design](https://github.com/RespiraWorks/Ventilator/projects/6)
+* [Mechanical, pneumatics and manufacturing](https://github.com/RespiraWorks/Ventilator/projects/6)
 * [Electrical and circuit design](https://github.com/RespiraWorks/Ventilator/projects/7)
-* [Software engineering](https://github.com/RespiraWorks/Ventilator/projects/5)
-
-If you are unable to access the project boards, make sure you’ve been added to our organization as described above.
+* [Software](https://github.com/RespiraWorks/Ventilator/projects/5)
 
 If you see duplicated issues, obsolete issues, or issue dependencies or any other problems, please update them
-accordingly. Inform the team but do not hesitate to act.
+accordingly. Inform the team but do not hesitate to act. For more details see the
+[project management guidelines](https://github.com/RespiraWorks/Ventilator/wiki/Project-management)
 
 ## Starting work on an issue
 
