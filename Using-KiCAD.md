@@ -32,6 +32,56 @@ You can see the full list from the Hotkeys section in Preferences, but these are
 # Directory setup
 The library paths on the KiCAD project are currently set up so that they will work correctly when the "Ventilator" repository is checked out in the same directory as the "KiCAD-Library" repository.  For example, my (Don's) GitHub folder contains "KiCAD-Library", "Ventilator", etc.
 
+# Using KiCad with git
+* Where possible, try to limit each branch/PR to one feature or schematic page (unless you are doing integration).
+* Electrical engineers should follow the same branch-and-PR workflow as the rest of the organization.  See: [Git Basics](https://github.com/RespiraWorks/Ventilator/wiki/Git-Basics)
+* Branch naming should include your identifier (initials or username), the feature or issue you are working on, and some description.  Examples: inceptionev/PCB-Rev-A-SysMonADC, smm_pcb_stepperdriver, dcs_issue735_addRTC
+* Check in only the files you are working on.  KiCad will sometimes change and save files that you haven't touched updating dates or page counts on title blocks.  Unless you are doing top level integration and connecting to those pages, don't include them in your commits.  This will make rebasing much easier.  In most cases this will only be the .sch file and the [ProjectName]-cache.lib file.
+* When your PR is ready for review, rebase the branch to master to make it easy to review just the changes vs. the most recent master.
+* When you PR is approved and ready for merging, if master has deviated, rebase again (thanks!) before merging to keep the history clean.
+
 # Schematic conventions
-Manufacturer information is kept in the custom "Manufacturer" and "Part Number" fields: these will be exported to the BOM with the 'bom.ini' KiBOM settings in the repository.  You can add these fields to a part in the schematic editor from the part properties dialog ('C' key), or you can assign these in bulk in Tools->Edit Symbol Fields...
-Schematic symbols in the library with unambiguous part numbers (an IC with one package option, for example, rather than a generic BJT or resistor) should have these fields created and filled in the library symbol itself.
+
+## Net Naming
+* Try to avoid non-alphanumeric characters.
+* Inverted signal nets should be named with a leading 'n'.  Examples: nRST_FPGA, nCS, nEnable_3V3
+* Prefix positive power rails with PP, and negative with NN.  Examples: PP3V3_ANALOG, PP5V, NN15V
+* When placing net names onto the ends of unterminated wires in the schematic, rotate the net name so that its connection point captures the wire endpoint so that it is clear that the wire has been connected.
+
+## Wiring
+* Note: these are guidelines, not hard-and-fast rules.  If the symbols don't lend themselves well to these conventions, use your judgement and strike a balance between a clean schematic and convention.
+* Avoid cross junctions where 4 wires come in to a junction point at right angles.  Instead, offset one of the wires so that they don't contact at a cross.  This provides more visual contrast against wires that cross but don't connect.
+* No ground symbols pointing up.  If needed, turn a corner with the wire to point them sideways, or better, downward.
+* Top to bottom: positive to negative.
+  * Where possible, more positive wires should be above less positive ones on the schematic sheet.  
+  * Examples: 5V supply should be visually above the 3V3 supply.  The GND nets in the supply design should be at the bottom of the circuit, while the positive rail is at the top.  For connectors where pin 1 is GND, rotate and/or mirror it so that pin 1 is at the bottom visually.
+* Left to right: input to output
+  * Example: for a level translator rotate and/or mirror the symbol so that inputs go towards the left of the page and outputs to the right.  For a hierarchical sheet symbol, put input ports on the left and output ports on the right.
+
+## Connectors
+* If not otherwise constrained, the GND on a connector should be pin 1.  If there is an obvious other reason for deviating this (say, for example, to match it 1-to-1 with the device that it connects to, feel free to deviate).  Pro tip: to keep with the top to bottom: positive to negative convention, connectors can be rotated and mirrored to place pin 1 at the bottom.
+* To keep the schematic clean, connectors should go on the schematic page lowest in the hierarchy where all the signals are present.  For example, the connector for a stepper driver to connect to the stepper can go on the stepper driver page itself.  For the blower connector, which needs to take power from one sub-sheet and control signals from another, it can go on the sheet where both those hierarchical sheet symbols are present.
+
+## Component Parameter Fields
+* Do Not Populate
+  * For parts that you want to specify as Do Not Populate, add a parameter with the name DNP and the value DNP, and make it visible.
+  * If the part has a recommended value should the option be taken in the future to populate it, fill out the Value parameter.  Same with the other parameters if needed.
+* Non-generic parts: 
+  * Schematic symbols in the library with unambiguous part numbers (an IC with one package option, for example, rather than a generic BJT or resistor) should have these fields created and filled in the library symbol itself.
+  * Manufacturer information is kept in the custom "Manufacturer" and "Manufacturer PN" fields: these will be exported to the BOM with the 'bom.ini' KiBOM settings in the repository.  You can add these fields to a part in the schematic editor from the part properties dialog ('C' key), or you can assign these in bulk in Tools->Edit Symbol Fields...  For generic parts like resistors and caps, final part selection will be done at BOM clean up time.  If, for example, you need a specific resistor with a special power rating and accuracy for a current sense, then you should treat this as a specific part, and fill out the Manufacturer and Manufacturer PN fields.
+  * Optional but recommended: Datasheet and Supplier link fields.
+* Resistors:
+  * Required: Value, in ohms, units not required, make the parameter visible.  Examples: 10, 4.7k, 0.1
+  * Required: Library selection for footprint size:  Example: RespiraWorks_Std:R_0603_1608Metric
+  * Optional: Tolerance, Examples: 1%, 5%, 0.1%  If not specified, we will assume 1% at BOM clean up time.
+  * Optional: Power, Either decimal or fractional are ok.  Examples: 1W, 0.25W, 1/4W
+* Capacitors:
+  * Required: Value, with units, and make the parameter visible. Examples: 0.1uF, 2.2nF
+  * Required: Voltage, and make the parameter visible. Examples: 10V, 25V
+  * Optional: Dielectric, Examples: X5R, Y5V, NP0
+  * Optional: Tolerance, Example: 10%
+
+
+
+
+
