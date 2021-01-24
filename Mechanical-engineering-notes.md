@@ -22,19 +22,18 @@ Please not that it may not have yet been ported to the newest version of Invento
 
 Open 
 `c:\ProgramData\Autodesk\ApplicationPlugins\coolOrange_threadModeler.bundle\Contents\coolOrange.ThreadModeler.Inventor.addin`
-and edit `<SupportedSoftwareVersionLessThan>` (you can use notepad) and change the line:
+and find a line that contains `<SupportedSoftwareVersionLessThan>`.
 
+Change this:
 ```
 <SupportedSoftwareVersionGreaterThan>21..</SupportedSoftwareVersionGreaterThan>
 ```
-
-to 
-
+to this:
 ```
 <SupportedSoftwareVersionLessThan>26..</SupportedSoftwareVersionLessThan>
 ```
 
-Restart the program and it'll load in!
+Restart the program and should load!
 
 If you cannot see the `c:\ProgramData` folder, go to `Control Panel`, then `Appearance & Personalization`, then `Folder Options`.
 Click the `View` tab and make sure the bullet that says `Show Hidden Files & Folders` is selected. After you click Apply it will show up.
