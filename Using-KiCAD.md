@@ -83,8 +83,13 @@ The library paths on the KiCAD project are currently set up so that they will wo
   * Optional: Tolerance, Example: 10%
 
 # PCB Conventions
+## Footprint Defaults
+Before creating or editing any footprints, open the footprint editor, go to Preferences->Preferences..., select 'Default Values' at the left (underneath 'Footprint Editor'), and enter these values in the 'Default properties for new graphic items' table:
+* Silk layers: 0.12 mm line thickness, 0.7 mm text width, 0.7 mm text height
+* Courtyards: 0.05 mm line thickness
+* Other layers: 0.05 mm line thickness
 ## Sizes and Limits
-These are based on the minimums from the 'basic services' of SeeedStudio and JLCPCB.
+These are based on the minimums from the 'basic services' of [SeeedStudio](http://support.seeedstudio.com/knowledgebase/articles/447362-fusion-pcb-specification) and [JLCPCB](https://jlcpcb.com/capabilities/Capabilities).
 * **Trace size/spacing (min.)**: 0.18 mm/7 mils
 * **Via size (min.)**: 0.3 mm/12 mil hole diameter, 0.6 mm/24 mil pad diameter
 * **Copper-to-board-edge distance (min).**: 0.4 mm/16 mils
