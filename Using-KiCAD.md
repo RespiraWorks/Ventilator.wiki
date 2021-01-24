@@ -61,6 +61,7 @@ The library paths on the KiCAD project are currently set up so that they will wo
 ## Connectors
 * If not otherwise constrained, the GND on a connector should be pin 1.  If there is an obvious other reason for deviating this (say, for example, to match it 1-to-1 with the device that it connects to, feel free to deviate).  Pro tip: to keep with the top to bottom: positive to negative convention, connectors can be rotated and mirrored to place pin 1 at the bottom.
 * To keep the schematic clean, connectors should go on the schematic page lowest in the hierarchy where all the signals are present.  For example, the connector for a stepper driver to connect to the stepper can go on the stepper driver page itself.  For the blower connector, which needs to take power from one sub-sheet and control signals from another, it can go on the sheet where both those hierarchical sheet symbols are present.
+* Use the Conn_*x* symbols (for example, 'Conn_01x03') instead of Conn_*x*_male or Conn_*x*_female for visual clarity.  The 'Value' field should be a short few-word description of the connector's purpose.  If it's a part of a group of connectors (connecting to a daughterboard, for example), the Value field instead can be hidden and separate text added to describe the connector group.
 
 ## Component Parameter Fields
 * Do Not Populate
@@ -81,7 +82,9 @@ The library paths on the KiCAD project are currently set up so that they will wo
   * Optional: Dielectric, Examples: X5R, Y5V, NP0
   * Optional: Tolerance, Example: 10%
 
-
-
-
-
+# PCB Conventions
+## Sizes and Limits
+These are based on the minimums from the 'basic services' of SeeedStudio and JLCPCB.
+* **Trace size/spacing (min.)**: 0.18 mm/7 mils
+* **Via size (min.)**: 0.3 mm/12 mil hole diameter, 0.6 mm/24 mil pad diameter
+* **Copper-to-board-edge distance (min).**: 0.4 mm/16 mils
