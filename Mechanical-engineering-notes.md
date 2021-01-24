@@ -20,15 +20,24 @@ You need to install the following plugin: [coolOrange threadModeler](https://app
 
 Please not that it may not have yet been ported to the newest version of Inventor. You will need to "hack" this plugin to get it working. The solution is posted in the comments section by a user Alicia Clark. Making a copy here just in case:
 
-```
-As others have said, to get it to work with 2021 simply navigate to this file:  open c:\ProgramData\Autodesk\ApplicationPlugins\coolOrange_threadModeler.bundle\Contents\coolOrange.ThreadModeler.Inventor.addin and edit <SupportedSoftwareVersionLessThan> (you can use notepad) and change the line <SupportedSoftwareVersionGreaterThan>21..</SupportedSoftwareVersionGreaterThan>
+Open 
+`c:\ProgramData\Autodesk\ApplicationPlugins\coolOrange_threadModeler.bundle\Contents\coolOrange.ThreadModeler.Inventor.addin`
+and edit `<SupportedSoftwareVersionLessThan>` (you can use notepad) and change the line:
 
-  <SupportedSoftwareVersionLessThan>26..</SupportedSoftwareVersionLessThan>
+```
+<SupportedSoftwareVersionGreaterThan>21..</SupportedSoftwareVersionGreaterThan>
+```
+
+to 
+
+```
+<SupportedSoftwareVersionLessThan>26..</SupportedSoftwareVersionLessThan>
+```
 
 Restart the program and it'll load in!
 
-If you cannot see the c:\ProgramData folder, go to Control Panel, then Appearance & Personalization, then Folder Options. Click the "View" tab and make sure the bullet that says "Show Hidden Files & Folders" is selected. After you click Apply it will show up.
+If you cannot see the `c:\ProgramData` folder, go to `Control Panel`, then `Appearance & Personalization`, then `Folder Options`.
+Click the `View` tab and make sure the bullet that says `Show Hidden Files & Folders` is selected. After you click Apply it will show up.
 
- A small additional note: It might still not appear in the navigation panel, therefore one has to go to "Tools->Add-Ins" and manually change the default mark "Blocked" to "Load Automatically".
-```
+Additional note: It might still not appear in the navigation panel, therefore one has to go to `Tools->Add-Ins` and manually change the default mark `Blocked` to `Load Automatically`.
 
