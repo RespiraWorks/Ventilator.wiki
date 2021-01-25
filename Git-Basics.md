@@ -52,7 +52,23 @@ We use a simple formatting language called Markdown to efficiently edit and form
   * Example: If we were editing a document inside the `ventilator-design` directory in the repository and wanted to add a link to a file in that same directory, we would do `[read more here](conop.md)` instead of `[read more here](https://github.com/RespiraWorks/SystemDesign/blob/master/ventilator-design/conop.md` .
 * If you need to link to a file or directory in a different parent directory than the one you're currently in, you can use `..` to tell GitHub to "go up one directory" and then use a relative path to the directory or file you're trying to link to. 
   * Example: If you were editing a document inside of the `ventilator-design` folder and wanted to add a link to a directory that lives in a different parent directory, we'd do `see [here](../research-development/project-pinch-valve) instead of `see [here](https://github.com/RespiraWorks/SystemDesign/tree/master/research-development/project-pinch-valve)`. This tells GitHub, "go up one level to the root directory, then go to to the research-development folder and link to the project-pinch-valve folder."
-  
+
+## ssh credentials fatigue in Windows
+
+If you are authenticating using ssh in Windows, you may find that git bash asks for your password multiple times every time you pick your nose. This is understandably annoying. If your ssh credentials do not unlock nuclear launch codes and/or you are otherwise not overly paranoid, you can make it so that you only authenticate once every time you open the git bash terminal. The solution is a script you can add to your `.bashrc` file, about two posts down in this forum thread:
+
+https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows
+
+## Changing editor in git bash for Windows
+
+If you are using git in windows, eventually you might need to do an interactive rebase. This might throw you into `vim` text editor, which is an acquired taste to say the least... You can change the default editor that git will call using this command:
+
+```
+git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+```
+
+where you can substitute the notepad++ executable with a path to whatever your editor of choice may be. Though Notepad++ is certainly not a bad choice.
+
 ## Rebasing a branch
 
 If you're new to git, the concept of rebasing your branch may be foreign to you.  Rebasing basically means pulling your
