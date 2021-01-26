@@ -8,9 +8,17 @@
 
 ## Using Content Center parts in Inventor
 
-Some of the hardware in our CAD comes from the Inventor Content Center. If you try to load our assemblies and it is asking for part files for nuts and bolts that don't seem to be anywhere in our repo, you may have failed to install this feature.
+Some of the hardware in our CAD comes from the Inventor Content Center. If you try to load our assemblies and it is asking for part files for nuts and bolts that don't seem to be anywhere in our repo, stop and read this first.
 
-There is an [article](https://knowledge.autodesk.com/support/inventor/troubleshooting/caas/sfdcarticles/sfdcarticles/Inventor-Content-Center-libraries-are-empty.html) explaining some possible solutions.
+It appears that Inventor needs to "load into cache" those specific parts from its libraries at least once, and after that they are available. I.e. they get "unzipped" or whatever and the files are placed in your local Inventor directories where it can henceforth find them. This is how we get them to open correctly:
+* open assembly, skipping the parts that it does not find
+* take just one(!) instance of the unfound part, right click and pick something that looks like "Replace from Content center"
+* the name of the part in the assembly should tell you what to search for, and once you select the "family" of parts, you will also need to select the size, which is labeled in assembly;
+* do this for one of each of the part types that are not being found
+* now close the assembly WITHOUT saving; all those components will already be cached up on your PC
+* open the same assembly again, and parts should load without complaint
+
+If you are not finding the parts in the Content Center, it maybe that your Inventor is out of date. Also, there is an [article](https://knowledge.autodesk.com/support/inventor/troubleshooting/caas/sfdcarticles/sfdcarticles/Inventor-Content-Center-libraries-are-empty.html) explaining some possible solutions.
 
 ## Making real threads in Inventor
 
