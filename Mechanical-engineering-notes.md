@@ -68,7 +68,7 @@ If a custom part is meant for manufacturing, it will have a number of exported f
 
 * Keep custom-manufactured parts in separate folders
 * Keep the file **names** the same, have them differ only by **extension** (type), except:
-  * Have an appended `_rendered.jpg` for renderings
+  * Have an appended `_rendering.jpg` for renderings
   * Have an appended `_printed.jpg` for photo of manufactured item
 * Prefer `jpg` over `png`. Smaller files.
 * Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
