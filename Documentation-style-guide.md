@@ -1,0 +1,18 @@
+# File naming
+
+Please follow these rules when naming files and directories:
+* all lower case for file name and extension
+* use underscore `_` instead of space
+* exceptions for upper case are allowed, e.g. acronyms, manufacturer part codes
+
+These rules are in effect because we have people working on different platforms and operating systems. For example:
+* Linux and macOS are case-sensitive, Windows is generally not
+* spaces in file names are more of a hassle to deal with in command-line tools and in markdown/HTML
+
+Following the above rules helps avoid frustrations for various users.
+
+# Graphics sizing
+
+When uploading a picture of any sort (photo, rendering, illustration), mind whether it will embedded in a markdown page. If so, you should downsize it to something "reasonable" (more on this below). If you think users and contributors would benefit from a very high resolution image, upload two version of the picture, one for embedding in the page, and the other -- full sized -- can be linked to explicitly.
+
+Pictures embedded in a markdown page should be resized according to their **VERTICAL** dimension, which should ideally be **800 pixels**. In particular, if you intend to put pictures into a table, you want them to be identical in their **VERTICAL** dimension for them to display correctly. With most reasonable monitors, you will not gain any benefit from resolutions that exceed 800 in the vertical. Besides, after proper cropping, even that may not be achievable, in which case, go for something like **600** or even **400**, for simplicity's sake. If you have to default to a lower pixel count, be mindful of other pictures in that same table row, which you must all resize to match.
