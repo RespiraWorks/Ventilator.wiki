@@ -74,6 +74,7 @@ If a custom part is meant for manufacturing, it will have a number of exported f
 * Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
 * If you ever modify the CAD model, make sure to update all the "exports".
 * Keep a `README.md` file in this directory, which should document:
+  * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
   * Any nuances in constraint/parameter manipulation for customizing the part
   * Any 3d printing advice, such as required tapping of threads
   * Any change history, motivations for changes in design
