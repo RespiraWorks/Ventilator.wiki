@@ -4,12 +4,25 @@ Please follow these rules when naming files and directories:
 * all lower case for file name and extension
 * use underscore `_` instead of space
 * exceptions for upper case are allowed, e.g. acronyms, manufacturer part codes
+* README.md generally appears as such in github. This is ok. Also helps grab your attention.
 
 These rules are in effect because we have people working on different platforms and operating systems. For example:
 * Linux and macOS are case-sensitive, Windows is generally not
 * spaces in file names are more of a hassle to deal with in command-line tools and in markdown/HTML
 
 Following the above rules helps avoid frustrations for various users.
+
+Bad examples:
+* Pneumatics Diagram.jpg
+* CONTROLLER.CPP
+* ImportedModel H5784X.ipt
+* OxygenInput_BrassPipeFitting_Adapter.ipt
+
+Good examples:
+* pneumatics_diagram.jpg
+* PCB_integration.md
+* oxygen_sensor_H578X2.ipt
+* README.md
 
 # Graphics sizing
 
