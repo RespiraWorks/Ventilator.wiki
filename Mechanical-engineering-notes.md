@@ -17,6 +17,8 @@ A sub-assembly page should contain the following:
 
 Please become familiar with existing pages to pick up examples of what it should contain and how it should look.
 
+Some of the above may not be done for each component. Please help us fill this information out.
+
 ## Installing Inventor
 
 * get credentials to our google suite and configure your @respira.works email
