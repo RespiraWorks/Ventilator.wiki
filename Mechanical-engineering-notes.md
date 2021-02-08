@@ -1,3 +1,22 @@
+## What should a (sub-)assembly page contain?
+
+Whenever you update a part or sub-assembly, you should also update the most proximate documentation. The original CAD file and all exported views, drawings and step files should be updated and linked from the nearest `README.md`. All content should be discoverable via links and not only by
+crawling the repository directories.
+
+A sub-assembly page should contain the following:
+* the reasoning for the design - the fundamental reasons for why a design is the way it is
+* summary of design history, of significant changes
+* files or links to original CAD, derived step files and possibly 3d-printer files with scaffolding
+* a bill of materials needed to produce the component, with links, prices and descriptions
+* a list of specialized tools that may be needed in the production process
+* fabrication process and common problems to watch out for
+* tentative plans or implications for fabrication at scale
+* link to characterization tests and data
+* link to software that interfaces with component
+* link to any validation tests that are available to evaluate individual assemblies
+
+Please become familiar with existing pages to pick up examples of what it should contain and how it should look.
+
 ## Installing Inventor
 
 * get credentials to our google suite and configure your @respira.works email
