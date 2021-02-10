@@ -12,13 +12,13 @@ These rules are in effect because we have people working on different platforms 
 
 Following the above rules helps avoid frustrations for various users.
 
-## Bad examples
+**BAD** examples
 * Pneumatics Diagram.jpg
 * CONTROLLER.CPP
 * ImportedModel H5784X.ipt
 * OxygenInput_BrassPipeFitting_Adapter.ipt
 
-## Good examples
+**GOOD** examples
 * pneumatics_diagram.jpg
 * PCB_integration.md
 * oxygen_sensor_H578X2.ipt
