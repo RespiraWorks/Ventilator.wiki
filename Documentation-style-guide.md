@@ -32,7 +32,9 @@ Dates, wherever they appear, should follow the `YYYY-MM-DD` format, i.e.:
 
 # Currency
 
-If prices are mentioned, the currency should be identified. Do not assume dollars are always US. Say "US$".
+If prices are mentioned, the currency should be identified.
+
+Do not assume dollars are always US. Say `US$`.
 
 # Measurement units
 
