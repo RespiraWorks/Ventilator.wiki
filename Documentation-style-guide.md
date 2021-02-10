@@ -12,6 +12,8 @@ These rules are in effect because we have people working on different platforms 
 
 Following the above rules helps avoid frustrations for various users.
 
+If you are using Windows, you might want to configure your file browser to explicitly show file extensions.
+
 **BAD** examples
 * Pneumatics Diagram.jpg
 * CONTROLLER.CPP
