@@ -2,7 +2,7 @@
 
 Please follow these rules when naming files and directories:
 * all lower case for file name and extension
-* use underscore `_` instead of space
+* use underscore `_` instead of space as word separator
 * exceptions for upper case are allowed, e.g. acronyms, manufacturer part codes
 * README.md generally appears as such in github. This is ok. Also helps grab your attention.
 
