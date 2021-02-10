@@ -24,6 +24,21 @@ Good examples:
 * oxygen_sensor_H578X2.ipt
 * README.md
 
+# Date format
+
+Dates, wherever they appear, should follow the `YYYY-MM-DD` format, i.e.:
+
+`2020-05-04` for May the 4th of 2020
+
+# Currency
+
+If prices are mentioned, the currency should be identified. Do not assume dollars are always US. Say "US$".
+
+# Measurement units
+
+Prefer metric over "imperial". When providing length of wiring or physical dimensions of custom objects, describe in `mm` or `cm`. The exception
+is components that are nominally identified by their US standard designations, such as `1/4 NPT` for a tapered thread.
+
 # Graphics sizing
 
 When uploading a picture of any sort (photo, rendering, illustration), mind whether it will be embedded in a markdown page. If so, you should downsize it to something "reasonable" (more on this below). If you think users and contributors would benefit from a very high resolution image, upload two version of the picture, one for embedding in the page, and the other -- full sized -- can be linked to explicitly.
