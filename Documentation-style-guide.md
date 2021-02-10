@@ -8,7 +8,7 @@ Please follow these rules when naming files and directories:
 
 These rules are in effect because we have people working on different platforms and operating systems. For example:
 * Linux and macOS are case-sensitive, Windows is generally not
-* spaces in file names are more of a hassle to deal with in command-line tools and in markdown/HTML
+* spaces in file names are more of a hassle to deal with in command-line tools and in markdown/HTML, where it must be substituted with either `\ ` or `%20`
 
 Following the above rules helps avoid frustrations for various users.
 
