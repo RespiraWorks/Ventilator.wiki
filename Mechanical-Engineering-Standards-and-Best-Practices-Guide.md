@@ -82,7 +82,7 @@ Wherever possible, use the 'Hole' tool under the '3D Model' tab to create your h
 ### 6.4 Materials and appearances  
 Assign correct material properties in the Quick Access Toolbar to allow for renderings to be displayed faithfully.
 ### 6.5 Assembly part naming guidelines
-Keep short and easily understandable names for nuts, washers, screws etc. that are part of the assemblies. Do not include too many technical specifications in the part names like `PHILLIPS PAN HEAD SCREW_M2 x 0.4 x 12mm LONG_AISI 18-8 SS v4.ipt`. Use a simple name like `m2_panelmountingscrew.ipt` instead. Supply all such technical information in the BOMs which should be part of the READMEs. Also be sure to update READMEs whenever you add/change parts.
+Keep short and easily understandable names for nuts, washers, screws etc. that are part of the assemblies. Do not include too many technical specifications in the assembly model tree like `PHILLIPS PAN HEAD SCREW_M2 x 0.4 x 12mm LONG_AISI 18-8 SS v4.ipt`. Use a simple name like `m2_panelmountingscrew.ipt` instead. Supply all such technical information in the file name of the CAD model and BOMs which should be part of the READMEs. Also be sure to update READMEs whenever you add/change parts.
 ### 6.5 Modeling real threads in Inventor
 When you make threads in a hole, Inventor by default just makes a stand-in object that may be rendered as threads. This is fine for modeling existing parts, but if the intention is to make a 3d-printable object that has actual threads for inserting a bolt, a pneumatic fitting or a sensor, this will not produce the physical threads.
 
