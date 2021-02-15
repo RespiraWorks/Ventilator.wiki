@@ -95,6 +95,8 @@ Once the rebase is done you'll want to make sure you code still builds and fix a
 Then, force push your new branch:
 ```git push -f```
 
+Note that if you forget the ```-f``` modifier, git will suggest that you pull first.  Don't do it.  (See also, below: don't do it):
+
 After the rebase if you check the `git status` git may helpfully suggest that you pull in the latest changes from your
 branch.  For example:
 ```
