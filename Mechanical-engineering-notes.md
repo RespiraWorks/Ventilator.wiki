@@ -27,6 +27,13 @@ Some of the above may not be done for each component. Please help us fill this i
 * install using the Autodesk Desktop App
 * install Inventor Professional 2021, keep it updated
 
+## Configuring inventor defaults
+
+Please configure your inventor to use metric (mm) by default. You might be creating tubing and other sketch-based parts, which may get generated
+in imperial, which is not what we want.
+
+For how to configure the default template to use mm, read [this article](https://knowledge.autodesk.com/support/inventor/learn-explore/caas/sfdcarticles/sfdcarticles/How-to-switch-the-default-units-from-imperial-to-metric-in-Inventor.html).
+
 ## Using Content Center parts in Inventor
 
 Some of the hardware in our CAD comes from the Inventor Content Center. If you try to load our assemblies and it is asking for part files for nuts and bolts that don't seem to be anywhere in our repo, stop and read this first.
