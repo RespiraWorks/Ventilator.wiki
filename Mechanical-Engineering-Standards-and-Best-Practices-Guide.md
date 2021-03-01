@@ -20,12 +20,12 @@ To begin working on any of the Autodesk software, you will need to:
 We work in metric. All our parts, custom components, drawings etc. must be created in/updated to metric units. If you find non-compliant files, please do your best to update them. 
 All drawings shall be made on one of the following International Organization for Standardization (ISO) standard sizes: 
 *  Horizontal
-    - A0 (1188 x 840 mm)
     - A1 (840 x 594 mm) 
     - A2 (594 x 420 mm) 
     - A3 (420 x 297 mm) 
-* Vertical
     - A4 (297 x 210 mm)
+* Vertical
+    - A4 (210 x 297 mm)
 
 ### 5.1 Drawing Templates
 You can find these templates for these sheets in the [RespiraWorks Engineering Knowledge Hub](https://github.com/RespiraWorks/Engineering-Knowledge-Hub) inside the CAD templates directory. Install these templates so that you can use them in your drawings easily, instead of having to copy paste this document whenever your create a drawing. To do so, follow these steps:
