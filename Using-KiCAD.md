@@ -45,8 +45,9 @@ For 3D models to work correctly, after installing KiCAD open the footprint edito
 # Schematic conventions
 
 ## Net Naming
-* Try to avoid non-alphanumeric characters.
-* Inverted signal nets should be named with a leading 'n'.  Examples: nRST_FPGA, nCS, nEnable_3V3
+* Try to avoid non-alphanumeric characters, except for dashes.
+* Names should be mixed-case, with sections separated by dashes.  Examples: Aux-LED-Enable, Mix-Tank-Pressure
+* Inverted signal nets should be named with a leading 'n' on the "action" word.  Examples: nCS, FPGA-nRst, 3V3-nEnable
 * Prefix positive power rails with PP, and negative with NN.  Examples: PP3V3_ANALOG, PP5V, NN15V
 * When placing net names onto the ends of unterminated wires in the schematic, rotate the net name so that its connection point captures the wire endpoint so that it is clear that the wire has been connected.
 
