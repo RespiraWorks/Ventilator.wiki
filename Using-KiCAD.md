@@ -32,6 +32,8 @@ You can see the full list from the Hotkeys section in Preferences, but these are
 # Directory setup
 The library paths on the KiCAD project are currently set up so that they will work correctly when the "Ventilator" repository is checked out in the same directory as the "KiCAD-Library" repository.  For example, my (Don's) GitHub folder contains "KiCAD-Library", "Ventilator", etc.
 
+For 3D models to work correctly, after installing KiCAD open the footprint editor, go to Preferences->Configure Paths..., and in the "3D Search Paths" section add a new alias with the name "RespiraWorks".  Set the path to the KiCad-Library\RespiraWorks.pretty\3d-models directory, inside wherever the local repositories are checked out.  
+
 # Using KiCad with git
 * Where possible, try to limit each branch/PR to one feature or schematic page (unless you are doing integration).
 * Electrical engineers should follow the same branch-and-PR workflow as the rest of the organization.  See: [Git Basics](https://github.com/RespiraWorks/Ventilator/wiki/Git-Basics)
@@ -77,7 +79,7 @@ The library paths on the KiCAD project are currently set up so that they will wo
   * Optional: Tolerance, Examples: 1%, 5%, 0.1%  If not specified, we will assume 1% at BOM clean up time.
   * Optional: Power, Either decimal or fractional are ok.  Examples: 1W, 0.25W, 1/4W
 * Capacitors:
-  * Required: Value, with units, and make the parameter visible. Examples: 0.1uF, 2.2nF
+  * Required: Value, with units, and make the parameter visible. Examples: 100nF, 2.2uF
   * Required: Voltage, and make the parameter visible. Examples: 10V, 25V
   * Optional: Dielectric, Examples: X5R, Y5V, NP0
   * Optional: Tolerance, Example: 10%
