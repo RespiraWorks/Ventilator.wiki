@@ -96,3 +96,5 @@ These are based on the minimums from the 'basic services' of [SeeedStudio](http:
 * **Trace size/spacing (min.)**: 0.18 mm/7 mils
 * **Via size (min.)**: 0.3 mm/12 mil hole diameter, 0.6 mm/24 mil pad diameter
 * **Copper-to-board-edge distance (min).**: 0.4 mm/16 mils
+* **Minimum Annular Ring**: 0.152 mm / 6 mils
+* **Polygon-to-Other-Copper-Net Clearance**: 0.254 mm / 10 mils
