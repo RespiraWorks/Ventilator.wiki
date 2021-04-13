@@ -13,9 +13,9 @@ In order to work with the repository, you will need to install the `git` tool on
 
 | Operating system | Installation method            |
 |------------------|--------------------------------|
-| Linux            | `sudo apt install git git-lfs` |
-| macOS            | `brew install git git-lfs`     |
-| Windows          | [Git for Windows](https://gitforwindows.org/) |
+| Linux            | `sudo apt install git git-lfs` or something |
+| macOS            | `brew install git git-lfs` or something     |
+| Windows          | [Git for Windows](https://gitforwindows.org/) - download and install! |
 
 Upon installing these, you should have access to the `git` command in your terminal. In case of Windows, this will be via the included `git bash` tool. 
 
