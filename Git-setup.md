@@ -42,7 +42,7 @@ where you can substitute the notepad++ executable with a path to whatever your e
 
 You should do the following:
 * Create a GitHub account
-* Share your GitHub user name with someone on the team to be added to our organization
+* Share your GitHub user name with someone on the team to be added to our [organization](https://github.com/RespiraWorks)
 * Configure ssh authentication for github
 
 To securely submit changes to the GitHub server, you need to configure `ssh` authentication keys.
