@@ -9,7 +9,7 @@ The following commands should suffice:
 
 | Command | Notes |
 |---------|-------|
-| `git status` | Do this often, pretty much in between running any other commands. It will not tell you everything, but if something goes wrong, it will tell you useful things. In the case you need support from another team member, it will be good to have a leger of status reports to help diagnose the problem |
+| `git status` | Do this often, pretty much in between running any other commands. It will not tell you everything, but if something goes wrong, it will tell you useful things. In the case you need support from another team member, it will be good to have a leger of status reports to help figure out what happened. |
 | `git pull` | Updates your local repository copy to reflect the latest on the GitHub server. Do this first thing in the morning and every time you switch branches. Do this often, though maybe not quite as often as `git status`. This command will also attempt to merge any server-side changes into your local copy, so if you have been double-teaming a branch, you may have conflicts to resolve. That's why it's better to keep unrelated work well isolated. |
 | `git checkout branch_name` | Switches to different branch. Probably a good idea to have closed, saved and committed changes on whatever other branch you have been working on before switching. |
 | `git checkout -b new_branch_name` | Creates new branch and switched to it. Make sure you are already in a branch that you want to branch off of. Make sure you have done a `git pull` so that your starting point is as up-to-date as possible. This only creates the branch locally, so you will want to do a `git push` to make it appear server-side. |
