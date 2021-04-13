@@ -239,13 +239,6 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 We have Github events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
 
-# Squash before merge
-
-Before merging your branch, it is advisable that you squash your commits into one, as described
-[here](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
-
-You can do so after peer review.
-
 # Using GitHub Issues
 
 Please use the provided templates and fill out your tickets thoughtfully. The main goal is to provide enough information
