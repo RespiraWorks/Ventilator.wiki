@@ -1,5 +1,3 @@
-# Precommit hooks
-
 If you intend to check out and edit the repository locally, you should install 
 [pre-commit](http://pre-commit.com) and activate it for this
 repository.  We use pre-commit to autoformat code and documentation pages. 
