@@ -1,6 +1,6 @@
 Thank you for taking an interest in contributing to our project.
 
-**Please read all of the following before you begin working on something.**
+**Please read this whole page before you begin working on something.**
 
 **Please read at least halfway down before even cloning the repository!**
 
@@ -22,16 +22,16 @@ Furthermore:
 
 For more details you can review our general [onboarding guide](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753).
 
-Once you receive an invitation to our Google Suite, please accept it so you have write access to our google drive folders.
+Once you receive an invitation to our Google Suite, please accept it and reconfigure your email address as described [here](https://docs.google.com/document/d/1z49daVwK5BODKR17yKRd85mAhRE2YoR_AhgDTajkC7Q/edit).
 
 # Transparency and action
 
 * Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss
   any objections at a later meeting. Git keeps a history of everything, so it is literally impossible to make an irreversible mistake.
 * If you think we are doing something wrong, don't be afraid to say it!
-* If you think you are sitting around with nothing to do and your talent is going to waste, say something.
-  Or just take charge.
-* Try to have fun!
+* If you think you are sitting around with nothing to do and your talent is going to waste, say something. Or just take charge :)
+* Communicate ideas, obejctions and observations publicly -- whether in a slack channel (rather than private message), or in github [tickets](https://github.com/RespiraWorks/Ventilator/issues). This is so that ideas can easily be found by other contributors in the future.
+* Stay hydrated and try to have fun!
 
 # Purpose of this wiki
 
@@ -40,7 +40,7 @@ The purpose of this wiki is to define the best practices for collaborating on th
 The wiki should contain no technical content, such as requirements, design or engineering decisions,
 because we want to explicitly track all of this with full version control in the main repository.
 
-Otherwise, please feel free to add any helpful information to this guide.
+Otherwise, please feel free to add any helpful information to this guide. Changes to this page do not require review and approval.
 
 # Purpose of repository
 
@@ -53,7 +53,7 @@ Somewhat uniquely, we track a lot of non-software content in the repository, inc
 
 There is no expectation that the information in this repository reflect a final unalterable design. If there is anything
 potentially helpful to building or testing a prototype or any of its components, please add this information to the
-repository.
+repository (how to do this is explained below).
 
 The goal is maximum visibility and and discoverability by all possible collaborators, including ones from
 **outside of our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
