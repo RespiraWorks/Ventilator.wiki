@@ -59,16 +59,6 @@ If you are authenticating using ssh in Windows, you may find that git bash asks 
 
 https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows
 
-## Changing editor in git bash for Windows
-
-If you are using git in windows, eventually you might need to do an interactive rebase. This might throw you into `vim` text editor, which is an acquired taste to say the least... You can change the default editor that git will call using this command:
-
-```
-git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
-```
-
-where you can substitute the notepad++ executable with a path to whatever your editor of choice may be. Though Notepad++ is certainly not a bad choice.
-
 ## Rebasing a branch
 
 If you're new to git, the concept of rebasing your branch may be foreign to you.  Rebasing basically means pulling your
