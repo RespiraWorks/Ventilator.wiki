@@ -17,6 +17,14 @@ In order to work with the repository, you will need to install the `git` tool on
 | macOS            | `brew install git git-lfs`     |
 | Windows          | [Git for Windows](https://gitforwindows.org/) |
 
+Upon installing these, you should have access to the `git` command in your terminal. In case of Windows, this will be via the included `git bash` tool. 
+
+Tips:
+* use `TAB` to autocomplete a command, at least up to any point of ambiguity
+* use `up arrow` key to bring up previously used commands
+* you can copy-paste commands into the terminal from the various wikis and guides you may read, but be careful to not include to not include the end-of-line carriage return which might cause it to run the command before you get a chance to modify it as per your needs
+* also, be careful you only copy-paste stuff you understand, lest you risk your cybersecurity...
+
 ### Default editor in Windows
 
 Git for Windows will by default use `vim` as default text editor. If you ever do a rebase or end up having to resolve merge conflicts, it will make you
@@ -29,3 +37,20 @@ git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -mul
 ```
 
 where you can substitute the notepad++ executable with a path to whatever your editor of choice may be.
+
+## GitHub configuration
+
+You should do the following:
+* Create a GitHub account
+* Share your GitHub user name with someone on the team to be added to our organization
+* Configure ssh authentication for github
+
+To securely submit changes to the GitHub server, you need to configure `ssh` authentication keys.
+
+GitHub provides adequate [instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) on how to do this. Make sure you follow the entire manual including "Testing your ssh connection" to make sure your setup was successful.
+
+## ssh credentials fatigue in Windows
+
+If you are authenticating using ssh in Windows, you may find that git bash asks for your password multiple times on every occasion you pick your nose. This is understandably annoying. If your ssh credentials do not unlock nuclear launch codes and/or you are otherwise not overly paranoid, you can make it so that you only authenticate once every time you open the git bash terminal. The solution is a script you can add to your `.bashrc` file, provided about two posts down in this forum thread:
+
+https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows
