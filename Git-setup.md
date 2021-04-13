@@ -17,7 +17,7 @@ In order to work with the repository, you will need to install the `git` tool on
 | macOS            | `brew install git git-lfs` or something     |
 | Windows          | [Git for Windows](https://gitforwindows.org/) - download and install! |
 
-Upon installing these, you should have access to the `git` command in your terminal. In case of Windows, this will be via the included `git bash` tool. 
+Upon installing these, you should have access to the `git` command in your command line terminal. In case of Windows, this will be via the included `git bash` terminal utility. 
 
 Tips:
 * use `TAB` to autocomplete a command, at least up to any point of ambiguity
