@@ -72,77 +72,7 @@ If any of this is new to you, please start with our [git basics guide](Git-Basic
 
 Before you clone the repository to your local machine, you **must** install `git-lfs`. If you are adding any binary (non-text) files to the repository you **must** use LFS. For details see the [Git: LFS](https://github.com/RespiraWorks/Ventilator/wiki/Git:-large-file-system-(LFS)) wiki page.
 
-# Precommit hooks
-
-If you intend to check out and edit the repository locally, you should install 
-[pre-commit](http://pre-commit.com) and activate it for this
-repository.  We use pre-commit to autoformat code and documentation pages. 
-
-## Windows only
-
-If you are using Windows, there is some extra work.
-
-You should check that both `python` and `pip` run in `git bash`. If not, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. 
-
-1. _How to check if pip is installed?_\
-   Type in the following command at the command prompt:\
-   `pip help`\
-   If `pip responds, then `pip` is installed. Otherwise, there will be an error saying the program could not be found.\
-   `pip` is automatically installed with Python 2.7.9+ and Python 3.4+.
-2. _How to check if Python is installed?_\
-   Type in the following command at the command prompt:\
-   `python`\
-   If this command is not unrecognized, you need to install Python before you can install `pip`.\
-   If the command is recognized, Python responds with its version and a list of commands.
-
-If they are not installed, you can visit [python.org](https://www.python.org) to get the latest version of Python`, which will also install pip. Installing Python from the Windows app store may cause some issues with the 'Path' variable later. So, it is recommended that you install it from the website itself. Once you have downloaded the installer from the website, run it. In the first prompt, please check the box next to the 'Add Python _version_number_ to PATH'.\
-If you have installed Python already beforehand, or if you forgot to check that box, you may have to add the path to the folders containing the .exe files for both Python and pip in the 'Path' system variable. To do this:
-1. Search 'system env' in your Start Menu.
-2. Click 'Environment Variables'
-3. Edit the 'Path' variable
-4. Add 2 new paths which might look something like this, depending on where you installed the programs
-   'C:\Users\username\AppData\Local\Programs\Python\Python39'\
-   'C:\Users\username\AppData\Local\Programs\Python\Python39\Scripts'\
-   These MUST contain the .exe files of `python` and `pip` respectively.
-5. Open Command Prompt again and type 
-   'python'
-   And you should get the interactive prompt with >>> showing that python is running.
-
-There are some notes on this [here](https://pip.pypa.io/en/stable/installing/#do-i-need-to-install-pip), [here](https://stackoverflow.com/questions/13596505/python-not-working-in-command-prompt) and [here](https://stackoverflow.com/questions/32597209/python-not-working-in-the-command-line-of-git-bash).
-
-You will also likely have to install Visual Studio, in particular, the "Desktop development with C++" package, otherwise the steps below may fail. You can download it [here](https://code.visualstudio.com/download). You are now ready to install the pre-commit.
-
-## Installing pre-commit
-
-On Debian/Ubuntu or Windows:
-
-```
-(sudo) pip install pre-commit
-``` 
-
-or (macOS):
-
-```
-brew install pre-commit
-```
-
-Then activate pre-commit in this repository, by running the following in the repository path:
-
-```
-pre-commit install
-```
-
-Now, every time you commit, this utility will check your changed files for formatting issues. If it reports any problems, it will also fix those files. So all you have to do is add and commit again.
-
-Consequently, if you need to trigger pre-commit to check specific files, just edit those files by adding some whitespace, and make a commit.
-
-If at any point you want to run pre-commit over all the changes in your branch (e.g. to reformat things), try
-
-```
-pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
-```
-
-If you fail to do this, automatic checks will fail and **you will not be allowed to merge your changes**.
+If you intend to check out and edit any text files, such as code, requirements or other documentation, you should install pre-commit and activate it for this repository. Othwerwise, your changes may not pass automatic checks for merging. For details, please see the [Pre-commit hooks](https://github.com/RespiraWorks/Ventilator/wiki/Precommit-hooks) wiki page.
 
 # Code Review
 
@@ -169,13 +99,13 @@ For more on how PR's work in github, read [this](https://docs.github.com/en/gith
 # Continuous integration
 
 We run continuous integration services for this repository. This includes:
-* proken link checks for all markdown pages
+* broken link checks for all markdown pages
 * builds and unit tests of controller and GUI code
 * publishing of test coverage reports at [codecov.io](https://codecov.io/gh/RespiraWorks/Ventilator).
 * Integration tests with hardware -- **coming soon**
 
 Currently, CI jobs are run in [circle.ci](https://app.circleci.com/pipelines/github/RespiraWorks/Ventilator).
-Please make sure you can log in and view the test logs. You can authenticate in CircleCi using your github credentials.
+Please make sure you can log in and view the test logs. You can authenticate in CircleCi using your GitHub credentials.
 
 When any checks fail for your PR's, there will be direct links to the failing CI jobs from the PR panel.
 
@@ -191,11 +121,11 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 2. implement one thing
 3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history). See [Git basics](Git-Basics) about rebasing.
 4. make pull request
-5. once your code is approved, merge (using the Github Merge button with creation of a merge commit). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
+5. once your code is approved, merge (using the GitHub Merge button with creation of a merge commit). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
 
 ...rinse and repeat.
 
-We have Github events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
+We have GitHub events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
 
 # Using GitHub Issues
 
