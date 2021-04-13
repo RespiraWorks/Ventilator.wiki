@@ -81,18 +81,15 @@ request (henceforth: **PR**) must be reviewed by at least one other person. When
 posted automatically to `#repo-notifications` channel. To find a reviewer, either see who authored or reviewed recent
 changes to this file, or ask around on Slack.
 
-If a reviewer makes a comment or request for changes, do not close this comment yourself. It is for your reviewer to
-decide that they are satisfied with your changes and/or explanation of that particular issue.
+If you are a reviewer and you notice a nitpicky fix, such as a typo, you can suggest an edit rather than spending time describing the problem to the author verbatim. This will save time.
 
-You can merge only if all CI checks have passed, and after all reviewers have either approved the full contents of
-the PR or indicated that you don't need to wait for their approval.
+If a reviewer makes a comment or request for changes, do not close this comment yourself. It is for your reviewer to decide that they are satisfied with your changes and/or explanation of that particular issue.
 
-After "approval with comments", it's fine to address the comments and merge the PR if the changes are trivial.
-Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for
-another review round.
+You can merge only if all CI checks have passed, and after all reviewers have either approved the full contents of the PR or indicated that you don't need to wait for their approval.
 
-While documentation is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we
-require peer review for all changes, not just for code.
+After "approval with comments", it's fine to address the comments and merge the PR if the changes are trivial. Beware: some changes are less trivial than they seem, we've had bugs introduced post-approval. When in doubt, ask for another review round.
+
+While documentation is not as fragile as software, it is also harder to error-check in automated ways. Therefore, we require peer review for all changes, not just for code.
 
 For more on how PR's work in github, read [this](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
