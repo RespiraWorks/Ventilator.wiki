@@ -49,8 +49,6 @@ To securely submit changes to the GitHub server, you need to configure `ssh` aut
 
 GitHub provides adequate [instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) on how to do this. Make sure you follow the entire manual including "Testing your ssh connection" to make sure your setup was successful.
 
-## ssh credentials fatigue in Windows
+### ssh credentials fatigue in Windows
 
-If you are authenticating using ssh in Windows, you may find that git bash asks for your password multiple times on every occasion you pick your nose. This is understandably annoying. If your ssh credentials do not unlock nuclear launch codes and/or you are otherwise not overly paranoid, you can make it so that you only authenticate once every time you open the git bash terminal. The solution is a script you can add to your `.bashrc` file, provided about two posts down in this forum thread:
-
-https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows
+If you are authenticating using ssh in Windows, you may find that git bash asks for your password multiple times on every occasion you pick your nose. This is understandably annoying. If your ssh credentials do not unlock nuclear launch codes and/or you are otherwise not overly paranoid, you can make it so that you only authenticate once every time you open the git bash terminal. The solution is a script you can add to your `.bashrc` file, provided about two posts down in this [forum thread](https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows).
