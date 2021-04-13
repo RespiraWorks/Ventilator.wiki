@@ -16,7 +16,11 @@ Please:
 * include your github username so we can add you to our organization
 * tell us something about your background and area of interest so we can ping the right people to get you up to speed
 
-You should also review our general [onboarding guide](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753).
+Furthermore:
+* subscribe to our [google calendar](https://calendar.google.com/calendar/b/6?cid=cGFuZGVtaWN2ZW50aWxhdG9yLmNvbV80c201MWM5MmYzajYwY3I1ZThiMXQ0OWthNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see regular meeting times
+* bookmark our [google drive](http://bit.ly/39U2toy) - files can be viewed by all with a link, but edited only by members of organization
+
+For more details you can review our general [onboarding guide](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753).
 
 Once you receive an invitation to our Google Suite, please accept it so you have write access to our google drive folders.
 
@@ -24,12 +28,12 @@ Once you receive an invitation to our Google Suite, please accept it so you have
 
 * Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss
   any objections at a later meeting. Git keeps a history of everything, so it is literally impossible to make an irreversible mistake.
-* If you think we are doing something wrong, say it! We are trying to get a lot done and fast, so we should be aware of our mistakes ASAP.
+* If you think we are doing something wrong, don't be afraid to say it!
 * If you think you are sitting around with nothing to do and your talent is going to waste, say something.
   Or just take charge.
 * Try to have fun!
 
-# Purpose of wiki
+# Purpose of this wiki
 
 The purpose of this wiki is to define the best practices for collaborating on the repository.
 
