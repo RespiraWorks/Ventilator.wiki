@@ -42,7 +42,7 @@ that.  Think of your remote branch as a write only backup of your work.  You don
 want to push your new rebased version onto it.  That's why you want to `git push -f`.  You need to force the push
 (hence the -f) because you're overwriting the previous remote version.
 
-## more conflict resolution
+## More conflict resolution
 
 Sometimes you may not be able to manually resolve conflicts. This is particularly true when dealing with binary files where a more granular comparison of content is not possible like it is for code and text-based files. In this case you may just need to pick one version of the file over the other.
 
