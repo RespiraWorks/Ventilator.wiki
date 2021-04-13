@@ -66,6 +66,12 @@ Use the command
 
 This will open up a text editor that will allow you to select what you want to do with each commit in your branch history. The configuration file provides adequate documentation explaining what the options mean. You may also reorder the commits if needed. This has proved to be useful when resolving some exotic problems. It is good to compare your history with that on the server if order of commit is in doubt.
 
+## Squashing when merging
+
+Our repository on GitHub is configured to automatically squash your commits when an approved PR is merged. This is a type of rebasing. All commits in your branch will be flattened into one, thus making the change history cleaner. The only work that is required on your part is to review the aggregate commit message and possibly clean it up to remove redundancies or uninformative text.
+
+You can read more about what squash rebasing entails [here](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
+
 ## Further reading
 
 If you want to better understand rebasing, it is worth reading some of the following guides:
