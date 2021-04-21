@@ -66,9 +66,9 @@ If you do not have experience in open source software projects, you may not be f
 Git is a system for versioning code and documentation, and is particularly powerful for collaborating on complex 
 technical projects in distributed teams.
 
-Please set up `git` on your local machine before proceeding. Follow [these instructions](Git:-setup) and then come back to this guide. If you are on linux or Mac, you **must** install `git-lfs` for the repository to clone correctly ([additional notes](Git:-large-file-system-(LFS)).
+Please set up `git` on your local machine before proceeding. Follow [these instructions](Git:-setup) and then come back to this guide. If you are on linux or Mac, you **must** install `git-lfs` for the repository to clone correctly ([additional notes](Git:-large-file-system-(LFS))).
 
-If you are new to git, you might find this [Cheat sheet](Git:--cheat-sheet) useful.
+If you are new to git, you might find this [Cheat sheet](Git:-cheat-sheet) useful.
 
 Markdown is a simple HTML-like language for drafting documentation, such as this page. If this is new to you, see the [Markdown basics](Markdown-basics) page.
 
