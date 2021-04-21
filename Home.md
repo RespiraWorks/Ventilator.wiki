@@ -66,13 +66,23 @@ If you do not have experience in open source software projects, you may not be f
 Git is a system for versioning code and documentation, and is particularly powerful for collaborating on complex 
 technical projects in distributed teams.
 
-Markdown is a simple HTML-like language for drafting documentation, such as this page.
+Please set up `git` on your local machine before proceeding. Follow [these instructions](Git:-setup) and then come back to this guide. If you are on linux or Mac, you **must** install `git-lfs` for the repository to clone correctly ([additional notes](Git:-large-file-system-(LFS)).
 
-If any of this is new to you, please start with our [git basics guide](Git-Basics).
+If you are new to git, you might find this [Cheat sheet](Git:--cheat-sheet) useful.
 
-Before you clone the repository to your local machine, you **must** install `git-lfs`. If you are adding any binary (non-text) files to the repository you **must** use LFS. For details see the [Git: LFS](https://github.com/RespiraWorks/Ventilator/wiki/Git:-large-file-system-(LFS)) wiki page.
+Markdown is a simple HTML-like language for drafting documentation, such as this page. If this is new to you, see the [Markdown basics](Markdown-basics) page.
 
-If you intend to check out and edit any text files, such as code, requirements or other documentation, you should install pre-commit and activate it for this repository. Othwerwise, your changes may not pass automatic checks for merging. For details, please see the [Pre-commit hooks](https://github.com/RespiraWorks/Ventilator/wiki/Precommit-hooks) wiki page.
+If you intend to check out and edit any text files, such as code, requirements or other documentation, you should install pre-commit and activate it for this repository. Othwerwise, your changes may not pass automatic checks for merging. For details, please see the [Pre-commit hooks](Precommit-hooks) page.
+
+## Binary files must use LFS
+
+LFS is the "Large File System" for Git. 
+
+If you are adding any binary (non-text) files to the repository you **must** use LFS. File types that are by default added to LFS are listed in `.gitattributes`. Check that all your binary files are covered by this. If you are introducing a new file type that is not already covered, you should first add this filter by running something like:
+
+```
+git lfs track "*.psd"
+```
 
 # Code Review
 
