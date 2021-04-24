@@ -20,6 +20,7 @@ In order to work with the repository, you will need to install the `git` tool on
 Upon installing these, you should have access to the `git` command in your command line terminal. In case of Windows, this will be via the included `git bash` terminal utility. 
 
 Tips:
+* (Windows only) you can access `git bash` from within any directory by right clicking in the file browser
 * use `TAB` to autocomplete a command, at least up to any point of ambiguity
 * use `up arrow` key to bring up previously used commands
 * you can copy-paste commands into the terminal from the various wikis and guides you may read, but be careful to not include to not include the end-of-line carriage return which might cause it to run the command before you get a chance to modify it as per your needs
