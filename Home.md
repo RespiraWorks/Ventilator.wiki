@@ -124,7 +124,7 @@ We follow trunk workflow. You cannot commit to master. Focus on one feature and 
 
 We have GitHub events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
 
-# Branch naming
+## Branch naming
 
 It is advisable that you name your branch after the issue that it addresses, for example, it could be named:
 
@@ -134,7 +134,7 @@ This helps other team members understand the context for what you are working on
 
 You may also start working on things that are not defined in tickets, in which case keep your branch short but descriptive. However, carefully consider if it is not best to first define your problem in a ticket and document how it relates to existing issues, requirements or risks. It may be good to inform other team members of the implications of the problem you have spontaneously discovered.
 
-# Peer review
+## Design review
 
 We are creating a life-critical medical device. Rigorous design and code review is essential for quality assurance. The mechanism for ensuring this is a "git pull request". This terminology is somewhat confusing. It may more appropriately be called a "merge request", because you are asking your colleagues to review your contributions to be merged into the "main" branch of the repository. The term is, however, ubiquitous in the world of git and features prominently in the GitHub web interface, so we will continue calling it a "pull request".
 
@@ -154,7 +154,7 @@ While documentation is not as fragile as software, it is also harder to error-ch
 
 For more on how PR's work in github, read [this](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
-# Continuous integration
+## Continuous integration
 
 Continuous integration refers to automated error checks that are performed on all contributions to the repository.
 
