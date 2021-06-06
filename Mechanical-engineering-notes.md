@@ -48,7 +48,7 @@ Assign correct material properties in the Quick Access Toolbar to allow for rend
 
 Use short and easily understandable names for nuts, washers, screws etc.. Do not include too many technical specifications in the filename or assembly model tree like `PHILLIPS BUTTON HEAD SCREW_M2 x 0.4 x 12mm LONG_AISI 18-8 SS v4.ipt`.
 
-For the file name, use just enough information to differentiate the part from similar ones that would be found in this project, not in the entire universe. For example, since all our screws are likely hex-drive, a simple name like `m2_12mm_button.ipt` would suffice. Please also note the file naming guidelines outlined in the [general documentation guidelines](Documentation-style-guide.md). Supply any further technical information about the part in the `iProperties` metadata of the part file.
+For the file name, use just enough information to differentiate the part from similar ones that would be found in this project, not in the entire universe. For example, since all our screws are likely hex-drive, a simple name like `m2_12mm_button.ipt` would suffice. Please also note the file naming guidelines outlined in the [general documentation guidelines](Documentation-style-guide). Supply any further technical information about the part in the `iProperties` metadata of the part file.
 
 Once you add this part to the assembly tree, you should rename it according to its function, for example `acrylic panel mounting screws`. Use assembly patterns and group logically related parts into folders whenever possible.
 
@@ -79,7 +79,7 @@ Try to keep to these principles:
   * Have an appended `_rendering.jpg` for renderings
   * Have an appended `_printed.jpg` for photo of manufactured item
 * Prefer `jpg` over `png`. Smaller files.
-* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide.md).
+* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
 * If you ever modify the CAD model, make sure to update all the "exports".
 * Keep a `README.md` file in this directory (more on this below), which you should update with:
   * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
@@ -107,10 +107,10 @@ Please become familiar with existing pages to pick up examples of what it should
 
 Some of the above may not yet be done for all components. Please help us fill this information out.
 
-# Where is the meat?
+## Where is the meat?
 
 All mechanical design content should be visible [here](https://github.com/RespiraWorks/Ventilator/tree/master/manufacturing), which should also easily lead you to some documentation on the design principles. If you have already cloned the repository to your PC, all the relevant files should also be accessible locally.
 
-# What should I do next?
+## What should I do next?
 
 Go back to the [main wiki](Home) and make sure you are familiar with our workflow and collaboration practices.
