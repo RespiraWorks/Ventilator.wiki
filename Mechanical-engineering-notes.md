@@ -1,7 +1,92 @@
+This is the landing page for all notes on how we do our mechanical engineering. This is mostly about best practices, but will also contain links to how-to guides and other resources.
+
+## Software configuration
+
+We do all of our 3d modelling and drawings in Autodesk Inventor. If you intend to produce or review any of this content, you should install Inventor and configure it according to our standards.
+
+Please go to the [RespiraWorks inventor-config repository](https://github.com/RespiraWorks/inventor-config) and follow the steps described therein.
+
+Please also read the wiki that accompanies that repository for additional advice on configuring and using Inventor: [Inventor how-to wiki](https://github.com/RespiraWorks/inventor-config/wiki). 
+
+When you are done you should come back and read the rest of this page.
+
+## Standards and formats
+We work in metric. All our parts, custom components, drawings etc. must be created in/updated to metric units. If you followed the [software configuration](#software-configuration) steps above, you should already have metric set as default for all new parts you create.
+
+If you find non-compliant files, please do your best to update them.
+
+## Drawing templates
+
+All drawings should be made on one of the ISO standard sizes. If you followed the [software configuration](#software-configuration) steps above, all appropriate templates should be available to you.
+
+You will need to edit the title block when you are creating your drawings to reflect your name, the part title and other such details.
+*  Select your current document in the model tree on the left-hand pane (the highest item in the tree) and right click.
+* Select `iProperties` from the contextual menu
+* You will find the different elements under the different tabs - `Summary`, `Project` etc.
+* You can even navigate to the folder above and open the template that you want to edit. Make changes in that file (e.g. your name), to see these reflected across all your drawings.
+
+### Information in Title Block and Revision History
+Some other points to be noted for drawings:
+1. The 'Revision History' table reflects the latest changes and edits to the document. Keep this updated so that the individuals working on that file next can get a quick idea about the latest updates and the state of the document. Revision histories are order alphabetically - with '0' being the creation and '1', '2'... being the subsequent edits.
+2. In the Title block, the 'TITLE' only reflects the name of the part and must not be confused with the 'DWG. NO.' which automatically references the name of the file.
+3. Label your 'Base View' at the minimum.
+4. Include assembled and exploded views in your assembly drawings along with a parts list.
+
+## 3D modeling standards
+We parameterize all our models as a good design practice. While direct modeling may be quick and easy, parametric modeling will allow multiple users working on the same files to easily keep track of changes. This is also in keeping with our philosophy of being open-source. We want anybody to be able to not only freely access our models but also easily understand them and modify them to meet their local needs or manufacturing constraints. 
+
+### Variable naming
+Name variables such that they are easy to understand for a person looking at the model for the first time. A good idea is to name them *partname_featurename*. Since variable names cannot have spaces, use underscore.
+
+### Holes, fillets and other features
+Wherever possible, use the 'Hole' tool under the '3D Model' tab to create your hole cutouts. It will *greatly* simplify the documentation process when creating the 2D drawings by giving you a quick way of creating a 'Hole Table' which gives locations, sizes, depth (and more!) of all holes in the part. This only works with holes created by the 'Hole' tool. The same goes for other features like fillets, chamfers etc.
+
+### Materials and appearances
+Assign correct material properties in the Quick Access Toolbar to allow for renderings to be displayed faithfully. If you followed the [software configuration](#software-configuration) steps above, you may also have custom appearances available to you which conform to the RespiraWorks branding color schemes.
+
+### Assembly part naming
+
+Use short and easily understandable names for nuts, washers, screws etc.. Do not include too many technical specifications in the filename or assembly model tree like `PHILLIPS BUTTON HEAD SCREW_M2 x 0.4 x 12mm LONG_AISI 18-8 SS v4.ipt`.
+
+For the file name, use just enough information to differentiate the part from similar ones that would be found in this project, not in the entire universe. For example, since all our screws are likely hex-drive, a simple name like `m2_12mm_button.ipt` would suffice. Please also note the file naming guidelines outlined in the [general documentation guidelines](Documentation-style-guide.md). Supply any further technical information about the part in the iProperties metadata of the part file.
+
+Once you add this part to the assembly tree, you should rename it according to its function, for example `acrylic panel mounting screws`. Use assembly patterns and group logically related parts into folders whenever possible.
+
+Also be sure to update READMEs whenever you add/change parts.
+
+### Importing parts
+
+Whenever you import a CAD model from a 3rd party, try to follow these steps:
+* rename the file to follow our naming conventions before you import it into Inventor. This will make less work for you to correct ALL_CAPS and other junk after the fact
+* once the part is imported, clean up the names in the model tree to use regular spaces and understandable language, provide descriptive names for bodies and surfaces if any
+* delete the embedded import metadate html from the model tree
+* configure the part material to something realistic if possible
+* configure part appearance to something aesthetically realistic and pleasing
+* in the iProperties, go through all the tabs and make sure:
+  * your name is not in there if you are not the author
+  * part name is descriptive
+  * URL points to supplier page for part, or else - to page where model originated
+  * price is there, if appropriate
+  * no other junk and custom data is included
+
+## Custom parts and file exports
+
+If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to put this part in its own directory. In case of tightly related components that form a self-contained sub-assembly, it might make sense to keep 2 or 3 parts together in the same folder.
+
+* Keep custom-manufactured parts in separate folders
+* Keep the file **names** the same, have them differ only by **extension** (type), for example `oxygen_manifold.ipt` and `oxygen_manifold.iam` for part and its immediate sub-assembly, except:
+  * Have an appended `_rendering.jpg` for renderings
+  * Have an appended `_printed.jpg` for photo of manufactured item
+* Prefer `jpg` over `png`. Smaller files.
+* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide.md).
+* If you ever modify the CAD model, make sure to update all the "exports".
+* Keep a `README.md` file in this directory (more on this below), which you should update with:
+  * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
+  * Explanation of any nuances in constraint/parameter manipulation for customizing the part
+
 ## What should a (sub-)assembly page contain?
 
-Whenever you update a part or sub-assembly, you should also update the most proximate documentation. The original CAD file and all exported views, drawings and step files should be updated and linked from the nearest `README.md`. All content should be discoverable via links and not only by
-crawling the repository directories.
+Whenever you update a part or sub-assembly, you should also update the most proximate documentation. The original CAD file and all exported views, drawings and step files should be updated and linked from the nearest `README.md`. All content should be discoverable via links and not only by crawling the repository directories.
 
 A sub-assembly page should contain the following:
 * the reasoning for the design - the fundamental reasons and motivations for why a design is the way it is
@@ -12,26 +97,11 @@ A sub-assembly page should contain the following:
 * fabrication process and common problems to watch out for
 * any 3d printing advice, such as required tapping/chasing of threads
 * tentative plans or implications for fabrication at scale
-* link to characterization tests and data
-* link to software that interfaces with component
-* link to any validation tests that are available to evaluate individual assemblies
+* links to characterization tests and data
+* links to software that interfaces with component
+* links to any validation tests that are available to evaluate individual assemblies
 * notes on problems and/or planned improvements, links to tickets
 
 Please become familiar with existing pages to pick up examples of what it should contain and how it should look.
 
-Some of the above may not be done for each component. Please help us fill this information out.
-
-## Custom parts and file exports
-
-If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of final product. If a custom part has any of these "outputs" it is probably a good idea to put this part in its own directory. In case of tightly related components that form a self-contained sub-assembly, it might make sense to keep 2 or 3 parts together in the same folder.
-
-* Keep custom-manufactured parts in separate folders
-* Keep the file **names** the same, have them differ only by **extension** (type), except:
-  * Have an appended `_rendering.jpg` for renderings
-  * Have an appended `_printed.jpg` for photo of manufactured item
-* Prefer `jpg` over `png`. Smaller files.
-* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
-* If you ever modify the CAD model, make sure to update all the "exports".
-* Keep a `README.md` file in this directory (following the advice [above](#what-should-a-sub-assembly-page-contain), where you should update with:
-  * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
-  * Any nuances in constraint/parameter manipulation for customizing the part
+Some of the above may not yet be done for all components. Please help us fill this information out.
