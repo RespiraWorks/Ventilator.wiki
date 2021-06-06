@@ -48,7 +48,7 @@ Assign correct material properties in the Quick Access Toolbar to allow for rend
 
 Use short and easily understandable names for nuts, washers, screws etc.. Do not include too many technical specifications in the filename or assembly model tree like `PHILLIPS BUTTON HEAD SCREW_M2 x 0.4 x 12mm LONG_AISI 18-8 SS v4.ipt`.
 
-For the file name, use just enough information to differentiate the part from similar ones that would be found in this project, not in the entire universe. For example, since all our screws are likely hex-drive, a simple name like `m2_12mm_button.ipt` would suffice. Please also note the file naming guidelines outlined in the [general documentation guidelines](Documentation-style-guide.md). Supply any further technical information about the part in the iProperties metadata of the part file.
+For the file name, use just enough information to differentiate the part from similar ones that would be found in this project, not in the entire universe. For example, since all our screws are likely hex-drive, a simple name like `m2_12mm_button.ipt` would suffice. Please also note the file naming guidelines outlined in the [general documentation guidelines](Documentation-style-guide.md). Supply any further technical information about the part in the `iProperties` metadata of the part file.
 
 Once you add this part to the assembly tree, you should rename it according to its function, for example `acrylic panel mounting screws`. Use assembly patterns and group logically related parts into folders whenever possible.
 
@@ -57,12 +57,12 @@ Also be sure to update READMEs whenever you add/change parts.
 ### Importing parts
 
 Whenever you import a CAD model from a 3rd party, try to follow these steps:
-* rename the file to follow our naming conventions before you import it into Inventor. This will make less work for you to correct ALL_CAPS and other junk after the fact
-* once the part is imported, clean up the names in the model tree to use regular spaces and understandable language, provide descriptive names for bodies and surfaces if any
-* delete the embedded import metadate html from the model tree
+* rename the original downloaded file to follow our naming conventions before you import it into Inventor. This will make less work for you to correct ALL_CAPS and other junk after the fact
+* once the part is imported, clean up the names in the model tree to use regular spaces and more verbose human-friendly language, provide descriptive names for bodies and surfaces if any
+* delete the embedded import metadata `html` from the model tree
 * configure the part material to something realistic if possible
 * configure part appearance to something aesthetically realistic and pleasing
-* in the iProperties, go through all the tabs and make sure:
+* in the `iProperties`, go through all the tabs and make sure:
   * your name is not in there if you are not the author
   * part name is descriptive
   * URL points to supplier page for part, or else - to page where model originated
@@ -71,8 +71,9 @@ Whenever you import a CAD model from a 3rd party, try to follow these steps:
 
 ## Custom parts and file exports
 
-If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to put this part in its own directory. In case of tightly related components that form a self-contained sub-assembly, it might make sense to keep 2 or 3 parts together in the same folder.
+If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to give this part its own directory. In case of tightly related components that form a self-contained sub-assembly, it might make sense to keep 2 or 3 parts together in the same folder.
 
+Try to keep to these principles:
 * Keep custom-manufactured parts in separate folders
 * Keep the file **names** the same, have them differ only by **extension** (type), for example `oxygen_manifold.ipt` and `oxygen_manifold.iam` for part and its immediate sub-assembly, except:
   * Have an appended `_rendering.jpg` for renderings
@@ -105,3 +106,11 @@ A sub-assembly page should contain the following:
 Please become familiar with existing pages to pick up examples of what it should contain and how it should look.
 
 Some of the above may not yet be done for all components. Please help us fill this information out.
+
+# Where is the meat?
+
+All mechanical design content should be visible [here](https://github.com/RespiraWorks/Ventilator/tree/master/manufacturing), which should also easily lead you to some documentation on the design principles. If you have already cloned the repository to your PC, all the relevant files should also be accessible locally.
+
+# What should I do next?
+
+Go back to the [main wiki](Home) and make sure you are familiar with our workflow and collaboration practices.

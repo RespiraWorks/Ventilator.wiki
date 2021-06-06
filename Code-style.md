@@ -20,3 +20,11 @@ Make sure you install our [pre-commit hooks](https://github.com/RespiraWorks/Ven
 ### How to set up VS Code to the formatting rules
  * take this plugin https://marketplace.visualstudio.com/items?itemName=xaver.clang-format
  * point it to the clang-format binary at `~/.cache/pre-commit-jlebar`
+
+# Where is the code?
+
+Should be [here](https://github.com/RespiraWorks/Ventilator/tree/master/software), which should also easily lead you to some documentation on the design and architecture.
+
+# What should I do next?
+
+Go back to the [main wiki](Home) and make sure you are familiar with our workflow and collaboration practices.

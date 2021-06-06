@@ -35,9 +35,9 @@ Once you receive an invitation to our Google Suite, please accept it and reconfi
 
 # Purpose of this wiki
 
-The purpose of this wiki is to define the best practices for collaborating on the repository.
+The purpose of this wiki is to define the best practices for collaborating on the project.
 
-The wiki should not contain technical content, such as requirements, design or engineering decisions. We want to explicitly track those full version control.
+The wiki should not contain technical content, such as requirements, design or engineering decisions. We want to explicitly track those with full version control.
 
 Otherwise, please feel free to add any helpful information to this guide. Changes to the wiki pages do not require peer review.
 
@@ -47,7 +47,7 @@ In case you are new to git and GitHub - `git` is a version control system mainly
 
 We are using git to track the entirety of our ventilator design - requirements, mechanical, electrical design, software, testing protocols. The totality of this information constitutes a "repository", a project that is hosted here by `GitHub`. GitHub also provides this wiki and an issue tracking system.
 
-We want to enabled anyone on the planet to build the ventilator based on the information provided in this repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
+We want to enable anyone on the planet to build the ventilator based on the information provided in this repository. Until the design is "complete", the repository must represent whatever is the latest state of our prototype design.
 
 Somewhat uniquely among git projects, we track a lot of non-software content, including a lot of "readme's" and other documents that might seem to be better candidates for the wiki. However, tracking this documentation in the repository is better because it ensures:
 * strict version control
@@ -62,11 +62,23 @@ The goal is maximum visibility and discoverability by all possible collaborators
 **outside our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
 place to link from, link from all potentially related pages. Cross-link as much as needed.
 
+# Domain-specific info
+
+While you should read the rest of this guide and learn how we collaborate, you may be itching to jump into reviewing content that is most pertinent to your area of expertise.
+
+Without further ado:
+
+| **Software** | **Mechanical** | **Electronics** |
+|--------------|----------------|-----------------|
+|[Code style](Code-style) | [Mechanical engineering notes](Mechanical-engineering-notes) | [Using KiCAD](Using-KiCAD) |
+
+Now that you are no longer starving, you should continue with the rest of this guide...
+
 # Git
 
 If you are contributing to the project in a technical capacity - whether software, mechanical, electrical or even requirements and regulatory documentation - you will likely need to use git. An exception might be project management, where you might get by just working with tickets via the web-interface.
 
-Please set up the `git` software and make a local copy of the repository on your computer before proceeding. Follow instructions on the [git setup](git-setup) page and then come back to this guide. If you are new to git, you might find the [git cheat sheet](git-cheat-sheet) useful.
+Please set up the `git` software tool and make a local copy of the repository on your computer before proceeding. Follow instructions on the [git setup](git-setup) page and then come back to this guide. If you are new to git, you might find the [git cheat sheet](git-cheat-sheet) useful.
 
 ## Will you work with text files?
 
@@ -113,16 +125,18 @@ Please assign yourself to an issue when you begin actual work on it. If you do n
 
 # Workflow
 
-We follow trunk workflow. You cannot commit to master. Focus on one feature and keep your branch short.
+Git is a strict versioning system that allows us to institute a specific procedure for how we adopt proposed changes to our product design or functionality.
+
+We follow what is known as "trunk" workflow. You cannot commit to the master (main) branch. Focus on one feature and keep your branch short.
 1. branch out from master
 2. implement one thing
-3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history). See [Git basics](Git-Basics) about rebasing.
+3. if needed, periodically sync your branch with master using **rebase** onto master (**do not merge** - this produces very tangled Git history). See [git rebasing](git-rebasing-a-branch) for more information.
 4. make a pull request (request for peer review)
 5. once your contribution is approved, merge (using the GitHub Merge button with creation of a merge commit). Ideally, rebase one last time before merging to produce a [bow-shaped branch](https://pdh11.blogspot.com/2013/06/bow-shaped-branches-git-workflow.html).
 
 ...rinse and repeat.
 
-We have GitHub events (PRs open/close, issues) connected to `#repo-notifications` on Slack.
+We have GitHub events (PRs open/close, issues) connected to `#repo-notifications` on Slack. Subscribe to this channel to stay aware of new issues, new pull requests and recently merged changes.  
 
 ## Branch naming
 
