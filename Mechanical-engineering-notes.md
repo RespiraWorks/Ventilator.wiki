@@ -81,6 +81,7 @@ Try to keep to these principles:
 * Prefer `jpg` over `png`. Smaller files.
 * Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
 * If you ever modify the CAD model, make sure to update all the "exports".
+* when exporting to `stl` for 3d printing, make sure resolution is set to `high` and units are `millimeters`
 * Keep a `README.md` file in this directory (more on this below), which you should update with:
   * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
   * Explanation of any nuances in constraint/parameter manipulation for customizing the part
