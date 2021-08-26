@@ -67,3 +67,16 @@ pre-commit run --from-ref $(git merge-base origin/master HEAD) --to-ref HEAD
 ```
 
 If you fail to do this, automatic checks will fail and **you will not be allowed to merge your changes**.
+
+## Updating clang-format configuration
+
+There should be a `.clang-format` file in the `software` directory. Alternative configurations can be set up in sub-directories to override it for those parts of the code. Take note that if you need to generate a new `.clang-format` file, this must be done with the same version of `clang-format` as used by `pre-commit`, not the one that may be installed natively on your system. If versions don't match, the checks may "fail" silently -- i.e. mistakenly think checks have passed.
+
+The way to track down the correct executable is to follow the code here:
+https://github.com/jlebar/pre-commit-hooks/blob/master/clang_format.py
+And find the commit sha for your operating system and see the download path string that gets generated further in this same source file.
+Then you can run something like:
+```
+/home/john/.cache/pre-commit-jlebar/clang-format-1baf0089e895c989a311b6a38ed94d0e8be4c0a7 --style=Google --dump-config > .clang-format
+```
+to generate the new config file.
