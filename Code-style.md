@@ -10,7 +10,12 @@ For C++, we generally follow the [Google C++ Style Guide](https://google.github.
 
 ## Naming Conventions
 
-Per above, we intend to follow the Google style guide: classes `LikeThis`, functions and methods `LikeThis()` (trivial methods `like_this()`), local variables `like_this`, and class member variables `like_this_`. As of writing, this is not enforced, but we intend to enforce it.
+Per above, we intend to follow the Google style guide. There may be slight deviations from the guide based on how our static checkers can be configured:
+* classes, enums, constants and namespaces `LikeThis`
+* functions and methods `like_this()`
+* function parameters, local variables and public member variables `like_this`
+* private and protected member variables `like_this_`
+As of writing, this is not enforced, though `clang-tidy` static checks will provide warnings.
 
 ## Formatting
 We autoformat both C++ and Python code: c++ using `clang-format`, Python using `black`.
