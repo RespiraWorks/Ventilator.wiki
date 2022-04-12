@@ -71,10 +71,10 @@ Whenever you import a CAD model from a 3rd party, try to follow these steps:
 
 ## Custom parts and file exports
 
-If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to give this part its own directory. In case of tightly related components that form a self-contained sub-assembly, it might make sense to keep 2 or 3 parts together in the same folder.
+If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to make them available to the public. This is particularly important because we cannot expect everyone to have access to a licensed copy of Inventor.
 
 Try to keep to these principles:
-* Keep custom-manufactured parts in separate folders
+* Put renderings and screenshots (even of drawings) into an `images` sub-folder next to the CAD files
 * Keep the file **names** the same, have them differ only by **extension** (type), for example `oxygen_manifold.ipt` and `oxygen_manifold.iam` for part and its immediate sub-assembly, except:
   * Have an appended `_rendering.jpg` for renderings
   * Have an appended `_printed.jpg` for photo of manufactured item
@@ -82,9 +82,36 @@ Try to keep to these principles:
 * Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
 * If you ever modify the CAD model, make sure to update all the "exports".
 * when exporting to `stl` for 3d printing, make sure resolution is set to `high` and units are `millimeters`
-* Keep a `README.md` file in this directory (more on this below), which you should update with:
+* Update the `README.md` file that is most proximate to the CAD models:
   * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
-  * Explanation of any nuances in constraint/parameter manipulation for customizing the part
+  * Explanation of any nuances in constraint/parameter manipulation for customizing the part 
+* All manufacturing exports (DXF, STL, STEP, drawing PDFs) should go into one of the `Output files` folders associated with the current version being worked on under the [Manufacturing folder](https://drive.google.com/drive/folders/1S_ymDEBAADw97bBJMZ8BxwIhojGhRJvo?usp=sharing) on our Google Drive.
+
+### Boilerplate links to outputs
+
+We are currently working on v0.4. If you need to link to the manufacturing outputs, you can just copy-paste some of these lines into your `README.md` where appropriate:
+
+Recently exported files for manufacturing can be found on our Google Drive at
+[Manufacturing/Output files v0.4](https://tinyurl.com/y4t5tz9f).
+
+Recently exported files for sheet metal components can be found on our Google Drive at
+[Manufacturing/Output files v0.4/Sheet metal](https://tinyurl.com/2p89pjja).
+
+Recently exported files for PCB manufacture can be found on our Google Drive at
+[Manufacturing/Output files v0.4/PCB](https://tinyurl.com/2p8af3fm).
+
+Recently exported files for making gaskets can be found on our Google Drive at
+[Manufacturing/Output files v0.4/Gaskets](https://tinyurl.com/yc8cx38z).
+
+Recently exported files for cutting acrylic can be found on our Google Drive at
+[Manufacturing/Output files v0.4/Acrylic](https://tinyurl.com/4czevhxs).
+
+Recently exported files for 3d printing can be found on our Google Drive at
+[Manufacturing/Output files v0.4/3d printing](https://tinyurl.com/2kuwps9h).
+
+Recently exported drawings for sub-assemblies can be found on our Google Drive at
+[Manufacturing/Output files v0.4/Subassemblies](https://tinyurl.com/4d3s7zmw).
+
 
 ## What should a (sub-)assembly page contain?
 
@@ -93,7 +120,8 @@ Whenever you update a part or sub-assembly, you should also update the most prox
 A sub-assembly page should contain the following:
 * the reasoning for the design - the fundamental reasons and motivations for why a design is the way it is
 * summary of design history, of significant changes
-* files or links to original CAD, derived step files and possibly 3d-printer files with scaffolding
+* files or links to original CAD
+* links to derived step files and possibly 3d-printer files with scaffolding
 * a bill of materials needed to produce the component, with links, prices and descriptions
 * a list of specialized tools that may be needed in the production process
 * fabrication process and common problems to watch out for
