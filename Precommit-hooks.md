@@ -73,7 +73,7 @@ If you fail to do this, automatic checks will fail and **you will not be allowed
 There should be a `.clang-format` file in the `software` directory. Alternative configurations can be set up in sub-directories to override it for those parts of the code. Take note that if you need to generate a new `.clang-format` file, this must be done with the same version of `clang-format` as used by `pre-commit`, not the one that may be installed natively on your system. If versions don't match, the checks may "fail" silently -- i.e. mistakenly think checks have passed.
 
 The way to track down the correct executable is to follow the code here:
-https://github.com/jlebar/pre-commit-hooks/blob/master/clang_format.py
+https://github.com/RespiraWorks/pre-commit-hooks/blob/master/clang_format.py
 And find the commit sha for your operating system and see the download path string that gets generated further in this same source file.
 Then you can run something like:
 ```
