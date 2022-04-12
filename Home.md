@@ -56,7 +56,7 @@ Somewhat uniquely among git projects, we track a lot of non-software content, in
 
 If there is anything potentially helpful to building or testing a prototype or any of its components, please add this information to the repository (how to do this is explained below).
 
-If you discover a potential problem in the design, or you think a feature is missing, you should create an `issue` that will allow us to formally discuss and decide on how to handle it. This is also helpfully managed by GitHub (also explained below).
+If you discover a potential problem in the design, or you think a feature is missing, you should create an [issue](https://github.com/RespiraWorks/Ventilator/issues) that will allow us to formally discuss and decide on how to handle it. This is also helpfully managed by GitHub (also explained below).
 
 The goal is maximum visibility and discoverability by all possible collaborators, including ones from
 **outside our team**. If you add any content, link it from somewhere obvious. If there is not one obvious
