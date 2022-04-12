@@ -11,7 +11,7 @@ You should check that both `python` and `pip` run in `git bash`. If not, make su
 1. _How to check if pip is installed?_\
    Type in the following command at the command prompt:\
    `pip help`\
-   If `pip responds, then `pip` is installed. Otherwise, there will be an error saying the program could not be found.\
+   If `pip help` responds, then `pip` is installed. Otherwise, there will be an error saying the program could not be found.\
    `pip` is automatically installed with Python 2.7.9+ and Python 3.4+.
 2. _How to check if Python is installed?_\
    Type in the following command at the command prompt:\
