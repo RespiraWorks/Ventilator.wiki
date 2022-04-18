@@ -104,6 +104,9 @@ Recently exported files for sheet metal components can be found on our Google Dr
 Recently exported files for PCB manufacture can be found on our Google Drive at
 [Manufacturing/Output files v0.4/PCB](https://tinyurl.com/2p8af3fm).
 
+Recently exported drawings for wiring harnesses can be found on our Google Drive at
+[Manufacturing/Output files v0.4/Wiring](https://tinyurl.com/3rcj85m9).
+
 Recently exported files for making gaskets can be found on our Google Drive at
 [Manufacturing/Output files v0.4/Gaskets](https://tinyurl.com/yc8cx38z).
 
