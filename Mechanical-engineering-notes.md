@@ -78,14 +78,18 @@ Try to keep to these principles:
 * Keep the file **names** the same, have them differ only by **extension** (type), for example `oxygen_manifold.ipt` and `oxygen_manifold.iam` for part and its immediate sub-assembly, except:
   * Have an appended `_rendering.jpg` for renderings
   * Have an appended `_printed.jpg` for photo of manufactured item
-* Prefer `jpg` over `png`. Smaller files.
-* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
-* If you ever modify the CAD model, make sure to update all the "exports".
 * when exporting to `stl` for 3d printing, make sure resolution is set to `high` and units are `millimeters`
+* when exporting to STEP, chose the following options:
+  + Application protocol = `214 - Automotive design`
+  + Spline fit accuracy = 0.010mm
+  + Include Sketches = yes
 * Update the `README.md` file that is most proximate to the CAD models:
   * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
   * Explanation of any nuances in constraint/parameter manipulation for customizing the part 
 * All manufacturing exports (DXF, STL, STEP, drawing PDFs) should go into one of the `Output files` folders associated with the current version being worked on under the [Manufacturing folder](https://drive.google.com/drive/folders/1S_ymDEBAADw97bBJMZ8BxwIhojGhRJvo?usp=sharing) on our Google Drive.
+* Prefer `jpg` over `png`. Smaller files.
+* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
+* If you ever modify the CAD model, make sure to update all the "exports".
 
 ### Boilerplate links to outputs
 
