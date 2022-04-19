@@ -14,13 +14,13 @@ Following the above rules helps avoid frustrations for various users.
 
 If you are using Windows, you might want to configure your file browser to explicitly show file extensions.
 
-**GOOD** examples :relaxed:
+The **GOOD** :relaxed:
 * pneumatics_diagram.jpg
 * PCB_integration.md
 * oxygen_sensor_H578X2.ipt
 * README.md
 
-**BAD** examples :unamused:
+The **BAD** :unamused:
 * Pneumatics Diagram.jpg
 * CONTROLLER.CPP
 * ImportedModel H5784X.ipt
