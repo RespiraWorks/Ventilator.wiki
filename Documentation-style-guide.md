@@ -48,6 +48,6 @@ is components that are nominally identified by their US standard designations, s
 # Graphics
 
 * Prefer `jpg` :relaxed: to `png` :unamused:. They take up much less space.
-* Ensure vertical resolution is no greater than 800 pixels.
-* If pictures are in a grid/chart, make sure their vertical resolutions are all equal. Also, in this case vertical res may not need to exceed 600 pixels.
+* Ensure vertical resolution is &le; 800 pixels.
+* If pictures are in a grid/chart, make sure their vertical resolutions are all equal. Also, in this case vertical resolution can be &le; 600 pixels.
 * If you think users and contributors would benefit from a very high resolution image, consider uploading it to our Google Drive `media` section instead.
