@@ -74,21 +74,20 @@ Whenever you import a CAD model from a 3rd party, try to follow these steps:
 If a custom part is meant for manufacturing, it will have a number of exported files, such as drawings, step files for 3d printing, for laser cutting and possibly renderings and illustrations of the final product. If a custom part has any of these "outputs" it is probably a good idea to make them available to the public. This is particularly important because we cannot expect everyone to have access to a licensed copy of Inventor.
 
 Try to keep to these principles:
-* Put renderings and screenshots (even of drawings) into an `images` sub-folder next to the CAD files
 * Keep the file **names** the same, have them differ only by **extension** (type), for example `oxygen_manifold.ipt` and `oxygen_manifold.iam` for part and its immediate sub-assembly, except:
   * Have an appended `_rendering.jpg` for renderings
   * Have an appended `_printed.jpg` for photo of manufactured item
 * when exporting to `stl` for 3d printing, make sure resolution is set to `high` and units are `millimeters`
-* when exporting to STEP, chose the following options:
+* when exporting to `step` (e.g. for sheet metal manufacturing) , chose the following options:
   + Application protocol = `214 - Automotive design`
   + Spline fit accuracy = 0.010mm
   + Include Sketches = yes
+* Resize renderings and prefer `jpg` over `png`. See further graphics standards in our [Documentation style guide](Documentation-style-guide).
+* Put renderings and screenshots (even of drawings) into an `images` sub-folder next to the CAD files
 * Update the `README.md` file that is most proximate to the CAD models:
   * Links to all CAD files and their "outputs", to make sure all content is easily discoverable
   * Explanation of any nuances in constraint/parameter manipulation for customizing the part 
-* All manufacturing exports (DXF, STL, STEP, drawing PDFs) should go into one of the `Output files` folders associated with the current version being worked on under the [Manufacturing folder](https://drive.google.com/drive/folders/1S_ymDEBAADw97bBJMZ8BxwIhojGhRJvo?usp=sharing) on our Google Drive.
-* Prefer `jpg` over `png`. Smaller files.
-* Don't forget to resize the graphics according to recommendations in the [Documentation style guide](Documentation-style-guide).
+* All manufacturing exports (DXF, STL, STEP, drawing PDFs) should go into one of the `Output files` folders associated with the current version being worked on under the [Manufacturing folder](https://drive.google.com/drive/folders/1S_ymDEBAADw97bBJMZ8BxwIhojGhRJvo?usp=sharing) on our Google Drive. See more boilerplate links below.
 * If you ever modify the CAD model, make sure to update all the "exports".
 
 ### Boilerplate links to outputs
@@ -119,6 +118,8 @@ Recently exported files for 3d printing can be found on our Google Drive at
 Recently exported drawings for sub-assemblies can be found on our Google Drive at
 [Manufacturing/Output files v0.4/Subassemblies](https://tinyurl.com/4d3s7zmw).
 
+Recently exported files for custom test equipment manufacturing can be found on our Google Drive at
+[Manufacturing/Output - testing equipment](https://tinyurl.com/bdfnnznf).
 
 ## What should a (sub-)assembly page contain?
 
