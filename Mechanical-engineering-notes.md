@@ -39,7 +39,7 @@ We parameterize all our models as a good design practice. While direct modeling 
 Name variables such that they are easy to understand for a person looking at the model for the first time. A good idea is to name them *partname_featurename*. Since variable names cannot have spaces, use underscore.
 
 ### Holes, fillets and other features
-Wherever possible, use the 'Hole' tool under the '3D Model' tab to create your hole cutouts. It will *greatly* simplify the documentation process when creating the 2D drawings by giving you a quick way of creating a 'Hole Table' which gives locations, sizes, depth (and more!) of all holes in the part. This only works with holes created by the 'Hole' tool. The same goes for other features like fillets, chamfers etc.
+Wherever possible, use the 'Hole' tool under the '3D Model' tab to create your hole cutouts. It will *greatly* simplify the documentation process when creating the 2D drawings by giving you a quick way of creating a 'Hole Table' which gives locations, sizes, depth (and more!) of all holes in the part. This only works with holes created by the 'Hole' tool. The same goes for other features like fillets, chamfers etc. - do similar ones in bulk.
 
 ### Materials and appearances
 Assign correct material properties in the Quick Access Toolbar to allow for renderings to be displayed faithfully. If you followed the [software configuration](#software-configuration) steps above, you may also have custom appearances available to you which conform to the RespiraWorks branding color schemes.
@@ -82,6 +82,7 @@ Try to keep to these principles:
   + Application protocol = `214 - Automotive design`
   + Spline fit accuracy = 0.010mm
   + Include Sketches = yes
+* to make a `dxf` export for flat cut parts, start by selecting a surface in the 3d model 
 * Resize renderings and prefer `jpg` over `png`. See further graphics standards in our [Documentation style guide](Documentation-style-guide).
 * Put renderings and screenshots (even of drawings) into an `images` sub-folder next to the CAD files
 * Update the `README.md` file that is most proximate to the CAD models:
