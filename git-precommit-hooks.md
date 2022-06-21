@@ -4,7 +4,7 @@ repository.  We use pre-commit to autoformat code and documentation pages.
 
 ## Windows only
 
-If you are using Windows, there is some extra work.
+If you are using Windows, there is some extra work. Otherwise, you can skip over this section.
 
 You should check that both `python` and `pip` run in `git bash`. If not, make sure you have a recent version of python and pip installed and your `path` variable points to your python and python script directories. 
 

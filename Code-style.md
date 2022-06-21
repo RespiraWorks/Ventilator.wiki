@@ -32,7 +32,7 @@ Follow [Doxygen](https://doxygen.nl/manual/commands.html) guide for documenting 
 ## Formatting
 We autoformat both C++ and Python code: c++ using `clang-format`, Python using `black`.
 
-Make sure you install our [pre-commit hooks](https://github.com/RespiraWorks/Ventilator/wiki#precommit-hooks): they will reformat your code on commit, and error out if any changes were made (in that case, simply amend your commit with the formatting changes).
+Make sure you install our [pre-commit hooks](git-precommit-hooks): they will reformat your code on commit, and error out if any changes were made (in that case, simply amend your commit with the formatting changes).
 
 ### How to set up VS Code to the formatting rules
  * take this plugin https://marketplace.visualstudio.com/items?itemName=xaver.clang-format

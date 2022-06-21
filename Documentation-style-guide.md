@@ -1,3 +1,13 @@
+# No big files
+
+Do not commit large binary (non-text) files into the repository.
+
+The following are **FORBIDDEN**:
+* PDFs
+* MS Office documents
+* Original size & quality pictures
+* Exported STEP and STL files
+
 # File naming
 
 Please follow these rules when naming files and directories:

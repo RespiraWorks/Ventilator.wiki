@@ -17,8 +17,8 @@ Please:
 * tell us something about your background and area of interest, so we can ping the relevant people to get you up to speed
 
 Furthermore:
-* subscribe to our [google calendar](https://calendar.google.com/calendar/b/6?cid=cGFuZGVtaWN2ZW50aWxhdG9yLmNvbV80c201MWM5MmYzajYwY3I1ZThiMXQ0OWthNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see regular meeting times
-* bookmark our [google drive](http://bit.ly/39U2toy) - files can be viewed by all with a link, but edited only by members of organization
+* subscribe to our [Google calendar](https://calendar.google.com/calendar/b/6?cid=cGFuZGVtaWN2ZW50aWxhdG9yLmNvbV80c201MWM5MmYzajYwY3I1ZThiMXQ0OWthNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see regular meeting times
+* bookmark our [Google Drive](http://bit.ly/39U2toy) - most files can be viewed by all with a link, but edited only by members of organization
 
 For more details you can review our general [onboarding guide](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753).
 
@@ -68,9 +68,9 @@ While you should read the rest of this guide and learn how we collaborate, you m
 
 Without further ado:
 
-| **Software** | **Mechanical** | **Electronics** |
-|--------------|----------------|-----------------|
-|[Code style](Code-style) | [Mechanical engineering notes](Mechanical-engineering-notes) | [Using KiCAD](Using-KiCAD) |
+| **Software**             | **Mechanical**                                                       | **Electronics**            |
+|--------------------------|----------------------------------------------------------------------|----------------------------|
+| [Code style](Code-style) | [Mechanical engineering standards](Mechanical-engineering-standards) | [Using KiCAD](Using-KiCAD) |
 
 Now that you are no longer starving, you should continue with the rest of this guide...
 
@@ -84,7 +84,7 @@ Please set up the `git` software tool and make a local copy of the repository on
 
 Unless you are doing CAD work and CAD work only, you will be working with text files.
 
-If you intend to edit any text files, such as code, requirements or other documentation, you should install pre-commit and activate it for this repository. Otherwise, your changes may not pass automatic checks for merging. For details, please see the [Pre-commit hooks](Precommit-hooks) page.
+If you intend to edit any text files, such as code, requirements or other documentation, you should install pre-commit and activate it for this repository. Otherwise, your changes may not pass automatic checks for merging. For details, please see the [Pre-commit hooks](git-precommit-hooks) page.
 
 Most documentation is kept in "markdown" format. Avoid uploading any PDFs or word-processor files. Markdown is a simple HTML-like language for drafting documentation, such as this page. If this is new to you, see the [Markdown basics](Markdown-basics) page.
 
