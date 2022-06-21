@@ -17,6 +17,18 @@ Per above, we intend to follow the Google style guide. There may be slight devia
 * private and protected member variables `like_this_`
 As of writing, this is not enforced, though `clang-tidy` static checks will provide warnings.
 
+## License headers
+
+All files should have an Apache2 license header.
+
+## Code documentation
+
+Follow [Doxygen](https://doxygen.nl/manual/commands.html) guide for documenting code. For example, all TODO's should look like
+
+```cpp
+\todo implement important error check
+```
+
 ## Formatting
 We autoformat both C++ and Python code: c++ using `clang-format`, Python using `black`.
 
