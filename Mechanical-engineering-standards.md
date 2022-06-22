@@ -120,6 +120,7 @@ Try to keep to these principles:
 
 We are currently working on v0.4. If you need to link to the manufacturing outputs, you can just copy-paste some of these lines into your `README.md` where appropriate:
 
+```markdown
 Recently exported files for manufacturing can be found on our Google Drive at
 [Manufacturing/Output files v0.4](https://tinyurl.com/y4t5tz9f).
 
@@ -146,6 +147,7 @@ Recently exported drawings for sub-assemblies can be found on our Google Drive a
 
 Recently exported files for custom test equipment manufacturing can be found on our Google Drive at
 [Manufacturing/Output - testing equipment](https://tinyurl.com/bdfnnznf).
+```
 
 ## What should a (sub-)assembly page contain?
 
