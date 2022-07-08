@@ -8,26 +8,19 @@ We realize this is a lot of material. Follow the relevant links, but make time t
 
 # Join our team
 
-Firstly, you should join us on our [Slack](https://slack.com/) channels, where we conduct most of our day-to-day
-communication. Please mail us at  [join-us@respira.works](mailto:join-us@respira.works?subject=[GitHub]%20Join%20request)
-to receive an invitation.
+To start working with us, take these steps first:
+* Mail us at  [join-us@respira.works](mailto:join-us@respira.works?subject=[GitHub]%20Join%20request)
+to receive an invitation to our [Slack](https://slack.com/) chat rooms.
+* Subscribe to our Google calendar and Google drive as described in our [Google suite guide](Google-suite).
+* Sign up with GitHub and tell us your username, so we can add you to our organization.
+* Introduce yourself in the `#general` channel once you join Slack. Tell us something about your background and area of interest, so we can ping the relevant people to get you up to speed.
+* When you have time, fill out the [new volunteer form](https://airtable.com/shrnaRHkStY5BdQaP) . This will help us set up a bio for you on our website, and make sure you're credited for your contributions to the project.
 
-Please:
-* include your GitHub username, so we can add you to our organization
-* tell us something about your background and area of interest, so we can ping the relevant people to get you up to speed
-
-Furthermore:
-* subscribe to our [Google calendar](https://calendar.google.com/calendar/b/6?cid=cGFuZGVtaWN2ZW50aWxhdG9yLmNvbV80c201MWM5MmYzajYwY3I1ZThiMXQ0OWthNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) to see regular meeting times
-* bookmark our [Google Drive](http://bit.ly/39U2toy) - most files can be viewed by all with a link, but edited only by members of organization
-
-For more details you can review our general [onboarding guide](https://www.notion.so/RespiraWorks-Pandemic-Ventilator-4f79e20b0f0a49d09ed76c335937c753).
-
-Once you receive an invitation to our Google Suite, please accept it and reconfigure your email address as described [here](https://docs.google.com/document/d/1z49daVwK5BODKR17yKRd85mAhRE2YoR_AhgDTajkC7Q/edit).
+You may need to come back to this section as you receive invitations to all the tools, so you can finish setting them up correctly. Meanwhile, you can continue reading about how we collaborate...
 
 # Transparency and action
 
-* Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss
-  any objections at a later meeting. Git keeps a history of everything, so it is literally impossible to make an irreversible mistake.
+* Bias towards action. If you think something can be improved, do not ask for permission. Just do it! We can discuss any objections at a later meeting. Git keeps a history of everything, so it is literally impossible to make an irreversible mistake.
 * If you think we are doing something wrong, don't be afraid to say it!
 * Communicate ideas, objections and observations publicly -- in the relevant Slack channel (rather than private message), and in GitHub [issues](https://github.com/RespiraWorks/Ventilator/issues). This is so that ideas can easily be found by current and future contributors.
 * Stay hydrated and try to have fun!
@@ -166,6 +159,8 @@ After "approval with comments", it's fine to address the comments and merge the 
 
 For more on how PR's work in GitHub, read [this](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
+Just before merging, you **_MUST_** manually [rebase-squash](git-rebasing-a-branch#Squashing) your branch, particularly if you have contributed to mechanical/CAD design or have changed any binary files, such as graphics. This is to keep our repository from bloating and increasing our server bandwidth costs.
+
 ## Continuous integration
 
 Continuous integration refers to automated error checks that are performed on all contributions to the repository.
@@ -187,5 +182,6 @@ Occasionally, the `dead-link-test` will fail for completely valid links in the d
 * [Ventilator Glossary](Ventilator-Glossary) - a page on this wiki with a few of the most relevant terms for our project.
 * [A brief for engineers, by a doctor, on hacking a ventilator for surge capacity in Covid19 patients.](https://docs.google.com/document/d/1sdrKYQ0mDOu4bJum6Fx6piRutIJovo7UqFKYHHxUD5A/edit#)
 * Real Engineering - [A Guide To Designing Low-Cost Ventilators for COVID-19](https://www.youtube.com/watch?v=7vLPefHYWpY) (video)
+* MedCram - [Mechanical ventilation: Modes, Settings, Physiology](https://www.youtube.com/playlist?list=PLQ_IRFkDInv9YPT5fNaZ8sbZJFSi68UoF) (video playlist)
 * [Medical Ventilator System Basics](https://drive.google.com/uc?authuser=0&id=1ap5JnLrzNSyItdA-Lvj2OC2xq64Khzi3&export=download) - a detailed textbook about ventilators in general.
 * [PB560 Ventilator User Manual](https://drive.google.com/file/d/1c22DZlXi3O16iRzCT10kCr0aw5KxQ7kP/view) - user manual for a particular ventilator.
