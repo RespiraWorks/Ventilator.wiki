@@ -74,12 +74,13 @@ connectors:
       bgcolor: WH                                          # Background color of entry
       width: 200                                           # range: 1~65535; unit: points
     additional_components:                           # defines additional components such as contacts
-      type: crimp                                    # additional component type
-      subtype: Micro-Fit 3.0 Crimp Female 24-30awg   # additional component name 
-      qty_multiplier: populated                      # this multiples by the number of connector instances for the BOM
-      manufacturer: Molex                            # additional component manufacturer
-      mpn: 43030-0002                                # additional component part number
-      pn: ec-microfit-crimp-f-24-30                  # RW part number
+      -
+        type: crimp                                    # additional component type
+        subtype: Micro-Fit 3.0 Crimp Female 24-30awg   # additional component name 
+        qty_multiplier: populated                      # this multiples by the number of connector instances for the BOM
+        manufacturer: Molex                            # additional component manufacturer
+        mpn: 43030-0002                                # additional component part number
+        pn: ec-microfit-crimp-f-24-30                  # RW part number
 ```
 
 ## Step 4: Define the wires and assign part numbers
@@ -98,7 +99,7 @@ cables:
     mpn: 0797582038
     manufacturer: Molex
     # more cable parameters:
-    length: 0.3
+    length: 300 mm
     gauge: 16 AWG
     show_equiv: true # auto-calculate AWG equivalent
     colors: [BK, BK]
