@@ -168,3 +168,13 @@ You will need all the tools listed.
 
 Total price: USD 8.94
 ```
+
+## Step 7: Commit your changes to the branch and start a PR
+* Make sure you commit the following files:
+  * [harness name].yml
+  * [narness name].rst
+* Remember to then run a git push.
+* Go to [https://github.com/RespiraWorks/Ventilator/pulls](https://github.com/RespiraWorks/Ventilator/pulls) and you should see your recent branch commit highlighted.  Click the big green "Compare and Pull Request" button
+* If you do not see your branch highlighted, click the green "New pull request" button and select your branch.
+* Give your pull request a description and assign reviewers, labels, milestone, and project.
+* Press the "Create Pull Request" button.
