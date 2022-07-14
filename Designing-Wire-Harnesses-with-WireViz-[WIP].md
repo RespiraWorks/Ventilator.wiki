@@ -56,7 +56,8 @@ connections:
 * The image field is optional, but can be used where a clarifying image, such as that of the connector pinout, or special assembly drawing, might be useful.  If using this, make sure to put this image in the docs/wiring/images/ folder, and make it an appropriate size and resolution for the repo.
 * When defining connectors that use separately installed contacts, add an `additional_components:` section to the connector definition.
 ```
-X1:
+connections: 
+  X1:
     pn: ec-microfit-f-wire-2x2                       # RW part number from purchasing JSON file
     pincount: 4                                      # number of pins in the connector
     pinlabels: [GND, +24V, GND, +24V]                # names for the signal on the connector
@@ -79,6 +80,25 @@ X1:
 ```
 
 ## Step 4: Define the wires and assign part numbers
+* Define each cable as W1, W2, W3, etc. in the cables section.
+* Note that all wires in each cable will be the same length.
+* If you need different lengths of wire, you can create multiple cables and connect more than one to a single connector, in next step.
+* Definite the part numbers, gauge, and color.
+* Here is a sample wire definition:
+```
+cables:
+  W1:
+    pn: ew-pre2
+    wirecount: 2
+    type: Molex pre-crimped Mega-Fit
+    mpn: 0797582038
+    manufacturer: Molex
+    # more cable parameters:
+    length: 0.3
+    gauge: 16 AWG
+    show_equiv: true # auto-calculate AWG equivalent
+    colors: [BK, BK]
+```
 
 ## Step 5: Define the connectivity
 
