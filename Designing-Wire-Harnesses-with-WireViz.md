@@ -59,7 +59,7 @@ connections:
 * The image field is optional, but can be used where a clarifying image, such as that of the connector pinout, or special assembly drawing, might be useful.  If using this, make sure to put this image in the docs/wiring/images/ folder, and make it an appropriate size and resolution for the repo.
 * When defining connectors that use separately installed contacts, add an `additional_components:` section to the connector definition.
 ```
-connections: 
+connectors: 
   X1:
     pn: ec-microfit-f-wire-2x2                       # RW part number from purchasing JSON file
     pincount: 4                                      # number of pins in the connector
