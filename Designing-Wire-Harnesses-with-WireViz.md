@@ -1,5 +1,7 @@
 We use an open-source tool called [WireViz](https://github.com/formatc1702/WireViz) to design and document wire harnesses.  This page gives a brief tutorial on how we use WireViz at RespiraWorks.  For full documentation on the WireViz tool, go it its github page.
 
+Here is an example of the output of this process: https://respiraworks.github.io/Ventilator/wiring/power_entry.html
+
 ## How to install WireViz:
 * Install [Python](https://www.python.org/downloads/) 3.7 or greater
 * Install [GraphViz](https://graphviz.org/download/)
