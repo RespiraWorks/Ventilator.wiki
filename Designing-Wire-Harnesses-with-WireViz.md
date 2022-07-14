@@ -87,6 +87,7 @@ connectors:
 * Note that all wires in each cable will be the same length.
 * If you need different lengths of wire, you can create multiple cables and connect more than one to a single connector, in next step.
 * Definite the part numbers, gauge, and color.
+* See the [WireViz Syntax Guide](https://github.com/formatc1702/WireViz/blob/master/docs/syntax.md) for color codes.
 * Here is a sample wire definition:
 ```
 cables:
