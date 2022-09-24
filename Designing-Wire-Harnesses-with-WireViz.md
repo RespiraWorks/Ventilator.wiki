@@ -1,6 +1,14 @@
-We use an open-source tool called [WireViz](https://github.com/formatc1702/WireViz) to design and document wire harnesses.  This page gives a brief tutorial on how we use WireViz at RespiraWorks.  For full documentation on the WireViz tool, go it its github page.
+This page contains a tutorial that walks through how we at RespiraWorks use WireViz to create harnesses and publish the documentation for them.  For full details on the WireViz tool, go to the [WireViz github page](https://github.com/formatc1702/WireViz).
 
-The power of this tool is that it allows us to design the wire harness and generate most of the documentation for that harness from the same source file, instead of repeating the work in two separate steps.
+## TL;DR
+* Install Python, GraphViz, WireViz, and Pandas.
+* Add the necessary parts to the RW JSON database.
+* Define the harness in YAML and render it with WireViz.
+* Create a page for it in our docs and add any necessary assembly notes.
+* Build the docs locally to check your work.
+* Commit the changes and open PR to merge it into the project.
+
+The power of WireViz is that it allows us to design the wire harness and generate most of the documentation for that harness from the same source file, instead of repeating the work in two separate steps.
 
 |Here is an example of the output of this process.  [See the source file that generated this.](https://github.com/RespiraWorks/Ventilator/blob/master/docs/wiring/power_entry.yml) |
 |:--------------------------------------------------------------:|
@@ -9,7 +17,7 @@ The power of this tool is that it allows us to design the wire harness and gener
 ## How to install WireViz:
 * Install [Python](https://www.python.org/downloads/) 3.7 or greater
 * Install [GraphViz](https://graphviz.org/download/)
-* Ensure both Python and GraphWiz are in your system PATH variable.
+* Ensure both Python and GraphViz are in your system PATH variable.
 * Run the command `pip3 install wireviz` to install wireviz
 * Run the command `pip3 install pandas` to install pandas
 
@@ -140,6 +148,7 @@ connections:
 ## Step 7: Create assembly documentation
 * Our documentation uses reStructured Text to write documentation for the assembly of the Ventilator, using the wiring diagrams you just created in WireViz.
 * Create a blank text file [harness_name].rst to contain your documentation or copy another one as a template.
+* Add [harness_name] to the wiring Table of Contents in /docs/wiring/index.rst
 * Fill out the steps for making this harness, and any additional tools needed, like crimpers, soldering iron, heat gun, etc.
 * Here is a sample of what a wiring RST file may look like:
 ```
