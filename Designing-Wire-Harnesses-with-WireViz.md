@@ -70,6 +70,7 @@ cables:
 
 connections:
 ```
+* Add [harness name] to the Wiring Docs Table of Contents in the /docs/wiring/index.rst file and save it.
 
 ## Step 3: Define the endpoints (i.e. connectors and terminals)
 * Each endpoint in the WireViz YAML file has a designator X1, X2, X3, etc.
