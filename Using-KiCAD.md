@@ -1,3 +1,6 @@
+# Installing KiCAD
+1. Download and install KiCAD for Linux, Mac, and Windows here: https://www.kicad.org/download/
+
 # Recommended keyboard shortcuts
 Configure your own if there's a set of shortcuts you're already familiar with and prefer, but these have worked very well for me.
 ## Installation
