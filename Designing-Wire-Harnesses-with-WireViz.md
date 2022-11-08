@@ -17,7 +17,7 @@ The power of WireViz is that it allows us to design the wire harness and generat
 ## How to install WireViz:
 * Install [Python](https://www.python.org/downloads/) 3.7 or greater
 * Install [GraphViz](https://graphviz.org/download/)
-* Ensure both Python and GraphViz are in your system PATH variable.
+* Ensure both Python, Python\Scripts and GraphViz are in your system PATH variable.
 * Run the command `pip3 install wireviz` to install wireviz
 * Run the command `pip3 install pandas` to install pandas
 
