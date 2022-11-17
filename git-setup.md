@@ -7,10 +7,18 @@ Important concepts to differentiate:
 * `git repository` is a specific project, containing multiple files/folders/directories of tracked content, different versions thereof. The repository can be hosted on a server and all contributors can have copies ("clones") of it on their individual machines. `RespiraWorks/Ventilator` is a repository. In short parlance a repository is often referred to as "repo".
 * `GitHub` is a web service that hosts many repositories. It happens to be free, and it provides a number of services on top of acting as a server for our repository. It provides a system of tickets/issues to track our tasks, and it displays the contents of our repository in a fairly reader-friendly way in your web browser. It also hosts this wiki you are reading. These are all functionalities on top of and separate from `git` as the version control system.
 
-The process looks like this:
-* (Windows users) Configure useful options in Windows.
+The process looks like this Windows Users:
+* Configure useful options in Windows.
 * Install Notepad++ or another preferred text editor.
-* (Windows users) Download and install Git for Windows (not Git Desktop!).
+* Download and install Git for Windows (not Git Desktop!).
+* Configure your name and email in git.
+* Get a GitHub account and ask an admin to add you to the org, details on [the home page of the wiki](https://github.com/RespiraWorks/Ventilator/wiki).
+* Generate SSH keys.
+* Associate your new SSH key to your account on GitHub.
+* Edit your .bashrc script so you don't have to authenticate incessantly.
+* Clone the repository
+
+The process looks like this for Linux Users:
 * Configure your name and email in git.
 * Install git-lfs
 * Get a GitHub account and ask an admin to add you to the org, details on [the home page of the wiki](https://github.com/RespiraWorks/Ventilator/wiki).
@@ -58,7 +66,7 @@ git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 ```
 
-## Git-lfs
+## Linux and Mac Users: Install Git-lfs
 * Note that on non-Windows systems you need to explicitly install `git-lfs`. You can read more about the why and what to do if you forgot [here](git-large-file-system-(LFS)).  
 * Once git-lfs is installed, users should run:
 ```
@@ -90,7 +98,7 @@ To securely submit changes to the GitHub server, you need to configure `ssh` aut
 
 GitHub provides adequate [instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) on how to do this. Make sure you follow the entire manual including "Testing your ssh connection" to make sure your setup was successful.
 
-## ssh credentials fatigue in Windows
+## Windows Users: bash script to prevent ssh credentials fatigue
 
 If you are authenticating using ssh in Windows, you may find that git bash asks for your password multiple times on every occasion you pick your nose. This is understandably annoying. If your ssh credentials do not unlock nuclear launch codes and/or you are otherwise not overly paranoid, you can make it so that you only authenticate once every time you open the git bash terminal. The solution is a script you can add to your `.bashrc` file, provided about two posts down in this [forum thread](https://superuser.com/questions/1010542/how-to-make-git-not-prompt-for-passphrase-for-ssh-key-on-windows).
 
