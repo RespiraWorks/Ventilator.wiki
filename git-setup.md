@@ -18,7 +18,7 @@ The process looks like this Windows Users:
 * Edit your .bashrc script so you don't have to authenticate incessantly.
 * Clone the repository
 
-The process looks like this for Linux Users:
+The process looks like this for Unix (Linux/Mac) Users:
 * Configure your name and email in git.
 * Install git-lfs
 * Get a GitHub account and ask an admin to add you to the org, details on [the home page of the wiki](https://github.com/RespiraWorks/Ventilator/wiki).
@@ -66,7 +66,7 @@ git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 ```
 
-## Linux and Mac Users: Install Git-lfs
+## Unix Users: Install Git-lfs
 * Note that on non-Windows systems you need to explicitly install `git-lfs`. You can read more about the why and what to do if you forgot [here](git-large-file-system-(LFS)).  
 * Once git-lfs is installed, users should run:
 ```
