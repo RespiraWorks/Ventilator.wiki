@@ -2,6 +2,10 @@
 
 In order to contribute to the technical side of this project, you will need to track and save all progress using git. This page explains how to set up and configure git on your machine.
 
+You should definitely read the below, but we do have a couple of videos that walk you through how to use git for mechanical and electrical engineering tasks that may be helpful:
+* [Setting up git on Windows](https://youtu.be/TtuVxuoKeOM?si=bX2Udu27ox_gSs_5)
+* [WireViz Harness Design Tutorial](https://youtu.be/rT7WIQZhUMo?si=gx8jJmLokx0nYTgK)
+
 Important concepts to differentiate:
 * `git` is a version control system. It is a protocol and set of software tools for tracking and merging changes among many collaborators. It is a general tool used by many projects.
 * `git repository` is a specific project, containing multiple files/folders/directories of tracked content, different versions thereof. The repository can be hosted on a server and all contributors can have copies ("clones") of it on their individual machines. `RespiraWorks/Ventilator` is a repository. In short parlance a repository is often referred to as "repo".
