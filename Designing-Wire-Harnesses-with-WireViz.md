@@ -1,5 +1,9 @@
 This page contains a tutorial that walks through how we at RespiraWorks use WireViz to create harnesses and publish the documentation for them.  For full details on the WireViz tool, go to the [WireViz github page](https://github.com/formatc1702/WireViz).
 
+You should definitely read the below, but we do have a couple of videos that walk you through how to use git with WireViz, which you might find helpful:
+* [Setting up git on Windows](https://youtu.be/TtuVxuoKeOM?si=bX2Udu27ox_gSs_5)
+* [WireViz Harness Design Tutorial](https://youtu.be/rT7WIQZhUMo?si=gx8jJmLokx0nYTgK)
+
 ## TL;DR
 * Install Python, GraphViz, WireViz, and Pandas.
 * Add the necessary parts to the RW JSON database.
